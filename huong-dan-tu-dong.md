@@ -9,6 +9,9 @@ C:\Users\Admin\OneDrive\2. IELTS\DE MOI\
   FORECAST\2027-Q1\           ảnh / file bảng dự đoán Speaking, Writing, Reading của quý
 ```
 
+Tên thư mục quyết định tên bộ đề trên web: `Vol 10 Test 1` → *Actual Test Vol 10, Test 1*;
+`Cam 21 Test 1` → *Cambridge IELTS 21, Test 1*; tên khác → *Đề mới*.
+
 Phần còn lại tự chạy:
 
 | Ai | Khi nào | Làm gì |

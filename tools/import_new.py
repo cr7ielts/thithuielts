@@ -72,7 +72,10 @@ def parse_keys(text):
 
 
 def setname_of(folder):
-    """"Vol 10 Test 1" -> ("Actual Test Vol 10", "Test 1") · tên khác -> ("Đề mới", tên thư mục)"""
+    """"Vol 10 Test 1" -> ("Actual Test Vol 10", "Test 1") · "Cam 21 Test 1" -> ("Cambridge IELTS 21", "Test 1")
+    · tên khác -> ("Đề mới", tên thư mục)"""
+    m = re.match(r'(?i)^\s*(?:cam(?:bridge)?)\s*(?:ielts\s*)?(\d+)\s*[-–_ ]*\s*test\s*(\d+)', folder)
+    if m: return f'Cambridge IELTS {m.group(1)}', f'Test {m.group(2)}'
     m = re.match(r'(?i)^\s*(?:actual\s*test\s*)?vol(?:ume)?\.?\s*(\d+)\s*[-–_ ]*\s*test\s*(\d+)', folder)
     if m: return f'Actual Test Vol {m.group(1)}', f'Test {m.group(2)}'
     return 'Đề mới', folder.strip()
