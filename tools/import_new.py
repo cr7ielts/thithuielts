@@ -227,6 +227,24 @@ def save_interactive(item_id, data):
     json.dump(data, open(os.path.join(T, 'interactive', item_id + '.json'), 'w', encoding='utf8'), ensure_ascii=False, indent=1)
 
 
+def layout_hint(inbox):
+    """Không nhập được gì: in ra trong DE MOI đang có gì để biết file bị đặt sai chỗ nào"""
+    out = [f'Trong {inbox} đang có:']
+    def show(d, depth, pad):
+        try: names = sorted(os.listdir(d))
+        except OSError: return
+        names = [n for n in names if not n.startswith(('_', '~$', '.'))]
+        if not names and depth == 0: out.append(pad + '(trống)')
+        for n in names[:30]:
+            p = os.path.join(d, n)
+            out.append(f'{pad}{n}{os.sep if os.path.isdir(p) else ""}')
+            if os.path.isdir(p) and depth < 2: show(p, depth + 1, pad + '    ')
+        if len(names) > 30: out.append(f'{pad}… và {len(names) - 30} mục khác')
+    show(inbox, 0, '  ')
+    out.append('Cần xếp: DE MOI\\READING\\Cam 21 Test 1\\ (đề + key), DE MOI\\LISTENING\\Cam 21 Test 1\\ (đề + key + Part 1..4.mp3)…')
+    return '\n'.join(out)
+
+
 def main():
     save = '--save' in sys.argv
     inbox = sys.argv[sys.argv.index('--inbox') + 1] if '--inbox' in sys.argv else INBOX
@@ -267,7 +285,8 @@ def main():
             for s, data in secs: save_interactive(s['id'], data)
         done_dirs.append(d)
 
-    print('\n'.join(report) if report else 'Thư mục đề mới đang trống.')
+    print('\n'.join(report) if report else 'Không thấy thư mục đề nào trong READING\\<tên đề>\\ hay LISTENING\\<tên đề>\\.')
+    if not report: print(layout_hint(inbox))
     total = len(new_read) + len(new_lt)
     if not save:
         for x in new_read + new_lt + new_ls:
