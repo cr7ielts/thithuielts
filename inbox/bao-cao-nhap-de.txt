@@ -1,0 +1,12 @@
+Đã xếp file trong READING\ vào thư mục: Cam 21 Test 1, Cam 21 Test 2, Cam 21 Test 3, Cam 21 Test 4
+Đã xếp file trong LISTENING\ vào thư mục: Cam 21 Test 1, Cam 21 Test 2, Cam 21 Test 3, Cam 21 Test 4
+READING  Cam 21 Test 1: nhập 1 passage · LỖI: passage 1 "The Davies Sisters": câu 5: từ "Venice Reading Passage 3," không có trong bài đọc; câu 6: từ "canteen Questions 27-40" không có trong bài đọc; câu 9: cần TRUE/FALSE/NOT GIVEN, có "NOTGIVEN" | passage 3 "Book review:The World of Sugar by": câu 38: cần YES/NO/NOT GIVEN, có "NOTGIVEN"
+READING  Cam 21 Test 2: nhập 0 passage · LỖI: passage 1 "Do animals dream?": câu 5: từ "vivid Questions 27-40" không có trong bài đọc; câu 8: cần TRUE/FALSE/NOT GIVEN, có "NOTGIVEN"; câu 12: cần TRUE/FALSE/NOT GIVEN, có "NOTGIVEN"; câu 13: cần TRUE/FALSE/NOT GIVEN, có "NOTGIVE | passage 2 "Mapungubwe": câu 26: từ "jewellery I jewelry" không có trong bài đọc | passage 3 "Artificial Intelligence": câu 37: cần YES/NO/NOT GIVEN, có "NOTGIVEN"
+READING  Cam 21 Test 3: nhập 1 passage · LỖI: passage 1 "Saving the saiga": câu 5: từ "habitat Questions 27-40" không có trong bài đọc; câu 11: cần TRUE/FALSE/NOT GIVEN, có "NOTGIVEN" | passage 2 "The problems of getting around the city of": câu 16: cần TRUE/FALSE/NOT GIVEN, có "NOTGIVEN"
+READING  Cam 21 Test 4: nhập 0 passage · LỖI: passage 1 "The problems and benefits created by the spread": câu 4: cần TRUE/FALSE/NOT GIVEN, có "NOTGIVEN"; câu 5: cần TRUE/FALSE/NOT GIVEN, có "NOTGIVEN"; câu 6: cần TRUE/FALSE/NOT GIVEN, có "FALSE Reading Passage 3,"; câu 7: cần TRUE/FALSE/NOT GIVEN, có "TRU | passage 2 "How could multilingualism benefit India's poorest": câu 21: cần YES/NO/NOT GIVEN, có "NOTGIVEN" | passage 3 "The Globemakers: The Curious Story of": câu 34: cần YES/NO/NOT GIVEN, có "NOTGIVEN"; câu 35: cần YES/NO/NOT GIVEN, có "NOTGIVEN"
+LISTENING Cam 21 Test 1: KHÔNG nhập · LỖI: đáp án chỉ có 39/40 câu
+LISTENING Cam 21 Test 2: KHÔNG nhập · LỖI: đáp án chỉ có 37/40 câu
+LISTENING Cam 21 Test 3: KHÔNG nhập · LỖI: section 2: câu 11: đáp án ['IN EITHERORDER Part 4, Questions 31-40', 'IN EITHERORDER Part 4, Questions 31-40'] không có trong lựa chọn | section 3: câu 21: đáp án ['IN EITHERORDER', 'IN EITHERORDER'] không có trong lựa chọn
+LISTENING Cam 21 Test 4: KHÔNG nhập · LỖI: đáp án chỉ có 39/40 câu
+
+ĐÃ NHẬP 2 passage Reading, 0 đề Listening. Thư mục đã nhập chuyển sang "_DA NHAP\2026-12-01".
