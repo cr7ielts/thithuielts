@@ -383,10 +383,13 @@ function practiceUI(ctx, kind, item, files, urls, hw = null, inter = null, proct
   const paper = el("div", { class: "bank-paper" });
   const audios = files.map((f, i) => (f.type === "audio" ? { f, url: urls[i] } : null)).filter(Boolean);
   if (audios.length) {
+    // data-part: Listening cả đề chia theo Part chỉ hiện audio của Part đang làm (cả bản homework nghe một lần)
+    const partOfLabel = (f) => (/(\d)\s*$/.exec(f.label || "") || [])[1] || "";
     paper.append(el("div", { class: "bank-audio" }, audios.map(({ f, url }, i) => proctor
       // homework: nghe một lần như thi thật
-      ? onceAudio({ src: url, label: f.label || "Audio", key: `bank-hw-${hw.a.id}-${ctx.user.uid}-${i}` })
-      : el("div", { class: "bank-audio-row", dataset: { part: (/(\d)\s*$/.exec(f.label || "") || [])[1] || "" } }, el("span", { class: "tiny strong" }, f.label || "Audio"),
+      ? el("div", { class: "bank-audio-row once-row", dataset: { part: partOfLabel(f) } },
+        onceAudio({ src: url, label: f.label || "Audio", key: `bank-hw-${hw.a.id}-${ctx.user.uid}-${i}` }))
+      : el("div", { class: "bank-audio-row", dataset: { part: partOfLabel(f) } }, el("span", { class: "tiny strong" }, f.label || "Audio"),
         el("audio", { controls: "", preload: "none", src: url, controlslist: "nodownload" })))));
   }
   // bài tương tác thì không cần PDF nữa — trừ bài có bản đồ/sơ đồ (inter.paper): vẫn hiện trang PDF để nhìn hình

@@ -1665,8 +1665,18 @@ mark.ev.flash { background: color-mix(in srgb, var(--copper) 38%, transparent); 
 @media (max-width: 720px) {
   .cdi-part-nav { flex: none; }
 }
-.cdi-part-nav:has(.cdi-part-tab.on) { flex: 4 1 0; }
+.cdi-part-nav:has(.cdi-part-tab:not(.on)) { flex: 0 0 auto; }
+.cdi-part-nav:has(.cdi-part-tab.on) { flex: 1 0 auto; }
 .cdi-part-nav:has(.cdi-part-tab.on) .cdi-part-nums { flex-wrap: nowrap; }
+/* màn hẹp: Part đang làm chiếm cả dòng (số câu tự xuống dòng), các Part khác xếp dòng dưới — không chồng lên nhau */
+@media (max-width: 720px) {
+  .cdi-nav.by-part { flex-wrap: wrap; overflow-x: visible; }
+  .cdi-part-nav:has(.cdi-part-tab.on) { flex: 1 1 100%; flex-wrap: wrap; border-right: 0; padding-right: 0; }
+  .cdi-part-nav:has(.cdi-part-tab.on) .cdi-part-nums { flex-wrap: wrap; }
+}
+.bank-audio-row.once-row { display: block; }
+/* thanh dưới cùng nằm đè lên đề: nền đặc để chữ của đề không lộ qua (skin kính có --surface trong suốt) */
+.cdi-dock { background: linear-gradient(var(--surface), var(--surface)), var(--ground, #fff); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
 /* thanh audio Listening dính ngay dưới thanh giờ làm bài, không bị che */
 .cdi-one .bank-paper { top: 142px; }
 @media (max-width: 720px) { .cdi-one .bank-paper { position: static; } }
