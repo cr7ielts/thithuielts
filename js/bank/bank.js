@@ -225,7 +225,9 @@ function bankList(ctx, banks, kind, best) {
     fcMissing?.classList.toggle("hidden", part !== FC_CHIP);
     [...chips.children].forEach((c) => c.classList.toggle("on", c.dataset.part === part));
     grid.innerHTML = "";
-    const hay = (i) => `${i.title} ${kind === "section" ? sourceLabel(i) + " " + (i.alsoIn || []).join(" ") : ""}`.toLowerCase();
+    // tìm theo tên bài + bộ đề ("Cambridge IELTS 21", gõ tắt "cam 21" cũng ra)
+    const setOf = (i) => (i.set ? `${i.set} ${i.testTitle || i.title || ""} ${i.set.replace(/Cambridge IELTS\s*/i, "cam ")} ${i.set.replace(/Cambridge IELTS\s*/i, "cam")}` : "");
+    const hay = (i) => `${i.title} ${setOf(i)} ${kind === "section" ? sourceLabel(i) + " " + (i.alsoIn || []).join(" ") : ""}`.toLowerCase();
     const inPart = (i) => part === "all" || (part === FC_CHIP ? FORECAST.has(i.id) : partLabel(kind, i) === part);
     const list = items.filter((i) => inPart(i) && (!q || hay(i).includes(q)))
       .sort((a, b) => (part === FC_CHIP ? a.part - b.part || a.title.localeCompare(b.title) : 0));

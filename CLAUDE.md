@@ -33,6 +33,8 @@ Vanilla JS (ES modules, không build) + Firebase (Auth, Firestore, Storage, Host
 - Giải thích Listening: transcript `tools/transcripts/` + `tools/explain_listening/` → `gen_explain_listening.py`.
 - Từ vựng: `js/data/vocab.js` (bộ IELTS, series `ielts`), `vocab-evu.js` (English Vocabulary in Use, `evu`), `vocab-ows.js` (Oxford Word Skills, `ows`). Mỗi từ `[word, ipa, pos, vi, def, example]`; `def` rỗng thì web dùng nghĩa Việt. Phiên âm 2 bộ sách sinh tự động từ từ điển CMU.
 - Dự đoán Reading kỳ hiện tại: `js/data/reading-forecast.js`.
+- Cambridge IELTS 21: 12 passage trong `bank-extra.js`, 4 đề Listening + 16 section trong `bank-listening-new.js` (audio `media/listening/cambridge-ielts-21-test-N/`). Bảng Part 1 và lỗi chữ PDF sửa tay bằng `tools/cam21_part1.py` (chạy lại sau khi nhập lại).
+- Nhập đề sách Cambridge (`tools/import_new.py`): tự xếp file `Cam21_Test1_...` vào thư mục từng đề, đọc đáp án 2 cột, làm sạch chữ PDF (`cam_clean`: chân trang, chữ dính dòng chấm, bài đọc 2 cột `uncolumn`), đề lỗi thì đẩy chữ đề + audio vào `inbox/nhap-loi/` để Claude dựng tiếp.
 - Đề mới tự nhập: `cap-nhat-de.cmd` (máy giáo viên) → `tools/import_new.py` đọc `OneDrive\2. IELTS\DE MOI\{READING,LISTENING}\<tên đề>\`; Reading ghi vào `bank-extra.js`, Listening vào `bank-listening-new.js` + audio chép vào `media/listening/<id>/` (commit lên GitHub để GitHub Actions deploy được). Bài đọc không chắc chắn thì bỏ qua và báo lỗi.
 
 ## Tự động mỗi quý (xem `huong-dan-tu-dong.md`)
@@ -45,6 +47,7 @@ Vanilla JS (ES modules, không build) + Firebase (Auth, Firestore, Storage, Host
   4. `node --check` file JS đã sửa, commit + push `firebase-app`. Không có gì mới thì không commit.
 
 ## Việc còn dở
+- Cam 21: chưa có giải thích (Reading viết `tools/explain/<id>.json`; Listening cần transcript trước). Bản đồ Listening Test 2 câu 15-20 hiện sau khi máy giáo viên chạy `cap-nhat-de.cmd` lần nữa (chép `paper.pdf`).
 - Một số section Listening chỉ có trang đề dạng ảnh scan (forecast-06 s1–s4, forecast-08-s4, forecast-10-s1, forecast-16-s2, forecast-17-s1, forecast-19-s4, dudoan-02-s4 câu 37–40): làm trên máy dạng `paperFirst` (mở sẵn trang PDF + ô trả lời "Question n"). Có bản chữ của đề thì dựng lại câu hỏi đầy đủ.
 - Transcript forecast-15 section 2–4 rỗng (cần `transcribe.cmd --force forecast-15`).
 - 5 bài Reading dự đoán chưa có: The Dunedin study, Dark Chocolate's Health-giving Benefits, IQ Scores, Lawrence Johnston and Hidcote Garden, Neanderthal Technology.
