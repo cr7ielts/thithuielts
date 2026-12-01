@@ -57,7 +57,7 @@ if exist "%INBOX%\FORECAST" robocopy "%INBOX%\FORECAST" "inbox\forecast" /E /XO 
 if not exist inbox mkdir inbox
 copy /y "%TEMP%\cap-nhat-de.txt" "inbox\bao-cao-nhap-de.txt" >nul
 
-git status --porcelain js/data media inbox/forecast | findstr /r "." >nul
+git status --porcelain js/data media inbox/forecast inbox/nhap-loi | findstr /r "." >nul
 if errorlevel 1 (
   echo.
   echo  Khong co bai moi nao - khong can cap nhat web.

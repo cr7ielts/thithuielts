@@ -58,12 +58,40 @@ def split_files(d):
     return papers, keys, audio
 
 
+KEY_SKIP = re.compile(r'(?i)^(?:reading|listening|(?:reading\s+)?passage\s*\d|section\s*\d|part\s*\d|questions?\s+\d|answer\s*key|test\s*\d|page\s*\d|\d+\s*$)')
+KEY_STOP = re.compile(r'(?i)^(?:if you score|0\s*[-–]\s*\d+\s+\S)')
+EITHER = re.compile(r'(?i)\b(?:in\s+(?:either|any)\s+order|either\s+order)\b')
+
+
+def key_chunks(text):
+    """tách dòng đáp án: bảng 2 cột trên một dòng ("1 TRUE      14 iv") thành từng cặp; bỏ tiêu đề, dừng ở bảng quy đổi điểm"""
+    out = []
+    for raw in text.split('\n'):
+        l = raw.strip()
+        if not l: continue
+        if KEY_STOP.match(l): break
+        for c in re.split(r'\s{2,}(?=\d{1,2}\b)', l):
+            c = re.sub(r'^\s*(?:Q\.?|Question)\s*(\d)', r'\1', c.strip(), flags=re.I)
+            if c and not KEY_SKIP.match(c): out.append(c)
+    return out
+
+
 def parse_keys(text):
-    """đáp án theo số câu — dùng lại bộ đọc đáp án của VOL 9 (chấp nhận 'Câu 7:', '7. A', '24-26 A, C, E', danh sách 40 dòng)"""
-    lines = []
-    for l in text.split('\n'):
-        l = re.sub(r'^\s*(?:Q\.?|Question)\s*(\d)', r'\1', l.strip(), flags=re.I)
-        m = re.match(r'^(\d{1,2})\s*[.):]\s*(.+)$', l)          # "7. TRUE" / "7) TRUE" -> kiểu "Câu 7:"
+    """đáp án theo số câu — dùng lại bộ đọc đáp án của VOL 9 (chấp nhận 'Câu 7:', '7. A', '7 TRUE', '24-26 A, C, E',
+    '21&22 IN EITHER ORDER' + các chữ cái ở dòng sau, bảng 2 cột kiểu sách Cambridge, danh sách 40 dòng)"""
+    lines, chunks, i = [], key_chunks(text), 0
+    while i < len(chunks):
+        l = chunks[i]; i += 1
+        m = re.match(r'^(\d{1,2})\s*(?:&|and|' + vol9.DASH + r')\s*(\d{1,2})\s*[.):]?\s*(.*)$', l)   # 21&22 / 21–22
+        if m:
+            a, b, v = int(m.group(1)), int(m.group(2)), EITHER.sub('', m.group(3)).strip(' .:')
+            if not v:   # các chữ cái nằm ở dòng sau
+                got = []
+                while i < len(chunks) and len(got) < b - a + 1 and re.fullmatch(r'[A-K]', chunks[i].strip()):
+                    got.append(chunks[i].strip()); i += 1
+                v = ', '.join(got)
+            lines.append(f'Câu {a}-{b}: {v}'); continue
+        m = re.match(r'^(\d{1,2})\s*[.):]?\s+(.+)$', l)      # "7. TRUE" / "7) TRUE" / "7 TRUE" -> kiểu "Câu 7:"
         lines.append(f'Câu {m.group(1)}: {m.group(2)}' if m else l)
     old = vol9.keytext
     vol9.keytext = lambda n: '\n'.join(lines)
@@ -111,6 +139,22 @@ def build_interactive(kind, item, text):
 
 
 # ---------------- READING ----------------
+def cam_title(block):
+    """sách Cambridge: tên bài nằm ngay sau câu "You should spend about 20 minutes on Questions …, which are based on
+    Reading Passage n below." (câu này có thể xuống 2–3 dòng)"""
+    lines = [l.strip() for l in block.split('\n')]
+    for i, l in enumerate(lines):
+        if not re.search(r'(?i)you should spend about', l): continue
+        near = range(i, min(i + 4, len(lines)))
+        j = next((k for k in near if re.search(r'(?i)\bbelow\b', lines[k])),
+                 next((k for k in near if re.search(r'(?i)passage\s*\d\s*\.?\s*$', lines[k])), i))
+        for nxt in lines[j + 1:j + 8]:
+            if nxt and not re.match(r'(?i)^(questions?\b|\d{1,2}[\s.)_]|[A-H]\s{2,})', nxt):
+                return re.sub(r'\s{2,}', ' ', nxt)[:120]
+        return ''
+    return ''
+
+
 def reading_folder(d, have):
     """-> [(item, data)], [lỗi]"""
     name = os.path.basename(d)
@@ -133,7 +177,7 @@ def reading_folder(d, have):
     for num, block in blocks:
         gs = P.pdf_groups(block)
         if not gs: errs.append(f'passage {num}: không thấy nhóm câu hỏi ("Questions x-y")'); continue
-        title = vol9.title_of(block) or f'{name} · Passage {num}'
+        title = cam_title(block) or vol9.title_of(block) or f'{name} · Passage {num}'
         groups = refine([group_dict(a, b, kd, ins, hmax) for a, b, kd, ins in gs], key)
         for g, (a, b, kd, ins) in zip(groups, gs):
             if g['kind'] != kd: g.update(group_dict(g['from'], g['to'], g['kind'], ins, hmax))
@@ -227,6 +271,50 @@ def save_interactive(item_id, data):
     json.dump(data, open(os.path.join(T, 'interactive', item_id + '.json'), 'w', encoding='utf8'), ensure_ascii=False, indent=1)
 
 
+def group_loose(skill_dir):
+    """file bỏ thẳng trong READING\\ / LISTENING\\ (vd Cam21_Test1_Reading.pdf, Cam21_Test1_Section1.mp3):
+    xếp vào thư mục theo phần tên trước "TestN" -> "Cam 21 Test 1\\". Trả về danh sách thư mục đã tạo."""
+    made, left = [], []
+    for f in sorted(os.listdir(skill_dir)):
+        p = os.path.join(skill_dir, f)
+        if not os.path.isfile(p) or f.startswith(('~$', '.')): continue
+        m = re.match(r'(?i)^(.+?test[\s_-]*\d+)', os.path.splitext(f)[0])
+        if not m: left.append(f); continue
+        name = re.sub(r'(?<=[A-Za-z])(?=\d)', ' ', re.sub(r'[\s_-]+', ' ', m.group(1))).strip()
+        name = re.sub(r'(?i)\bcam\b', 'Cam', re.sub(r'(?i)\btest\b', 'Test', name))
+        d = os.path.join(skill_dir, name)
+        os.makedirs(d, exist_ok=True)
+        shutil.move(p, os.path.join(d, f))
+        if name not in made: made.append(name)
+    for f in left: print(f'  [!] {os.path.basename(skill_dir)}\\{f}: không biết thuộc đề nào (tên file cần có "Test 1".."Test 4") — bỏ qua')
+    return made
+
+
+def dump_failed(skill, d):
+    """đề nhập lỗi: chép chữ của đề + đáp án vào inbox/nhap-loi/ (đẩy lên GitHub) để Claude sửa tay từ cloud"""
+    out = os.path.join(PROJ, 'inbox', 'nhap-loi', skill, os.path.basename(d))
+    os.makedirs(out, exist_ok=True)
+    papers, keys, audio = split_files(d)
+    for f in papers + keys:
+        try:
+            open(os.path.join(out, os.path.splitext(os.path.basename(f))[0] + '.txt'), 'w', encoding='utf8').write(file_text(f))
+        except Exception as e:
+            print(f'  [!] không đọc được {os.path.basename(f)}: {e}')
+    if audio and skill == 'listening':   # chép luôn audio lên web để Claude dựng nốt đề mà không cần máy giáo viên
+        setname, test = setname_of(os.path.basename(d))
+        tid = slug(f'{setname} {test}' if setname != 'Đề mới' else os.path.basename(d))
+        lines = []
+        for k in range(1, 5):
+            a = audio_for(audio, k)
+            if not a: continue
+            dst = os.path.join(PROJ, 'media', 'listening', tid, f'audio-{k}{os.path.splitext(a)[1].lower()}')
+            os.makedirs(os.path.dirname(dst), exist_ok=True)
+            if not os.path.exists(dst): shutil.copy2(a, dst)
+            lines.append(f'Section {k}: {os.path.basename(a)} -> media/listening/{tid}/{os.path.basename(dst)}')
+        open(os.path.join(out, 'audio.txt'), 'w', encoding='utf8').write('\n'.join(lines))
+    return out
+
+
 def layout_hint(inbox):
     """Không nhập được gì: in ra trong DE MOI đang có gì để biết file bị đặt sai chỗ nào"""
     out = [f'Trong {inbox} đang có:']
@@ -258,6 +346,11 @@ def main():
     done_dirs, report = [], []
     new_read, new_lt, new_ls, copies = [], [], [], {}
 
+    for sk in ('READING', 'LISTENING'):
+        if os.path.isdir(os.path.join(inbox, sk)):
+            made = group_loose(os.path.join(inbox, sk))
+            if made: print(f'Đã xếp file trong {sk}\\ vào thư mục: ' + ', '.join(made))
+
     rdir = os.path.join(inbox, 'READING')
     for f in sorted(os.listdir(rdir)) if os.path.isdir(rdir) else []:
         d = os.path.join(rdir, f)
@@ -268,13 +361,17 @@ def main():
             new_read.append(item); have.add(item['id'])
             if save: save_interactive(item['id'], data)
         if ok and not errs: done_dirs.append(d)
+        if errs and save: dump_failed('reading', d)
 
     ldir = os.path.join(inbox, 'LISTENING')
     for f in sorted(os.listdir(ldir)) if os.path.isdir(ldir) else []:
         d = os.path.join(ldir, f)
         if not os.path.isdir(d) or f.startswith('_'): continue
         res, errs = listening_folder(d, have)
-        if errs: report.append(f'LISTENING {f}: KHÔNG nhập · LỖI: ' + ' | '.join(errs)); continue
+        if errs:
+            report.append(f'LISTENING {f}: KHÔNG nhập · LỖI: ' + ' | '.join(errs))
+            if save: dump_failed('listening', d)
+            continue
         full, fdata, secs, cp = res
         report.append(f'LISTENING {f}: nhập cả đề + 4 section ({full["id"]})')
         new_lt.append(full); have.add(full['id'])
