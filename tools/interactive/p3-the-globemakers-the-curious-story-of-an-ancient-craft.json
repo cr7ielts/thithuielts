@@ -10,7 +10,7 @@
    "bank": [
     {
      "v": "A",
-     "t": "birthday gift"
+     "t": "educational use"
     },
     {
      "v": "B",
@@ -53,30 +53,20 @@
     {
      "level": 0,
      "bullet": "",
-     "text": "{{27}} for which he had to overcome {{28}}"
+     "text": "Peter Bellerby's plan to give his father a globe for his birthday was an unexpectedly {{27}} for which he had to overcome {{28}}."
     },
     {
      "level": 0,
      "bullet": "",
-     "text": "He soon learnt that a straightforward {{29}} would not be possible."
-    },
-    {
-     "level": 0,
-     "bullet": "",
-     "text": "Some {{30}} that had been intended for {{31}} were available, as were some expensive antique globes, but these were beyond his budget."
+     "text": "He soon learnt that a straightforward {{29}} would not be possible. Some {{30}} that had been intended for {{31}} were available, as were some expensive antique globes, but these were beyond his budget."
     },
     {
      "level": 0,
      "bullet": "",
      "text": "He even travelled to places where people might still have the {{32}}, but Bellerby could not find what he wanted."
-    },
-    {
-     "level": 0,
-     "bullet": "",
-     "text": "A educational use"
     }
    ],
-   "noteTitle": "Peter Bellerby's plan to give his father a globe for his birthday was an unexpectedly"
+   "noteTitle": "A birthday gift"
   },
   {
    "from": 33,
@@ -94,7 +84,7 @@
     },
     {
      "n": 35,
-     "text": "The globe made by Crates of Mall us was an accurate representation of the known world."
+     "text": "The globe made by Crates of Mallus was an accurate representation of the known world."
     },
     {
      "n": 36,
@@ -204,7 +194,7 @@
   "paras": [
    {
     "mark": "",
-    "text": "A review of Peter Belferby's book The Globemakers"
+    "text": "A review of Peter Bellerby's book The Globemakers"
    },
    {
     "mark": "",
@@ -236,7 +226,7 @@
    },
    {
     "mark": "",
-    "text": "Bellerby's account of the technical challenges of globe production is interspersed with a series of interludes on great globemakers of the past and cartographic history in general. Purists might wish for more map-making details, but Bellerby clearly found a kindred spirit in Martin Behaim. He was the Nuremberg entrepreneur who in 1492 created the Erdapfel, the world's oldest surviving globe, beautifully finished by a workshop of painters and other craftsmen, only to find that the explorer Christopher Columbus had stumbled upon the Americas the very same year, rendering his masterpiece instantly out of date. Something of Bellerby's unflinching ambition is reflected in the even more heroic efforts of the Italian cartographer Vincenzo Coronel Ii, who, in the seventeenth century, created two globes for Louis XIV of France. It took him twenty years to complete the monstrous pair, whose vast bulk - each with a diameter of around four metres - can still be admired in the National Library of France in Paris."
+    "text": "Bellerby's account of the technical challenges of globe production is interspersed with a series of interludes on great globemakers of the past and cartographic history in general. Purists might wish for more map-making details, but Bellerby clearly found a kindred spirit in Martin Behaim. He was the Nuremberg entrepreneur who in 1492 created the Erdapfel, the world's oldest surviving globe, beautifully finished by a workshop of painters and other craftsmen, only to find that the explorer Christopher Columbus had stumbled upon the Americas the very same year, rendering his masterpiece instantly out of date. Something of Bellerby's unflinching ambition is reflected in the even more heroic efforts of the Italian cartographer Vincenzo Coronelli, who, in the seventeenth century, created two globes for Louis XIV of France. It took him twenty years to complete the monstrous pair, whose vast bulk - each with a diameter of around four metres - can still be admired in the National Library of France in Paris."
    },
    {
     "mark": "",

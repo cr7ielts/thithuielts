@@ -6,7 +6,7 @@
    "from": 31,
    "to": 40,
    "kind": "gap",
-   "instruction": "Write ONE WORD ONLY for each answer.",
+   "instruction": "Complete the notes below. Write ONE WORD ONLY for each answer.",
    "notes": [
     {
      "level": 0,
@@ -31,12 +31,7 @@
     {
      "level": 0,
      "bullet": "•",
-     "text": "Dubrovnik: limits the number of tourists by managing the {{34}}"
-    },
-    {
-     "level": 1,
-     "bullet": "",
-     "text": "of cruise ship arrivals."
+     "text": "Dubrovnik: limits the number of tourists by managing the {{34}} of cruise ship arrivals."
     },
     {
      "level": 0,

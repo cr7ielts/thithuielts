@@ -10,7 +10,7 @@
    "bank": [
     {
      "v": "A",
-     "t": "team of researchers led by Professor Ianthi Tsimpli of Cambridge University is collecting data on primary-age schoolchildren in Delhi and other Indian cities. The 18 of the research is to discover why multilingual Indian schoolchildren do not experience 19 to those that multilingual schoolchildren in Europe experience."
+     "t": "basic outlook"
     },
     {
      "v": "B",
@@ -53,22 +53,12 @@
     {
      "level": 0,
      "bullet": "",
-     "text": "The city of Delhi has a {{14}} and as you walk through its streets you hear people speaking a variety of languages. Some of them have spent their entire life in Delhi, while others are {{15}} Whether they have come from a {{16}} or have travelled from the other side of India, they have all come in search of things such as improved {{17}}"
+     "text": "The city of Delhi has a {{14}} and as you walk through its streets you hear people speaking a variety of languages. Some of them have spent their entire life in Delhi, while others are {{15}}. Whether they have come from a {{16}} or have travelled from the other side of India, they have all come in search of things such as improved {{17}}."
     },
     {
      "level": 0,
      "bullet": "",
-     "text": "collecting data on primary-age schoolchildren in Delhi and other Indian cities."
-    },
-    {
-     "level": 0,
-     "bullet": "",
-     "text": "The {{18}} of the research is to discover why multilingual Indian schoolchildren do not experience {{19}} to those that multilingual schoolchildren in Europe experience."
-    },
-    {
-     "level": 0,
-     "bullet": "",
-     "text": "A basic outlook"
+     "text": "A team of researchers led by Professor Ianthi Tsimpli of Cambridge University is collecting data on primary-age schoolchildren in Delhi and other Indian cities. The {{18}} of the research is to discover why multilingual Indian schoolchildren do not experience {{19}} to those that multilingual schoolchildren in Europe experience."
     }
    ],
    "noteTitle": "Multilingualism in Delhi"
@@ -189,7 +179,7 @@
    },
    {
     "mark": "",
-    "text": "Tsimpli and her colleagues are investigating whether these low learning outcomes could be caused by an Indian school system where the language that children are taught in often differs from the language used at home. The research project, which focuses on 8 to 11-year- old schoolchildren in rural and urban areas, collects data on whether the schoolchildren live in slum* or non-slum areas. Many of the children have moved from remote, rural areas to urban areas. They are so poor they have to live in slums and, as a result of migration, they may speak languages that are different from the regional language."
+    "text": "Tsimpli and her colleagues are investigating whether these low learning outcomes could be caused by an Indian school system where the language that children are taught in often differs from the language used at home. The research project, which focuses on 8 to 11-year-old schoolchildren in rural and urban areas, collects data on whether the schoolchildren live in slum* or non-slum areas. Many of the children have moved from remote, rural areas to urban areas. They are so poor they have to live in slums and, as a result of migration, they may speak languages that are different from the regional language."
    },
    {
     "mark": "",

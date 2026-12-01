@@ -9,49 +9,59 @@
    "instruction": "Complete the table below. Choose ONE WORD ONLY from the passage for each answer.",
    "notes": [
     {
-     "level": 2,
+     "level": 0,
      "bullet": "",
-     "text": "Research findings Comment"
+     "text": "Humans"
+    },
+    {
+     "level": 1,
+     "bullet": "•",
+     "text": "humans experience REM sleep and non-REM sleep"
+    },
+    {
+     "level": 1,
+     "bullet": "•",
+     "text": "in REM sleep, the eyes and muscles move"
     },
     {
      "level": 0,
      "bullet": "",
-     "text": "Humans • humans experience REM sleep"
+     "text": "{{1}}"
     },
     {
-     "level": 2,
-     "bullet": "",
-     "text": "and non-REM sleep {{1}}"
+     "level": 1,
+     "bullet": "•",
+     "text": "similar brain patterns were observed when active and sleeping (comment: indicative of dreaming)"
     },
     {
      "level": 0,
      "bullet": "",
-     "text": "Pigeons • in REM sleep, the eyes and indicative of dreaming Whales and muscles move dolphins may have been dreaming"
+     "text": "Pigeons"
     },
     {
-     "level": 2,
+     "level": 1,
      "bullet": "•",
-     "text": "similar brain patterns were of flying observed when active and sleeping their dreams are probably not very"
+     "text": "when sleeping, pigeons displayed activity in parts of the brain that deal with {{2}} input (comment: may have been dreaming of flying)"
     },
     {
-     "level": 2,
-     "bullet": "•",
-     "text": "when sleeping, pigeons displayed {{5}}"
-    },
-    {
-     "level": 2,
+     "level": 0,
      "bullet": "",
-     "text": "activity in parts of the brain that deal with {{2}} input"
+     "text": "Whales and dolphins"
     },
     {
-     "level": 2,
+     "level": 1,
      "bullet": "•",
      "text": "still have {{3}} their brain awake when they sleep"
     },
     {
-     "level": 2,
+     "level": 1,
      "bullet": "•",
      "text": "don't experience REM sleep, as this could affect their sensitivity to {{4}}"
+    },
+    {
+     "level": 1,
+     "bullet": "•",
+     "text": "comment: their dreams are probably not very {{5}}"
     }
    ],
    "noteTitle": "Research into sleep and dreaming"

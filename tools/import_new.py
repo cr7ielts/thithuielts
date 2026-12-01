@@ -362,10 +362,9 @@ def uncolumn(block):
             if len(l) > b and l[b - 2:b] == '  ' and l[b] != ' ' and l[:b].strip():
                 left.append(l[:b].rstrip()); right.append(l[b:].strip())
             elif l.strip() and len(l) - len(l.lstrip()) >= b - 3:
-                right.append(l.strip())
+                right.append(l.strip()); left.append('')      # cột trái trống ở dòng này = hết đoạn
             else:
-                left.append(l.rstrip())
-                if not l.strip(): right.append('')
+                left.append(l.rstrip()); right.append('')     # cột phải trống ở dòng này = hết đoạn
         out_pages.append('\n'.join(left) + '\n\n' + '\n'.join(right))
     return '\n'.join(out_pages) + rest
 

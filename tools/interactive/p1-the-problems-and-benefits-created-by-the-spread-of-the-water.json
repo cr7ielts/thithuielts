@@ -45,14 +45,39 @@
    "instruction": "Complete the flow-chart below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
    "notes": [
     {
-     "level": 2,
+     "level": 0,
      "bullet": "",
-     "text": "First, place water hyacinth together with some"
+     "text": "First, place water hyacinth together with some {{8}} into a digester"
     },
     {
-     "level": 2,
+     "level": 0,
      "bullet": "",
-     "text": "{{8}} into a digester Leave the mixture until the {{9}} is completed Capture the gas emitted by the digester and use {{10}} to transport it to individual homes Then use the gas for cooking as well as making water fit for human consumption"
+     "text": "↓"
+    },
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "Leave the mixture until the {{9}} is completed"
+    },
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "↓"
+    },
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "Capture the gas emitted by the digester and use {{10}} to transport it to individual homes"
+    },
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "↓"
+    },
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "Then use the gas for cooking as well as making water fit for human consumption"
     }
    ],
    "noteTitle": "Generating biogas for domestic use in Dunga"
@@ -126,7 +151,7 @@
    },
    {
     "mark": "",
-    "text": "The digesters work a bit like a stomach. The mixture goes in one end - think of it as a mouth - and over the next 20 to 30 days, it goes through a fermentation process and breaks down, giving off gas that comes out the other end. From there, the clean- burning gas is passed through pipes to the point of use, just like traditional domestic gas. In Dunga, the machines produce enough gas to serve about 60% of the village's population. It is used in domestic stoves and for other household tasks such as purifying water and incubating chicks."
+    "text": "The digesters work a bit like a stomach. The mixture goes in one end - think of it as a mouth - and over the next 20 to 30 days, it goes through a fermentation process and breaks down, giving off gas that comes out the other end. From there, the clean-burning gas is passed through pipes to the point of use, just like traditional domestic gas. In Dunga, the machines produce enough gas to serve about 60% of the village's population. It is used in domestic stoves and for other household tasks such as purifying water and incubating chicks."
    },
    {
     "mark": "",
@@ -138,7 +163,7 @@
    },
    {
     "mark": "",
-    "text": "How much better the biogas stoves will be for the community's health still needs more research, says Dominic Kahumbu Wanjihia, Biogas lnternational's chief executive. But unless the price of the machines drops, it's pretty clear that most communities will never be able to afford any, since they sell for about $750."
+    "text": "How much better the biogas stoves will be for the community's health still needs more research, says Dominic Kahumbu Wanjihia, Biogas International's chief executive. But unless the price of the machines drops, it's pretty clear that most communities will never be able to afford any, since they sell for about $750."
    },
    {
     "mark": "",

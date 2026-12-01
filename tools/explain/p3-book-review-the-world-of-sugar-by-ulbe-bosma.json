@@ -1,0 +1,87 @@
+{
+ "id": "p3-book-review-the-world-of-sugar-by-ulbe-bosma",
+ "q": {
+  "27": {
+   "ev": [
+    "It has also been massively subsidised and sold at artificially low prices on world markets, threatening the livelihood of producers of cane sugar."
+   ],
+   "why": "Đoạn 1: đường củ cải được trợ giá mạnh và bán giá thấp giả tạo trên thị trường thế giới, đe dọa người trồng mía → tức là đường củ cải được làm cho cạnh tranh hơn → B. Bài không nói đường mía tốt hơn (C), không nói về quan hệ quốc tế (A) hay vùng trồng mới (D)."
+  },
+  "28": {
+   "ev": [
+    "Towards the end of the 19th century, the British started to import beet sugar from continental Europe. Only in the 20th century was there a move to develop a national beet sugar industry."
+   ],
+   "why": "Đoạn 2 kể nguồn đường của Anh thay đổi qua các thời kỳ: đường mía từ thuộc địa, rồi từ Cuba, Brazil, rồi đường củ cải từ châu Âu, cuối cùng tự sản xuất → A."
+  },
+  "29": {
+   "ev": [
+    "Contrary to popular belief, cane sugar production was never just restricted to large, dedicated plantations owned by rich men."
+   ],
+   "why": "Đoạn 3: 'Contrary to popular belief' – người viết sửa một quan niệm sai rằng mía chỉ trồng ở đồn điền lớn của người giàu, ví dụ ở Java nông dân nhỏ trồng mía xen lúa → C."
+  },
+  "30": {
+   "ev": [
+    "He shows that we could always have done without sugar and that today we have many alternative sources of sweetness."
+   ],
+   "why": "Đoạn cuối: Bosma cho thấy loài người lẽ ra luôn có thể sống không cần đường, nay có nhiều nguồn ngọt khác, kết hợp với đoạn 7 nói về tác hại của đường → thông điệp: đường có hại và không cần thiết → A."
+  },
+  "31": {
+   "ev": [
+    "German beet fields employed Polish workers; Mexicans and many others, including Sicilians, were vital to US sugar production."
+   ],
+   "why": "Tóm tắt: ở Đức và Mỹ, ngành đường dựa vào ___. Bài: dùng 'imported labour', công nhân Ba Lan ở Đức, người Mexico và Sicily ở Mỹ → lao động nhập cư → H (migrant workers)."
+  },
+  "32": {
+   "ev": [
+    "the book is about the continuity of the use of traditional methods on small farms. In the mid 20th-century, this type of sugar production dominated in South Asia and Latin America."
+   ],
+   "why": "Tóm tắt: ở Nam Á và Mỹ Latinh, ___ vẫn tiếp tục. Bài: phương pháp truyền thống trên trang trại nhỏ vẫn duy trì và chiếm ưu thế ở đó → E (small-scale cultivation). Không chọn F vì bài không chê phương pháp là lạc hậu."
+  },
+  "33": {
+   "ev": [
+    "This is also a history of capitalists and sugar dynasties, as well as corporations that in some cases have remained influential over very long periods."
+   ],
+   "why": "Tóm tắt: ngành đường có sự tham gia của ___ muốn bảo vệ thị trường. Bài: các nhà tư bản, dòng họ và tập đoàn đường có ảnh hưởng lớn → I (powerful individuals and businesses)."
+  },
+  "34": {
+   "ev": [
+    "Great firms and great interests have had profound influence on the policies of states."
+   ],
+   "why": "Tóm tắt: ở Cuba, ngành đường có ảnh hưởng lớn tới ___. Bài: các công ty lớn ảnh hưởng sâu sắc tới chính sách của nhà nước (states), giới tư sản đường đóng vai trò lớn trong chính trị → A (national governments)."
+  },
+  "35": {
+   "ev": [
+    "their interests were consequently protected by trade barriers and subsidies"
+   ],
+   "why": "Tóm tắt: để bảo vệ lợi ích nhà sản xuất, người ta lập ra ___. Bài: lợi ích của họ được bảo vệ bằng hàng rào thương mại và trợ giá → G (financial controls)."
+  },
+  "36": {
+   "ev": [
+    "In the battle for control of the industry, it was inevitably the poor countries which came off worse."
+   ],
+   "why": "Tóm tắt: hệ quả là ___ bị thiệt. Bài: các nước nghèo 'came off worse' (poor countries = less wealthy nations) → C."
+  },
+  "37": {
+   "ev": [
+    "now new techniques, varieties, fertilisers, irrigation systems and much more have turned gleaming white sugar into a ubiquitous chemical"
+   ],
+   "why": "Câu hỏi: đường có số lượng lớn nhờ nhiều tiến bộ nông nghiệp. Bài: kỹ thuật, giống mới, phân bón, thủy lợi biến đường thành thứ có ở khắp nơi (ubiquitous) → YES."
+  },
+  "38": {
+   "ev": [],
+   "why": "Bài chỉ nói đường từng được coi là xa xỉ (Once regarded as a luxury) rồi được quảng bá như nguồn năng lượng; không nói lúc đầu các nhà quảng cáo quảng bá đường như sản phẩm xa xỉ → NOT GIVEN."
+  },
+  "39": {
+   "ev": [
+    "And the recent past has seen worrying new developments in mass sweetening."
+   ],
+   "why": "Câu hỏi: siro ngô nhiều fructose là bước phát triển tích cực. Người viết gọi đây là 'worrying new developments' và nói nó được coi là nguyên nhân hàng đầu gây béo phì → NO."
+  },
+  "40": {
+   "ev": [
+    "It is now widely consumed, having been adopted in the making of soft drinks and a large number of processed foods"
+   ],
+   "why": "Câu hỏi: siro ngô có trong nhiều thực phẩm chế biến. Bài: được dùng trong nước ngọt và 'a large number of processed foods' → YES."
+  }
+ }
+}

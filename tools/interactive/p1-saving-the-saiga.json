@@ -16,7 +16,22 @@
     {
      "level": 0,
      "bullet": "•",
-     "text": "has a large bulbous nose with swollen nostrils that keep {{1}} out lower the temperature of its {{2}} in summer warm the air entering its lungs in winter"
+     "text": "has a large bulbous nose with swollen nostrils that"
+    },
+    {
+     "level": 2,
+     "bullet": "",
+     "text": "keep {{1}} out"
+    },
+    {
+     "level": 2,
+     "bullet": "",
+     "text": "lower the temperature of its {{2}} in summer"
+    },
+    {
+     "level": 2,
+     "bullet": "",
+     "text": "warm the air entering its lungs in winter"
     },
     {
      "level": 0,
@@ -36,7 +51,12 @@
     {
      "level": 0,
      "bullet": "•",
-     "text": "expansion of farms and settlements, causing reduction in the size of the saiga's {{5}}"
+     "text": "expansion of farms and settlements, causing"
+    },
+    {
+     "level": 2,
+     "bullet": "",
+     "text": "reduction in the size of the saiga's {{5}}"
     },
     {
      "level": 2,
@@ -114,7 +134,7 @@
    },
    {
     "mark": "",
-    "text": "Then there is the risk of disease. In 2015, an outbreak of haemorrhagic septicaemia, caused by the normally harmless bacterium Pasteure//a multocida, killed over 75% of the global adult saiga population in just three weeks. In 2017, 60% of the Mongolian saiga population - a subspecies found nowhere else in the world - was killed by a virus that spilled over from livestock. These so-called mass mortality events represent an unpredictable and serious threat to the species."
+    "text": "Then there is the risk of disease. In 2015, an outbreak of haemorrhagic septicaemia, caused by the normally harmless bacterium Pasteurella multocida, killed over 75% of the global adult saiga population in just three weeks. In 2017, 60% of the Mongolian saiga population - a subspecies found nowhere else in the world - was killed by a virus that spilled over from livestock. These so-called mass mortality events represent an unpredictable and serious threat to the species."
    },
    {
     "mark": "",
@@ -126,7 +146,7 @@
    },
    {
     "mark": "",
-    "text": "So, how many saiga are there now? By 2000, the global saiga population had hit an all- time low of just 21,000 individuals. There was some recovery in the first decade of the new millennium but this was then crushed by devastating mass mortality events that saw the loss of hundreds of thousands of the species. But thanks to the intervention of the Altyn Dala Conservation Initiative, the most recent episodes in the ongoing story of the saiga have been relatively uplifting. Three years ago, the Ustyurt Plateau population in Kazakhstan experienced its largest mass birth of saiga calves in many years. An aerial census two years ago recorded an estimated 842,000 saiga across Kazakhstan as a whole, and according to an aerial survey earlier this year, the saiga population in Kazakhstan now exceeds 1.9 million. The world's strangest-looking antelope remains critically endangered, but the direction of travel is positive."
+    "text": "So, how many saiga are there now? By 2000, the global saiga population had hit an all-time low of just 21,000 individuals. There was some recovery in the first decade of the new millennium but this was then crushed by devastating mass mortality events that saw the loss of hundreds of thousands of the species. But thanks to the intervention of the Altyn Dala Conservation Initiative, the most recent episodes in the ongoing story of the saiga have been relatively uplifting. Three years ago, the Ustyurt Plateau population in Kazakhstan experienced its largest mass birth of saiga calves in many years. An aerial census two years ago recorded an estimated 842,000 saiga across Kazakhstan as a whole, and according to an aerial survey earlier this year, the saiga population in Kazakhstan now exceeds 1.9 million. The world's strangest-looking antelope remains critically endangered, but the direction of travel is positive."
    }
   ]
  }

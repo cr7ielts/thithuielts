@@ -6,7 +6,7 @@
    "from": 31,
    "to": 40,
    "kind": "gap",
-   "instruction": "Write ONE WORD ONLY for each answer.",
+   "instruction": "Complete the notes below. Write ONE WORD ONLY for each answer.",
    "notes": [
     {
      "level": 0,
@@ -31,7 +31,12 @@
     {
      "level": 0,
      "bullet": "•",
-     "text": "A study reviewed data from about 100 {{32}} and found that listening to music improved hospital patients' sense of wellbeing."
+     "text": "A study reviewed data from about 100 {{32}} and found that listening to music"
+    },
+    {
+     "level": 2,
+     "bullet": "",
+     "text": "improved hospital patients' sense of wellbeing."
     },
     {
      "level": 2,
@@ -41,12 +46,7 @@
     {
      "level": 0,
      "bullet": "•",
-     "text": "The patients in the study all listened to music with a {{33}}"
-    },
-    {
-     "level": 1,
-     "bullet": "",
-     "text": "effect."
+     "text": "The patients in the study all listened to music with a {{33}} effect."
     },
     {
      "level": 0,
