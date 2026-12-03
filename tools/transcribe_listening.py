@@ -14,8 +14,8 @@ T = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(T, 'transcripts')
 JS = os.path.join(T, '..', 'js', 'data', 'bank-listening.js')
 
-src = open(JS, encoding='utf8').read()
-bank = [json.loads(l.strip().rstrip(',')) for l in src.split('LISTENING_BANK = [')[1].split('\n];')[0].splitlines() if l.strip().startswith('{')]
+import align_listening
+bank = align_listening.bank_items()[0]   # gồm cả đề mới nhập (bank-listening-new.js, audio ở media/listening/)
 force = '--force' in sys.argv
 want = {a for a in sys.argv[1:] if not a.startswith('--')}
 
@@ -38,7 +38,7 @@ for t in bank:
         s = int(m.group(1))
         out = os.path.join(OUT, f"{t['id']}-s{s}.json")
         if os.path.exists(out) and not force: continue
-        audio = os.path.join(ROOT, f['src'])
+        audio = os.path.join(T, '..', *f['path'].split('/')) if f['path'].startswith('media/') else os.path.join(ROOT, f['src'])
         if not os.path.exists(audio):
             print('thiếu audio', audio); continue
         # mồi bằng đáp án của section: model chép đúng tên riêng, số nhà… nên dò mốc đáp án chính xác hơn

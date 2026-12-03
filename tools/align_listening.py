@@ -21,10 +21,16 @@ STOP = set('a an the of to and or in on at for with by from is are was were be b
 
 
 def bank_items():
-    s = open(os.path.join(PROJ, 'js', 'data', 'bank-listening.js'), encoding='utf8').read()
-    rows = lambda name: [json.loads(l.strip().rstrip(',')) for l in s.split(f'{name} = [')[1].split('\n];')[0].splitlines()
-                         if l.strip().startswith('{')]
-    return rows('LISTENING_BANK'), rows('LISTENING_SECTIONS')
+    """đề Listening cả bộ + section lẻ: bank-listening.js và đề mới nhập (bank-listening-new.js)"""
+    tests, secs = [], []
+    for f, a, b in (('bank-listening.js', 'LISTENING_BANK', 'LISTENING_SECTIONS'), ('bank-listening-new.js', 'NEW_LISTENING_BANK', 'NEW_LISTENING_SECTIONS')):
+        p = os.path.join(PROJ, 'js', 'data', f)
+        if not os.path.exists(p): continue
+        s = open(p, encoding='utf8').read()
+        rows = lambda name: [json.loads(l.strip().rstrip(',')) for l in s.split(f'{name} = [')[1].split('\n];')[0].splitlines()
+                             if l.strip().startswith('{')] if f'{name} = [' in s else []
+        tests += rows(a); secs += rows(b)
+    return tests, secs
 
 
 def norm(w):

@@ -1,0 +1,77 @@
+{
+ "id": "p1-do-animals-dream",
+ "q": {
+  "1": {
+   "ev": [
+    "researchers compared the brain patterns of rats running through a maze when awake with their brain patterns during REM sleep"
+   ],
+   "why": "Bảng: loài có mẫu sóng não giống nhau khi hoạt động và khi ngủ, cho thấy đang mơ. Bài: sóng não của chuột (rats) khi chạy mê cung và khi ngủ REM rất giống nhau → rats."
+  },
+  "2": {
+   "ev": [
+    "REM sleep activity was high in brain regions involved in processing visual information"
+   ],
+   "why": "Bảng: khi ngủ, chim bồ câu có hoạt động ở vùng não xử lý thông tin ___. Bài: 'processing visual information' → visual."
+  },
+  "3": {
+   "ev": [
+    "which do not shut down their entire brain when they sleep, but only half of it, keeping the rest awake"
+   ],
+   "why": "Bảng: cá voi, cá heo vẫn giữ ___ bộ não thức khi ngủ. Bài: chỉ tắt một nửa não, nửa còn lại thức → half."
+  },
+  "4": {
+   "ev": [
+    "It's thought that they don't experience REM sleep because during REM sleep animals are more vulnerable to extremes of temperature."
+   ],
+   "why": "Bảng: không ngủ REM vì nó ảnh hưởng tới độ nhạy với ___. Bài: khi ngủ REM, động vật dễ bị tổn thương bởi nhiệt độ khắc nghiệt → temperature."
+  },
+  "5": {
+   "ev": [
+    "They also show no sign of REM sleep, suggesting that they may only experience non-REM dreams, which are less vivid."
+   ],
+   "why": "Bảng: giấc mơ của chúng có lẽ không ___ lắm. Bài: chỉ có giấc mơ non-REM 'which are less vivid' → vivid."
+  },
+  "6": {
+   "ev": [
+    "It is believed that when events are replayed in dreams, this helps to integrate memories into longer-term storage."
+   ],
+   "why": "Câu hỏi: mơ lại trải nghiệm giúp tạo ký ức lâu dài. Bài: khi sự kiện được 'phát lại' trong mơ, nó giúp đưa ký ức vào bộ nhớ dài hạn → TRUE."
+  },
+  "7": {
+   "ev": [
+    "We are quick to interpret the twitching limbs and quiet barks of sleeping dogs, but the truth is that we don't know if there is an internal experience of chasing rabbits that comes along with that."
+   ],
+   "why": "Câu hỏi: giờ đã biết được chó đang mơ gì. Bài: ta hay đoán, nhưng thật ra không biết chó có trải nghiệm bên trong như vậy không → FALSE."
+  },
+  "8": {
+   "ev": [],
+   "why": "Bài kể Scheel quay phim tài liệu và quan sát bạch tuộc Heidi, sau đó có báo cáo khác về bạch tuộc Costello, nhưng không nói phim của Scheel ảnh hưởng tới các nghiên cứu khác → NOT GIVEN."
+  },
+  "9": {
+   "ev": [
+    "squirted ink as though he were being attacked by a predator"
+   ],
+   "why": "Câu hỏi: Costello phản ứng như đang đi săn. Bài: Costello phun mực như thể bị kẻ săn mồi tấn công (đang gặp ác mộng, bị săn chứ không đi săn). Con 'như đang đuổi cua' là Heidi → FALSE."
+  },
+  "10": {
+   "ev": [
+    "He argues that as well as outward behaviour, brain imaging is needed to show that the octopuses are replaying sequences of activities from their waking lives in dreams."
+   ],
+   "why": "Câu hỏi: Scheel cho rằng cần nghiên cứu thêm. Bài: nghiên cứu ác mộng chỉ dựa trên một con; ông nói cần thêm chụp ảnh não để chứng minh → TRUE."
+  },
+  "11": {
+   "ev": [
+    "The trouble is that we will never be able to experience any animal's dreams. That goes for other humans' dreams too."
+   ],
+   "why": "Câu hỏi: ta sắp có thể chia sẻ giấc mơ của người khác. Bài: ta sẽ không bao giờ trải nghiệm được giấc mơ của động vật, và với giấc mơ của người khác cũng vậy → FALSE."
+  },
+  "12": {
+   "ev": [],
+   "why": "Bài nói con người mơ chủ yếu bằng hình ảnh, chó định hướng bằng mùi, nhện dựa vào rung động; không nhắc tới thính giác trong giấc mơ của loài nào → NOT GIVEN."
+  },
+  "13": {
+   "ev": [],
+   "why": "Đoạn cuối chỉ nói hiểu mục đích giấc mơ ở động vật có thể giúp hiểu giấc mơ của người; không nói mức độ quan tâm tới lý do con người mơ đã tăng lên → NOT GIVEN."
+  }
+ }
+}

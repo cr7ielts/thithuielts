@@ -1,0 +1,489 @@
+{
+ "id": "cambridge-ielts-21-test-1",
+ "kind": "listening",
+ "groups": [
+  {
+   "from": 1,
+   "to": 6,
+   "kind": "gap",
+   "instruction": "Complete the table below. Write ONE WORD AND/OR A NUMBER for each answer.",
+   "noteTitle": "Oyster Bay Sailing Club Courses",
+   "notes": [
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "Taster day"
+    },
+    {
+     "level": 1,
+     "bullet": "•",
+     "text": "What you learn: introduction to sailing"
+    },
+    {
+     "level": 1,
+     "bullet": "•",
+     "text": "Cost: £120 if booking one place"
+    },
+    {
+     "level": 1,
+     "bullet": "•",
+     "text": "Other information: small groups (max {{1}} people)"
+    },
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "Level 1"
+    },
+    {
+     "level": 1,
+     "bullet": "•",
+     "text": "What you learn: basic theory, e.g. understanding the {{2}} and tides; basic sailing skills including {{3}} information"
+    },
+    {
+     "level": 1,
+     "bullet": "•",
+     "text": "Cost: £200; {{4}} available for club members; all inclusive (plus a useful {{5}})"
+    },
+    {
+     "level": 1,
+     "bullet": "•",
+     "text": "Other information: a {{6}} at the end of the course for all participants"
+    }
+   ]
+  },
+  {
+   "from": 7,
+   "to": 10,
+   "kind": "gap",
+   "instruction": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+   "noteTitle": "General information",
+   "notes": [
+    {
+     "level": 0,
+     "bullet": "•",
+     "text": "Participants must be able to swim."
+    },
+    {
+     "level": 0,
+     "bullet": "•",
+     "text": "Bring suitable clothing, a {{7}} and toiletries (e.g. shampoo)."
+    },
+    {
+     "level": 0,
+     "bullet": "•",
+     "text": "There is a {{8}} at the club."
+    },
+    {
+     "level": 0,
+     "bullet": "•",
+     "text": "Online training {{9}} are recommended."
+    },
+    {
+     "level": 0,
+     "bullet": "•",
+     "text": "{{10}} are available for course participants."
+    }
+   ]
+  },
+  {
+   "from": 11,
+   "to": 16,
+   "kind": "letter",
+   "instruction": "Choose the correct letter, A, B or C. Working as a makeup trainee",
+   "questions": [
+    {
+     "n": 11,
+     "text": "What should trainees always expect to get when working on low budget short films?",
+     "options": [
+      {
+       "v": "A",
+       "t": "travel expenses"
+      },
+      {
+       "v": "B",
+       "t": "a minimum wage"
+      },
+      {
+       "v": "C",
+       "t": "meals"
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "text": "According to the speaker, on big budget films trainees may get experience of",
+     "options": [
+      {
+       "v": "A",
+       "t": "makeup for special effects."
+      },
+      {
+       "v": "B",
+       "t": "working with different ethnicities."
+      },
+      {
+       "v": "C",
+       "t": "creating a variety of hair styles."
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "text": "The speaker says a problem for makeup artists is",
+     "options": [
+      {
+       "v": "A",
+       "t": "dealing with difficult directors."
+      },
+      {
+       "v": "B",
+       "t": "being shouted at by their supervisor."
+      },
+      {
+       "v": "C",
+       "t": "waiting around for hours doing nothing."
+      }
+     ]
+    },
+    {
+     "n": 14,
+     "text": "How did the speaker feel when she met famous actors for the first time?",
+     "options": [
+      {
+       "v": "A",
+       "t": "very shy"
+      },
+      {
+       "v": "B",
+       "t": "very proud"
+      },
+      {
+       "v": "C",
+       "t": "very disappointed"
+      }
+     ]
+    },
+    {
+     "n": 15,
+     "text": "What advice does the speaker give about makeup kits?",
+     "options": [
+      {
+       "v": "A",
+       "t": "Always carry a basic kit with you."
+      },
+      {
+       "v": "B",
+       "t": "Only buy the best products for a makeup kit."
+      },
+      {
+       "v": "C",
+       "t": "Ask other makeup artists to check your kit."
+      }
+     ]
+    },
+    {
+     "n": 16,
+     "text": "What advice does the speaker give about creating a portfolio?",
+     "options": [
+      {
+       "v": "A",
+       "t": "Keep print and digital photos."
+      },
+      {
+       "v": "B",
+       "t": "Only include a small selection of photos."
+      },
+      {
+       "v": "C",
+       "t": "Get permission to use photos."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "from": 17,
+   "to": 20,
+   "kind": "letter",
+   "instruction": "What ability is required for each of the following duties? Write the correct letter, A, B, or C, next to Questions 17-20.",
+   "bank": [
+    {
+     "v": "A",
+     "t": "being well-organised"
+    },
+    {
+     "v": "B",
+     "t": "being flexible"
+    },
+    {
+     "v": "C",
+     "t": "working quickly"
+    }
+   ],
+   "questions": [
+    {
+     "n": 17,
+     "text": "Prepping an actor"
+    },
+    {
+     "n": 18,
+     "text": "Continuity"
+    },
+    {
+     "n": 19,
+     "text": "General"
+    },
+    {
+     "n": 20,
+     "text": "Applying makeup"
+    }
+   ]
+  },
+  {
+   "from": 21,
+   "to": 22,
+   "kind": "multi",
+   "instruction": "Choose TWO letters, A-E. Which TWO features of the lecture on ocean biodiversity had the greatest impact on the students?",
+   "options": [
+    {
+     "v": "A",
+     "t": "the references to local problems"
+    },
+    {
+     "v": "B",
+     "t": "the broad focus of the examples"
+    },
+    {
+     "v": "C",
+     "t": "the practical suggestions for solutions"
+    },
+    {
+     "v": "D",
+     "t": "the type of issues discussed"
+    },
+    {
+     "v": "E",
+     "t": "the implications for government policy"
+    }
+   ]
+  },
+  {
+   "from": 23,
+   "to": 24,
+   "kind": "multi",
+   "instruction": "Choose TWO letters, A-E. Which TWO details about the research project particularly impressed the students?",
+   "options": [
+    {
+     "v": "A",
+     "t": "the team's previous successes"
+    },
+    {
+     "v": "B",
+     "t": "its wide geographical scale"
+    },
+    {
+     "v": "C",
+     "t": "the use of new technology"
+    },
+    {
+     "v": "D",
+     "t": "the extensive statistical evidence"
+    },
+    {
+     "v": "E",
+     "t": "the large range of specialists involved"
+    }
+   ]
+  },
+  {
+   "from": 25,
+   "to": 30,
+   "kind": "letter",
+   "instruction": "What is the students' opinion of each of the following resources related to ocean biodiversity? Choose SIX answers from the box and write the correct letter, A-H, next to Questions 25-30. Opinions",
+   "bank": [
+    {
+     "v": "A",
+     "t": "This is aimed at a very specialist audience."
+    },
+    {
+     "v": "B",
+     "t": "This is now rather outdated."
+    },
+    {
+     "v": "C",
+     "t": "This was an effective description of a new danger."
+    },
+    {
+     "v": "D",
+     "t": "This suggests possible ways to improve the situation."
+    },
+    {
+     "v": "E",
+     "t": "This does not give a balanced account."
+    },
+    {
+     "v": "F",
+     "t": "This is too predictable to be useful."
+    },
+    {
+     "v": "G",
+     "t": "This gives insufficient evidence for its claims."
+    },
+    {
+     "v": "H",
+     "t": "This gives a clear explanation of the problems."
+    }
+   ],
+   "questions": [
+    {
+     "n": 25,
+     "text": "Article on invasive lionfish"
+    },
+    {
+     "n": 26,
+     "text": "Documentary on microplastics"
+    },
+    {
+     "n": 27,
+     "text": "Podcast on ocean pollution"
+    },
+    {
+     "n": 28,
+     "text": "Book on coastal ecosystems"
+    },
+    {
+     "n": 29,
+     "text": "Article on metal toxicity"
+    },
+    {
+     "n": 30,
+     "text": "Podcast on floating marine cities"
+    }
+   ]
+  },
+  {
+   "from": 31,
+   "to": 40,
+   "kind": "gap",
+   "instruction": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+   "notes": [
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "Three resources which are essential for industrial civilisation"
+    },
+    {
+     "level": 0,
+     "bullet": "•",
+     "text": "{{31}}"
+    },
+    {
+     "level": 0,
+     "bullet": "•",
+     "text": "fossil fuels"
+    },
+    {
+     "level": 0,
+     "bullet": "•",
+     "text": "rubber"
+    },
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "Natural rubber"
+    },
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "This mainly comes from the Para rubber tree, now cultivated in South-East Asia."
+    },
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "The supply is limited because"
+    },
+    {
+     "level": 0,
+     "bullet": "•",
+     "text": "the growth of the tree is {{32}}"
+    },
+    {
+     "level": 0,
+     "bullet": "•",
+     "text": "production cannot easily be adjusted because of increasing or decreasing {{33}}"
+    },
+    {
+     "level": 0,
+     "bullet": "•",
+     "text": "the tree only grows near the {{34}}"
+    },
+    {
+     "level": 0,
+     "bullet": "•",
+     "text": "extracting the latex (rubber) is labour-intensive"
+    },
+    {
+     "level": 0,
+     "bullet": "•",
+     "text": "it is very difficult to {{35}} rubber after production."
+    },
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "New threats include"
+    },
+    {
+     "level": 0,
+     "bullet": "•",
+     "text": "lack of genetic diversity, leading to danger of disease caused by a {{36}}"
+    },
+    {
+     "level": 0,
+     "bullet": "•",
+     "text": "a shift to the cultivation of palm oil"
+    },
+    {
+     "level": 0,
+     "bullet": "•",
+     "text": "extreme {{37}} events"
+    },
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "Synthetic rubber"
+    },
+    {
+     "level": 0,
+     "bullet": "•",
+     "text": "may be used for engine parts and cooking utensils"
+    },
+    {
+     "level": 0,
+     "bullet": "•",
+     "text": "is less {{38}} than natural rubber"
+    },
+    {
+     "level": 0,
+     "bullet": "•",
+     "text": "is unsuitable for many purposes e.g. the tyres of aircraft."
+    },
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "An alternative source of natural rubber"
+    },
+    {
+     "level": 0,
+     "bullet": "•",
+     "text": "A wild flower (a type of dandelion) has rubber in its {{39}}"
+    },
+    {
+     "level": 0,
+     "bullet": "•",
+     "text": "It can be grown in many locations and does not require good {{40}}"
+    }
+   ],
+   "noteTitle": "Sources of rubber"
+  }
+ ]
+}
