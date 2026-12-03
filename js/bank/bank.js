@@ -418,6 +418,12 @@ function practiceUI(ctx, kind, item, files, urls, hw = null, inter = null, proct
       flags: draft.load(ctx.user.uid, flagKey)?.data || [], timer,
       onFlags: (list) => draft.save(ctx.user.uid, flagKey, list),
     });
+    // hình trong đề chỉ hiện ở Part có câu cần hình (điền bản đồ / sơ đồ), không treo ở mọi Part
+    if (figure && exam.byPart && !inter.paperFirst) {
+      const figParts = new Set(inter.groups.filter((g) => /\b(map|plan|diagram|flow-?chart)\b/i.test(g.instruction || ""))
+        .map((g) => Math.ceil(g.from / 10)));
+      if (figParts.size) { const showFig = (p) => figure.classList.toggle("hidden", !figParts.has(p)); exam.onPart(showFig); showFig(1); }
+    }
     if (inter.passage || inter.passages) paper.append(exam.paper);   // Listening không có bài đọc -> câu hỏi chiếm cả bề ngang
     // Listening cả đề: mỗi lần một Part, chỉ hiện audio của Part đó
     if (exam.byPart) {
@@ -510,6 +516,19 @@ function practiceUI(ctx, kind, item, files, urls, hw = null, inter = null, proct
   return el("div", { class: "stack" }, bar, split, exam ? exam.nav : null);
 }
 
+// file cùng web (media/… trên hosting) chưa được đưa lên: hosting trả 404 hoặc trang index.html thay cho PDF
+async function notOnServer(url) {
+  try {
+    if (new URL(url, location.href).origin !== location.origin) return false;   // file trên Storage: để PDF.js tự báo
+    const r = await fetch(url, { cache: "no-store" });
+    if (r.status === 404) return true;
+    if (!r.ok) return false;
+    if (/text\/html/i.test(r.headers.get("content-type") || "")) { r.body?.cancel(); return true; }
+    r.body?.cancel();
+    return false;
+  } catch { return false; }
+}
+
 /* ----- Trình xem PDF (PDF.js — chạy được cả trên điện thoại) ----- */
 // hai CDN: mạng của học sinh có thể chặn cái thứ nhất
 const PDFJS_CDNS = [
@@ -539,6 +558,7 @@ function pdfViewer(url, title, pages = null, hlStore = null, keyInside = false) 
   const box = el("div", { class: "bank-pdf" }, el("div", { class: "muted small", style: "padding:16px" }, L("Đang mở đề…", "Opening the test paper…")));
   let tries = 0;
   const open = async () => {
+    if (await notOnServer(url)) { const e = new Error("Missing PDF"); e.name = "MissingPDFException"; throw e; }
     const pdfjs = await loadPdfJs();
     const doc = await pdfjs.getDocument({ url }).promise;
     box.innerHTML = "";
@@ -585,11 +605,22 @@ function pdfViewer(url, title, pages = null, hlStore = null, keyInside = false) 
   };
   open().catch((err) => {
     console.error("PDF", err);
+    if (notUploaded(err)) { showMissing(); return; }
     if (++tries < 2) { setTimeout(() => open().catch(showError), 1200); return; }   // lỗi mạng chốc lát -> tự thử lại một lần
     showError(err);
   });
 
+  // file đề chưa có trên web (hosting trả về trang web thay cho PDF / 404): báo nhẹ nhàng, không hiện lỗi đỏ
+  function notUploaded(err) { return /InvalidPDF|MissingPDF/.test(err?.name || "") || /Invalid PDF structure|Missing PDF/i.test(String(err?.message)); }
+  function showMissing() {
+    box.innerHTML = "";
+    box.append(el("div", { class: "notice", style: "margin:12px" },
+      el("div", { class: "strong" }, L("Trang đề có hình (bản đồ, sơ đồ) chưa được tải lên web.", "The test-paper page with the picture (map, diagram) hasn't been uploaded yet.")),
+      el("div", { class: "tiny muted", style: "margin-top:6px" }, L("Giáo viên sẽ bổ sung sớm. Các câu khác vẫn làm bình thường.", "Your teacher will add it soon. You can still do the other questions."))));
+  }
+
   async function showError(err) {
+    if (notUploaded(err)) { showMissing(); return; }
     box.innerHTML = "";
     const retry = el("button", { class: "btn btn-sm btn-primary", onclick: () => { tries = 0; box.innerHTML = ""; box.append(el("div", { class: "muted small", style: "padding:16px" }, L("Đang mở lại…", "Trying again…"))); open().catch(showError); } },
       icon("refresh"), L("Thử lại", "Try again"));
