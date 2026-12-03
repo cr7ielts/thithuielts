@@ -204,3 +204,19 @@ body:has(.login-stack) {
 :root[data-theme="dark"] .login-lang .lang-toggle { background: #2a3220; }
 :root[data-theme="dark"] code { color: var(--ink); }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) code { color: var(--ink); } }
+
+/* ---- unslop polish (2026-12): nhãn chữ thường, chữ nhẹ hơn, khối Vấn đề/Cách xử lý trung tính ---- */
+h1, h2, h3, h4, .topbar-title { font-weight: 600; }
+.login-body h1 { font-size: 1.75rem; line-height: 1.2; text-wrap: balance; }
+.btn { font-family: var(--font-ui); font-weight: 600; letter-spacing: 0; }
+.field-label { text-transform: none; letter-spacing: 0; font-size: .875rem; font-weight: 600; color: var(--ink-2); margin: 0 0 8px; }
+.divider { text-transform: none; letter-spacing: 0; font-size: .8125rem; font-weight: 500; }
+.divider::before, .divider::after { height: 1px; }
+.login-feats { gap: 8px 16px; margin-top: 24px; }
+.feat { background: none; border: 0; padding: 0; font-size: .875rem; font-weight: 500; color: var(--ink-2); }
+.feat .i { color: var(--moss-d); }
+.showcase-problem, .showcase-fix { background: var(--paper-v); border: 1px solid var(--line); border-radius: 12px; padding: 16px 20px; }
+.showcase-tag { text-transform: none; letter-spacing: 0; font-size: .8125rem; font-weight: 600; color: var(--ink-2); display: inline-flex; align-items: center; gap: 8px; }
+.showcase-tag::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: currentColor; }
+.showcase-tag.bad { color: #9a4a32; }
+.showcase-tag.good { color: var(--moss-d); }

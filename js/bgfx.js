@@ -25,7 +25,7 @@
   }
 
   const leafC = ["#6b7a2a", "#4f6b34", "#8a8a3a", "#a3ad5c", "#b08a3a", "#8c5a2c"];
-  layer("vintage", small ? 7 : 13, (i) => item("fx-fall", { x: rnd(0, 100).toFixed(1) + "%", s: rnd(14, 26).toFixed(0) + "px", c: leafC[i % 6],
+  layer("vintage", 0, (i) => item("fx-fall", { x: rnd(0, 100).toFixed(1) + "%", s: rnd(14, 26).toFixed(0) + "px", c: leafC[i % 6],
     d: rnd(16, 28).toFixed(1) + "s", dl: (-rnd(0, 28)).toFixed(1) + "s", sw: rnd(2.5, 4.5).toFixed(1) + "s", dx: rnd(-120, 120).toFixed(0) + "px" }, leaf));
 
   const petalC = ["#f9a8d4", "#fbcfe8", "#f472b6", "#fda4af", "#e9d5ff"];

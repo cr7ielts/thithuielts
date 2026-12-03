@@ -357,11 +357,11 @@ function loginView() {
   };
   const demoTeacher = el("input", { type: "checkbox", id: "demo-teacher" });
 
-  const cat = createCat({ size: 170, mood: "idle", say: L("Meo! Mình là i-melts", "Meow! I'm i-melts") });
+  const cat = createCat({ size: 170, mood: "idle", say: L("Meo, mình là i-melts", "Meow, I'm i-melts") });
   nameInput.addEventListener("focus", () => cat.setMood("wow", 1200));
 
   const body = el("div", { class: "login-body" },
-    el("h1", {}, L("Chào mừng bạn", "Welcome")),
+    el("h1", {}, L("Thi thử IELTS giống hệt trên máy", "IELTS mock tests that feel like the computer exam")),
     el("p", { class: "muted", style: "margin-bottom:22px" },
       L("Đăng nhập để làm đề thi thử, ôn từ vựng và lưu lại tiến độ của bạn.",
         "Sign in to take mock tests, practise vocabulary and keep track of your progress.")),
