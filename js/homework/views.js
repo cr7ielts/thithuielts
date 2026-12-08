@@ -571,7 +571,9 @@ async function bankWorkArea(ctx, a, sub, teacher) {
       !hide && sub.details ? el("div", { class: "sheet-grid" }, sub.details.map((d) =>
         el("div", { class: "sheet-cell " + (d.ok ? "ok" : "bad") }, el("span", { class: "qnum" }, d.n),
           el("span", { class: "strong" }, d.given || L("(trống)", "(blank)")), d.ok ? null : el("span", { class: "ans-key tiny" }, d.key)))) : null,
-      hide ? null : el("div", {}, el("button", { class: "btn", onclick: () => ctx.go(route) }, icon("refresh"), L("Luyện lại (không tính điểm)", "Practise again (not marked)"))));
+      hide ? null : el("div", { class: "row wrap", style: "gap:8px" },
+        sub.details ? el("button", { class: "btn btn-primary", onclick: () => ctx.go(`${route}/review`, { submission: sub }) }, icon("cards"), L("Xem lại & giải thích", "Review & explanations")) : null,
+        el("button", { class: "btn", onclick: () => ctx.go(route) }, icon("refresh"), L("Luyện lại (không tính điểm)", "Practise again (not marked)"))));
     return card;
   }
   card.append(
@@ -1301,7 +1303,9 @@ function reviewRow(ctx, a, r, key, autoScore, working = null) {
   if (a.type === "bank" && s.details) {
     details.append(el("div", { class: "sheet-grid" }, s.details.map((d) =>
       el("div", { class: "sheet-cell " + (d.ok ? "ok" : "bad") }, el("span", { class: "qnum" }, d.n),
-        el("span", { class: "strong" }, d.given || "—"), d.ok ? null : el("span", { class: "ans-key tiny" }, d.key)))));
+        el("span", { class: "strong" }, d.given || "—"), d.ok ? null : el("span", { class: "ans-key tiny" }, d.key)))),
+      el("div", {}, el("button", { class: "btn btn-sm", onclick: () => ctx.go(`bank/${a.bank.kind}/${a.bank.id}/review`, { submission: s }) },
+        icon("cards"), L("Xem lại bài này kèm giải thích", "Open this attempt with explanations"))));
   }
   if (a.type === "speaking") {
     if (s.analysis) details.append(aiReport(s.analysis, { forTeacher: true }));
