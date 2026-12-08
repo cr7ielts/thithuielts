@@ -53,3 +53,4 @@ Vanilla JS (ES modules, không build) + Firebase (Auth, Firestore, Storage, Host
 - 5 bài Reading dự đoán chưa có: The Dunedin study, Dark Chocolate's Health-giving Benefits, IQ Scores, Lawrence Johnston and Hidcote Garden, Neanderthal Technology.
 - Phiên âm cặp từ "a / b" trong `vocab-evu.js`/`vocab-ows.js` chỉ có của từ đầu.
 - Xem lại đề thi thử Listening ghép (`mockl`) chưa có lời thoại / nghe lại.
+- Reading lỗi ghép nhầm nội dung bài khác (chưa có giải thích, cần file đề gốc để dựng lại): `p2-improving-sensory-perception` (đoạn B là chữ bài đạp xe), `p2-public-art-programs-research-update` (câu 20–23 là câu hỏi bài về sức ý chí), `p1-the-importance-of-icebergs-to-ocean-life` (câu 1–13 là câu hỏi bài Robert FitzRoy). 3 bài chỉ PDF chưa có giải thích: keeping-an-eye-on-shoppers, roller-coaster, elephant-communication.
