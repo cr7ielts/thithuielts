@@ -225,8 +225,9 @@ export function examView(data, item, answers, onChange, opts = {}) {
   }
 
   paint();
-  setPart(1);
-  return { paper, sheet, nav: dock, flags, byPart, setPart, jump, onPart: (f) => partListeners.push(f),
+  // section lẻ (vd câu 11–20) không có Part 1: mở Part đầu tiên có câu hỏi
+  setPart(partBoxes.size ? Math.min(...partBoxes.keys()) : 1);
+  return { paper, sheet, nav: dock, flags, byPart, setPart, jump, part: () => curPart, onPart: (f) => partListeners.push(f),
     blanks: () => numbers.filter((n) => !answered(n)).length, blankList: () => numbers.filter((n) => !answered(n)), flagged: () => [...flags].sort((a, b) => a - b) };
 }
 

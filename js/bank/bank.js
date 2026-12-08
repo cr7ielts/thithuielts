@@ -422,14 +422,14 @@ function practiceUI(ctx, kind, item, files, urls, hw = null, inter = null, proct
     if (figure && exam.byPart && !inter.paperFirst) {
       const figParts = new Set(inter.groups.filter((g) => /\b(map|plan|diagram|flow-?chart)\b/i.test(g.instruction || ""))
         .map((g) => Math.ceil(g.from / 10)));
-      if (figParts.size) { const showFig = (p) => figure.classList.toggle("hidden", !figParts.has(p)); exam.onPart(showFig); showFig(1); }
+      if (figParts.size) { const showFig = (p) => figure.classList.toggle("hidden", !figParts.has(p)); exam.onPart(showFig); showFig(exam.part()); }
     }
     if (inter.passage || inter.passages) paper.append(exam.paper);   // Listening không có bài đọc -> câu hỏi chiếm cả bề ngang
     // Listening cả đề: mỗi lần một Part, chỉ hiện audio của Part đó
     if (exam.byPart) {
       const rows = [...paper.querySelectorAll(".bank-audio-row[data-part]")].filter((r) => r.dataset.part);
       const showAudio = (p) => rows.forEach((r) => r.classList.toggle("hidden", r.dataset.part !== String(p)));
-      if (rows.length) { exam.onPart(showAudio); showAudio(1); }
+      if (rows.length) { exam.onPart(showAudio); showAudio(exam.part()); }
     }
     sheet = el("div", { class: "bank-sheet cdi" }, figure || "", exam.sheet);
   } else {
