@@ -165,6 +165,12 @@ service cloud.firestore {
     }
 
     // Kho meme nhận xét giáo viên tự tải lên: ai đăng nhập cũng xem (để học sinh thấy meme), chỉ giáo viên thêm / xoá
+    // Cài đặt chung (giao diện giáo viên chọn): ai cũng đọc được, kể cả trang đăng nhập
+    match /settings/{sid} {
+      allow read:  if true;
+      allow write: if isAdmin();
+    }
+
     match /memes/{mid} {
       allow read:  if request.auth != null;
       allow write: if isAdmin();

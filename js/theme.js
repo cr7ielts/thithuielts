@@ -53,3 +53,25 @@ export function setSkin(id) {
     if (l) l.disabled = !skin.css.includes(n);
   }
 }
+
+// ---------- Giao diện chung do giáo viên chọn ----------
+// Firestore settings/site { skin }. Học sinh luôn theo skin này (vẫn tự chọn Sáng/Tối được).
+let siteSkin = null;
+export const getSiteSkin = () => siteSkin;
+
+export async function loadSiteSkin(initFirebase, isConfigured) {
+  if (!isConfigured) return null;
+  try {
+    const { db, dbMod } = await initFirebase();
+    const snap = await dbMod.getDoc(dbMod.doc(db, "settings", "site"));
+    const k = snap.exists() ? snap.data().skin : null;
+    if (SKINS.some((s) => s.id === k)) { siteSkin = k; if (getSkin() !== k) setSkin(k); }
+  } catch (e) { console.warn("Không đọc được giao diện chung:", e); }
+  return siteSkin;
+}
+
+export async function saveSiteSkin(initFirebase, id) {
+  const { db, dbMod } = await initFirebase();
+  await dbMod.setDoc(dbMod.doc(db, "settings", "site"), { skin: id, updatedAt: Date.now() }, { merge: true });
+  siteSkin = id;
+}

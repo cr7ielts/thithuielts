@@ -6,7 +6,7 @@ import { ensureStudentProfile, listMySubmissions } from "./store.js";
 import { DURATION, BRAND, ALLOW_EMAIL_SIGNUP } from "./config.js";
 import { createCat, catLogoSVG } from "./cat.js";
 import { L, getLang, setLang } from "./i18n.js";
-import { getThemePref, setThemePref, SKINS, getSkin, setSkin } from "./theme.js";
+import { getThemePref, setThemePref, SKINS, getSkin, setSkin, getSiteSkin, loadSiteSkin, saveSiteSkin } from "./theme.js";
 import { mountBackground } from "./bgfloat.js";
 import { renderListening } from "./skills/listening.js";
 import { renderReading } from "./skills/reading.js";
@@ -87,6 +87,7 @@ async function init() {
   }
 
   const { auth, authMod } = await initFirebase();
+  loadSiteSkin(initFirebase, isConfigured);
   signOutFn = () => authMod.signOut(auth);
   authMod.onAuthStateChanged(auth, async (u) => {
     if (u && !u.displayName && pendingName) {
@@ -692,12 +693,22 @@ init();
 // Bảng chọn bộ giao diện + sáng/tối/theo máy
 function openSkinMenu(anchor) {
   document.querySelector(".skin-menu")?.remove();
+  const teacher = isConfigured && user && isAdmin(user);
+  const locked = isConfigured && !teacher && !!getSiteSkin();
   const menu = el("div", { class: "skin-menu", role: "dialog", "aria-label": L("Giao diện", "Theme") });
   const draw = () => {
     menu.replaceChildren(
       el("h4", {}, L("Bộ giao diện", "Theme")),
-      el("div", { class: "skin-grid" }, SKINS.map((k) => el("button", { class: "skin-opt" + (getSkin() === k.id ? " on" : ""),
-        onclick: () => { setSkin(k.id); draw(); } }, el("span", { class: "skin-sw", style: `background:${k.sw}` }), L(k.vi, k.en)))),
+      locked ? el("p", { class: "muted small" }, L("Giao diện do giáo viên chọn cho cả lớp.", "Your teacher chose the theme for the class."))
+      : el("div", { class: "skin-grid" }, SKINS.map((k) => el("button", { class: "skin-opt" + (getSkin() === k.id ? " on" : ""),
+        onclick: async () => {
+          setSkin(k.id); draw();
+          if (teacher) {
+            try { await saveSiteSkin(initFirebase, k.id); toast(L("Đã áp giao diện này cho mọi học sinh.", "Applied this theme for all students."), "ok"); }
+            catch (e) { toast(L("Chưa lưu được cho học sinh: ", "Couldn't save for students: ") + e.message, "err", 6000); }
+          }
+        } }, el("span", { class: "skin-sw", style: `background:${k.sw}` }), L(k.vi, k.en)))),
+      teacher ? el("p", { class: "muted small" }, L("Bạn chọn giao diện nào thì học sinh cũng thấy giao diện đó.", "Students see whichever theme you pick.")) : null,
       el("h4", {}, L("Độ sáng", "Brightness")),
       el("div", { class: "skin-modes" }, [["light", L("Sáng", "Light")], ["dark", L("Tối", "Dark")], ["auto", L("Theo máy", "Auto")]].map(([m, t]) =>
         el("button", { class: getThemePref() === m ? "on" : "", onclick: () => { setThemePref(m); draw(); } }, t))));
