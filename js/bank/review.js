@@ -97,6 +97,19 @@ export function renderBankReview(ctx, kind, id, sub = null) {
         const exps = await Promise.all(item.subs.map((x) => loadExplain(x.id)));
         if (exps.some(Boolean)) exp = { q: Object.assign({}, ...exps.map((e) => e?.q || {})) };
       }
+      if (kind === "mockl") {
+        // mỗi section lấy từ một đề khác: ghép lời thoại + mốc nghe lại + giải thích của section đó (S1 của đề này, S2 của đề kia…)
+        const lx = await Promise.all(item.subs.map((x) => loadListenExplain("section", x)));
+        const data = { parts: {}, q: {} }, parts = [];
+        item.subs.forEach((x, i) => {
+          const e = lx[i], s = x.section;
+          if (!e || !e.data.parts?.[s]) return;
+          data.parts[s] = e.data.parts[s];
+          for (const [n, q] of Object.entries(e.data.q || {})) if (q.s === s) data.q[n] = q;
+          parts.push(s);
+        });
+        if (parts.length) lexp = { data, parts };
+      }
     } else {
       [inter, exp, lexp] = await Promise.all([loadInteractive(id), kind === "reading" ? loadExplain(id) : null,
         kind === "reading" ? null : loadListenExplain(kind, item)]);
