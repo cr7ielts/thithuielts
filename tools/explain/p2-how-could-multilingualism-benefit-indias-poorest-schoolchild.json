@@ -1,0 +1,81 @@
+{
+ "id": "p2-how-could-multilingualism-benefit-indias-poorest-schoolchild",
+ "q": {
+  "14": {
+   "ev": [
+    "as more than 20 million people go about their daily lives"
+   ],
+   "why": "Tóm tắt: Delhi có một ___ và đi trên phố sẽ nghe nhiều thứ tiếng. Bài: đường phố đông đúc với hơn 20 triệu người → dân số đông → I (dense population)."
+  },
+  "15": {
+   "ev": [
+    "many millions more have recently made India's capital their home"
+   ],
+   "why": "Tóm tắt: một số người sống cả đời ở Delhi, số khác là ___. Bài: hàng triệu người khác mới chuyển tới thủ đô gần đây → J (new immigrants)."
+  },
+  "16": {
+   "ev": [
+    "having moved from surrounding neighbourhoods, cities and states or across the country"
+   ],
+   "why": "Tóm tắt: dù đến từ một ___ hay từ bên kia đất nước. Bài: chuyển tới từ các khu lân cận (surrounding neighbourhoods) hoặc từ khắp đất nước → H (nearby district)."
+  },
+  "17": {
+   "ev": [
+    "often in the hope of gaining better jobs and a better life"
+   ],
+   "why": "Tóm tắt: họ đến để tìm những thứ như ___ tốt hơn. Bài: hy vọng có việc làm tốt hơn (better jobs) → B (employment opportunities)."
+  },
+  "18": {
+   "ev": [
+    "The overriding aim of the four-year project, called 'Multilingualism and Multiliteracy', is to find out why"
+   ],
+   "why": "Tóm tắt: ___ của nghiên cứu là tìm hiểu vì sao… Bài: 'The overriding aim' (mục tiêu chính) → E (primary objective)."
+  },
+  "19": {
+   "ev": [
+    "the many benefits of speaking more than one language, observed in schools in Europe for instance, do not apply to many of India's schoolchildren"
+   ],
+   "why": "Tóm tắt: học sinh đa ngữ Ấn Độ không có ___ như học sinh đa ngữ ở châu Âu. Bài: những lợi ích (benefits) thấy ở trường châu Âu lại không có ở nhiều học sinh Ấn Độ → F (similar advantages)."
+  },
+  "20": {
+   "ev": [
+    "over 50% of children in Standard 5 [ten-year-olds] cannot read a Standard 2 [seven-year-olds] task fluently, and just under 50% of them cannot solve a Standard 2 subtraction task"
+   ],
+   "why": "Câu hỏi: học sinh 10 tuổi làm bài đọc tốt hơn bài toán. Bài: hơn 50% không đọc trôi chảy, còn chưa tới 50% không làm được phép trừ → kết quả đọc kém hơn toán → NO."
+  },
+  "21": {
+   "ev": [],
+   "why": "Bài chỉ nói việc bỏ học ảnh hưởng nhiều hơn tới học sinh nữ; không nói Tsimpli gặp khó khăn khi thuyết phục nữ sinh tham gia nghiên cứu → NOT GIVEN."
+  },
+  "22": {
+   "ev": [
+    "Tsimpli and her colleagues are investigating whether these low learning outcomes could be caused by an Indian school system where the language that children are taught in often differs from the language used at home."
+   ],
+   "why": "Câu hỏi: nhóm muốn biết kết quả học kém có liên quan tới việc học bằng ngôn ngữ không quen thuộc không. Bài: họ đang tìm hiểu liệu kết quả thấp có phải do ngôn ngữ giảng dạy khác ngôn ngữ ở nhà → YES."
+  },
+  "23": {
+   "ev": [
+    "They intend to look not only at test results, but also at variables such as the standard of schooling, the environment and the teaching practices themselves."
+   ],
+   "why": "Câu hỏi: nhóm quyết định không nghiên cứu tác động của phương pháp giảng dạy. Bài: họ sẽ xem xét cả 'the teaching practices themselves' → NO."
+  },
+  "24": {
+   "ev": [
+    "the medium of instruction used in schools, especially English, may hold back those children who have little familiarity with, or exposure to, the language before starting school and outside of school life"
+   ],
+   "why": "Đoạn này: dạy bằng tiếng Anh có thể kìm hãm trẻ ít tiếp xúc với tiếng Anh, và với trẻ ở vùng kinh tế thấp đó có thể không phải cách học tốt nhất → trẻ nghèo có thể càng thiệt thòi khi học bằng tiếng Anh → C."
+  },
+  "25": {
+   "ev": [
+    "We are not suggesting that English be withdrawn - that ship has sailed - but we perhaps have to think more about learner needs."
+   ],
+   "why": "'That ship has sailed' = đã quá muộn để thay đổi. Tsimpli nói không đề xuất bỏ tiếng Anh, vì đã quá muộn để loại bỏ hẳn tiếng Anh khỏi nhà trường → D."
+  },
+  "26": {
+   "ev": [
+    "an unanticipated finding has been that children from slum backgrounds do not seem to lag behind children from other urban poor backgrounds"
+   ],
+   "why": "Điều bất ngờ (unanticipated): trẻ khu ổ chuột không kém trẻ nghèo đô thị khác, có khi còn giỏi hơn ở toán và đọc viết → D. A (trí thông minh như nhau) có trong bài nhưng không phải điều bất ngờ."
+  }
+ }
+}

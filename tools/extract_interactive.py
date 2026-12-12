@@ -557,7 +557,8 @@ def check(data, item):
         if g['kind'] == 'heading' and len(g.get('bank', [])) < (g['to'] - g['from'] + 1): bad.append(f"{g['from']}-{g['to']}: thiếu danh sách heading")
         if g['kind'] == 'multi' and len(g.get('options', [])) < 4: bad.append(f"{g['from']}-{g['to']}: thiếu phương án")
         if g['kind'] == 'letter' and not g.get('bank') and not all(q.get('options') for q in g.get('questions', [])) \
-           and not para_matching(g, item, marks):
+           and not para_matching(g, item, marks) \
+           and not re.search(r'(?i)label the (?:map|plan|diagram)', g.get('instruction', '')):   # bản đồ: chữ cái A–I nằm trên hình
             bad.append(f"{g['from']}-{g['to']}: thiếu phương án A/B/C")
         for q in g.get('questions', []):
             if not q['text']: bad.append(f"câu {q['n']}: trống")

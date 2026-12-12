@@ -1,0 +1,124 @@
+{
+ "id": "cambridge-ielts-21-test-4-s2",
+ "kind": "section",
+ "groups": [
+  {
+   "from": 11,
+   "to": 12,
+   "kind": "multi",
+   "instruction": "In which TWO areas of the business exhibition did James Craig promote his company last year?",
+   "options": [
+    {
+     "v": "A",
+     "t": "the Digital Marketing Centre"
+    },
+    {
+     "v": "B",
+     "t": "the TalkCon Zone"
+    },
+    {
+     "v": "C",
+     "t": "the Breakout area"
+    },
+    {
+     "v": "D",
+     "t": "the Business Village"
+    },
+    {
+     "v": "E",
+     "t": "the Business Connections Zone"
+    }
+   ]
+  },
+  {
+   "from": 13,
+   "to": 14,
+   "kind": "multi",
+   "instruction": "Which TWO facts are given about discounts on popular brands available to exhibitors?",
+   "options": [
+    {
+     "v": "A",
+     "t": "They are available to all members of exhibiting companies."
+    },
+    {
+     "v": "B",
+     "t": "They can be used for both food and clothing."
+    },
+    {
+     "v": "C",
+     "t": "They only apply if people spend at least £400."
+    },
+    {
+     "v": "D",
+     "t": "They can be used by family members."
+    },
+    {
+     "v": "E",
+     "t": "The percentage saved is always the same."
+    }
+   ]
+  },
+  {
+   "from": 15,
+   "to": 20,
+   "kind": "letter",
+   "instruction": "Which topic will each of the following speakers focus on? Choose SIX answers from the box and write the correct letter, A-G, next to Questions 15-20. Topics",
+   "bank": [
+    {
+     "v": "A",
+     "t": "Supporting job seekers"
+    },
+    {
+     "v": "B",
+     "t": "Dealing with personal problems"
+    },
+    {
+     "v": "C",
+     "t": "Effects of an unexpectedly rapid expansion"
+    },
+    {
+     "v": "D",
+     "t": "A global range of business experiences"
+    },
+    {
+     "v": "E",
+     "t": "Coping with financial set-backs"
+    },
+    {
+     "v": "F",
+     "t": "Developing a company in response to changing markets"
+    },
+    {
+     "v": "G",
+     "t": "Combining business success with contributions to charities"
+    }
+   ],
+   "questions": [
+    {
+     "n": 15,
+     "text": "Jim Clowrie"
+    },
+    {
+     "n": 16,
+     "text": "David France"
+    },
+    {
+     "n": 17,
+     "text": "Oliver Stanton"
+    },
+    {
+     "n": 18,
+     "text": "Francesca Heptonstall"
+    },
+    {
+     "n": 19,
+     "text": "Salman Khan"
+    },
+    {
+     "n": 20,
+     "text": "Annie Craven"
+    }
+   ]
+  }
+ ]
+}
