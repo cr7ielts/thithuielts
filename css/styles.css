@@ -2070,3 +2070,7 @@ body:not(.hl-on):not(.hl-erasing) .news-para { cursor: help; }
 .mini-stat .ms-body > .ms-k:not(.inline) { display: none !important; }
 .home-hero { min-height: 0; }
 .home-hero h1 { margin-bottom: 18px; }
+
+/* bản đồ / sơ đồ ngay trong nhóm câu (Listening label the map/plan) */
+.cdi-fig { margin: 10px 0 14px; padding: 10px; background: #fff; border: 2px solid var(--line); border-radius: var(--r); text-align: center; }
+.cdi-fig img { display: block; max-width: min(100%, 560px); height: auto; margin: 0 auto; }

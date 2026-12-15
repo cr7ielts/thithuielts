@@ -420,7 +420,10 @@ function practiceUI(ctx, kind, item, files, urls, hw = null, inter = null, proct
     });
     // bản đồ / sơ đồ đặt ngay dưới đề bài của nhóm câu cần hình, mở sẵn (gập ở đầu trang thì học sinh không thấy)
     const FIG_RE = /\b(map|plan|diagram|flow-?chart)\b/i;
-    const figGroup = figure && !inter.paperFirst && inter.groups.find((g) => FIG_RE.test(g.instruction || ""));
+    // nhóm nào đã có ảnh riêng (g.img) thì không cần trang PDF; mọi nhóm cần hình đều có ảnh -> bỏ hẳn khung PDF
+    const figGroups = inter.groups.filter((g) => FIG_RE.test(g.instruction || ""));
+    if (figure && !inter.paperFirst && figGroups.length && figGroups.every((g) => g.img)) figure = null;
+    const figGroup = figure && !inter.paperFirst && figGroups.find((g) => !g.img);
     const figBox = figGroup && exam.sheet.querySelector(`.cdi-group[data-from="${figGroup.from}"]`);
     if (figBox) {
       figure.open = true;
@@ -429,7 +432,7 @@ function practiceUI(ctx, kind, item, files, urls, hw = null, inter = null, proct
     }
     // hình trong đề chỉ hiện ở Part có câu cần hình (điền bản đồ / sơ đồ), không treo ở mọi Part
     if (figure && exam.byPart && !inter.paperFirst) {
-      const figParts = new Set(inter.groups.filter((g) => /\b(map|plan|diagram|flow-?chart)\b/i.test(g.instruction || ""))
+      const figParts = new Set(inter.groups.filter((g) => !g.img && FIG_RE.test(g.instruction || ""))
         .map((g) => Math.ceil(g.from / 10)));
       if (figParts.size) { const showFig = (p) => figure.classList.toggle("hidden", !figParts.has(p)); exam.onPart(showFig); showFig(exam.part()); }
     }

@@ -244,7 +244,9 @@ function groupBlock(g, item, answers, change, flagUI, qNodes) {
   const box = el("div", { class: "cdi-group", dataset: { from: String(g.from) } },
     el("div", { class: "cdi-group-head" },
       el("strong", {}, `${L("Câu", g.to > g.from ? "Questions" : "Question")} ${g.from}${g.to > g.from ? `–${g.to}` : ""}`),
-      g.instruction ? el("div", { class: "cdi-instr" }, g.instruction) : null));
+      g.instruction ? el("div", { class: "cdi-instr" }, g.instruction) : null),
+    // bản đồ / sơ đồ vẽ lại sạch (ảnh trong img/maps/), thay cho trang PDF có chữ chìm
+    g.img ? el("figure", { class: "cdi-fig" }, el("img", { src: g.img, alt: g.imgAlt || "", loading: "lazy" })) : null);
 
   // khung đáp án dùng chung (heading / matching)
   if (g.bank?.some((o) => o.t)) {   // khung chữ cái trống (đề chỉ có trên trang PDF) thì khỏi liệt kê

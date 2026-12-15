@@ -28,7 +28,7 @@ Vanilla JS (ES modules, không build) + Firebase (Auth, Firestore, Storage, Host
 ## Dữ liệu
 - Reading: `js/data/bank-reading.js`, `bank-vol8.js`, `bank-vol9.js`, `bank-extra.js` (đề sưu tầm).
 - Listening: `js/data/bank-listening.js` (`LISTENING_BANK` cả đề, `LISTENING_SECTIONS` từng section).
-- Nội dung làm trên máy: `tools/interactive/<id>.json` → `python tools/gen_interactive.py` → `js/data/interactive/` + `bank-interactive.js`. **Sửa ở `tools/interactive`**, sửa thẳng `js/data/interactive` sẽ bị ghi đè.
+- Nội dung làm trên máy: `tools/interactive/<id>.json` → `python tools/gen_interactive.py` → `js/data/interactive/` + `bank-interactive.js`. **Sửa ở `tools/interactive`**, sửa thẳng `js/data/interactive` sẽ bị ghi đè. Bản đồ/sơ đồ sạch (không chữ chìm): ảnh ở `img/maps/`, gắn vào nhóm câu bằng `"img"` + `"imgAlt"` (hiện ngay dưới đề bài nhóm; mọi nhóm cần hình có ảnh thì bỏ khung trang PDF).
 - Giải thích Reading: `tools/explain/<id>.json` → `python tools/gen_explain.py` (dẫn chứng phải có nguyên văn trong bài).
 - Giải thích Listening: transcript `tools/transcripts/` + `tools/explain_listening/` → `gen_explain_listening.py`.
 - Từ vựng: `js/data/vocab.js` (bộ IELTS, series `ielts`), `vocab-evu.js` (English Vocabulary in Use, `evu`), `vocab-ows.js` (Oxford Word Skills, `ows`). Mỗi từ `[word, ipa, pos, vi, def, example]`; `def` rỗng thì web dùng nghĩa Việt. Phiên âm 2 bộ sách sinh tự động từ từ điển CMU.
