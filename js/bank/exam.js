@@ -241,7 +241,7 @@ function flagBtn(ns, flagUI) {
 
 /* ----- một nhóm câu hỏi ----- */
 function groupBlock(g, item, answers, change, flagUI, qNodes) {
-  const box = el("div", { class: "cdi-group" },
+  const box = el("div", { class: "cdi-group", dataset: { from: String(g.from) } },
     el("div", { class: "cdi-group-head" },
       el("strong", {}, `${L("Câu", g.to > g.from ? "Questions" : "Question")} ${g.from}${g.to > g.from ? `–${g.to}` : ""}`),
       g.instruction ? el("div", { class: "cdi-instr" }, g.instruction) : null));

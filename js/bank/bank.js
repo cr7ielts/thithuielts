@@ -418,6 +418,15 @@ function practiceUI(ctx, kind, item, files, urls, hw = null, inter = null, proct
       flags: draft.load(ctx.user.uid, flagKey)?.data || [], timer,
       onFlags: (list) => draft.save(ctx.user.uid, flagKey, list),
     });
+    // bản đồ / sơ đồ đặt ngay dưới đề bài của nhóm câu cần hình, mở sẵn (gập ở đầu trang thì học sinh không thấy)
+    const FIG_RE = /\b(map|plan|diagram|flow-?chart)\b/i;
+    const figGroup = figure && !inter.paperFirst && inter.groups.find((g) => FIG_RE.test(g.instruction || ""));
+    const figBox = figGroup && exam.sheet.querySelector(`.cdi-group[data-from="${figGroup.from}"]`);
+    if (figBox) {
+      figure.open = true;
+      figBox.querySelector(".cdi-group-head")?.after(figure);
+      figure = null;
+    }
     // hình trong đề chỉ hiện ở Part có câu cần hình (điền bản đồ / sơ đồ), không treo ở mọi Part
     if (figure && exam.byPart && !inter.paperFirst) {
       const figParts = new Set(inter.groups.filter((g) => /\b(map|plan|diagram|flow-?chart)\b/i.test(g.instruction || ""))
