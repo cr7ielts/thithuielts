@@ -1,0 +1,81 @@
+{
+ "id": "p3-decision-making-and-happiness",
+ "q": {
+  "28": {
+   "ev": [
+    "When satisficers find an item that meets their standards, they stop looking."
+   ],
+   "why": "Người 'thoả mãn' (satisficer) dừng tìm khi gặp món đạt tiêu chuẩn → B."
+  },
+  "29": {
+   "ev": [
+    "\"maximizers\" (those who always aim to make the best possible choice)"
+   ],
+   "why": "Maximizer tìm lựa chọn 'tốt nhất', satisficer tìm lựa chọn 'đủ tốt'; bài không nói nhóm nào mua đồ đắt nhất → D (cả hai đều không)."
+  },
+  "30": {
+   "ev": [
+    "they take longer to decide what to buy"
+   ],
+   "why": "Người 'tối đa hoá' (maximizer) so sánh nhiều và mất nhiều thời gian quyết định → A."
+  },
+  "31": {
+   "ev": [
+    "Then we had several thousand people rate themselves from 1 to 7"
+   ],
+   "why": "Hàng nghìn người (gồm cả hai nhóm) tham gia bảng hỏi; sau đó họ mới được phân loại → C."
+  },
+  "32": {
+   "ev": [
+    "Although some choice is undoubtedly better than none, more is not always better than less."
+   ],
+   "why": "Nhiều lựa chọn hơn không phải lúc nào cũng làm ta hạnh phúc hơn → FALSE."
+  },
+  "33": {
+   "ev": [],
+   "why": "Bài không đề cập sự khác biệt kết quả theo giới tính → NOT GIVEN."
+  },
+  "34": {
+   "ev": [
+    "people respond much more strongly to losses than gains"
+   ],
+   "why": "Con người phản ứng với mất mát mạnh hơn nhiều so với được lợi → TRUE."
+  },
+  "35": {
+   "ev": [
+    "The latter's \"good enough\" philosophy can survive thoughts about opportunity costs."
+   ],
+   "why": "Triết lý 'đủ tốt' thuộc về satisficer, ngược hẳn với tiêu chuẩn 'tốt nhất' của maximizer → FALSE."
+  },
+  "36": {
+   "ev": [
+    "Not surprisingly, we also found that people with high regret sensitivity tend to be maximizers."
+   ],
+   "why": "Người dễ hối tiếc thường là maximizer → có tương quan → TRUE."
+  },
+  "37": {
+   "ev": [
+    "Recent research offers insight into why many people end up unhappy rather than pleased when their options expand."
+   ],
+   "why": "Bài nói về mối quan hệ giữa sự lựa chọn và hạnh phúc → B."
+  },
+  "38": {
+   "ev": [
+    "individuals with high maximization scores experienced less satisfaction with life and were less happy"
+   ],
+   "why": "Bảng hỏi cho thấy maximizer kém hạnh phúc hơn → A."
+  },
+  "39": {
+   "ev": [
+    "the full-price payers would experience more regret if they did not use the tickets"
+   ],
+   "why": "Người trả giá đầy đủ sẽ hối tiếc hơn nếu không dùng vé đắt → D."
+  },
+  "40": {
+   "ev": [
+    "To increase the sense of happiness, we can decide to restrict our options when the decision is not crucial."
+   ],
+   "why": "Để hạnh phúc hơn, hãy hạn chế lựa chọn khi quyết định không quan trọng → C."
+  }
+ }
+}

@@ -1,0 +1,81 @@
+{
+ "id": "p1-thomas-young-the-last-man-who-knew-everything",
+ "q": {
+  "1": {
+   "ev": [
+    "the phrase, which Robinson uses as the title of his biography of Young, also serves as the subtitle of two other recent biographies"
+   ],
+   "why": "Cụm từ 'người cuối cùng biết mọi thứ' cũng được dùng cho Joseph Leidy và Athanasius Kircher → TRUE."
+  },
+  "2": {
+   "ev": [
+    "a man who was a child prodigy but who, unlike many remarkable children, did not fade into obscurity as an adult"
+   ],
+   "why": "Không giống nhiều thần đồng khác, Young không bị lu mờ khi trưởng thành → điều này không bình thường → FALSE."
+  },
+  "3": {
+   "ev": [
+    "Young's skill as a physician, however, did not equal his talent as a scholar of natural philosophy or linguistics."
+   ],
+   "why": "Tài làm bác sĩ của Young không bằng tài khoa học và ngôn ngữ → FALSE."
+  },
+  "4": {
+   "ev": [
+    "His opinions were sought by civic and national authorities"
+   ],
+   "why": "Chính quyền thành phố và quốc gia xin ý kiến của ông → TRUE."
+  },
+  "5": {
+   "ev": [
+    "throughout his career he authored numerous other essays, papers and books"
+   ],
+   "why": "Ngoài bài viết cho Britannica, ông còn viết nhiều tiểu luận, bài báo, sách khác → FALSE."
+  },
+  "6": {
+   "ev": [
+    "Young was introduced into elite society, attended the theatre and learned to dance and play the flute."
+   ],
+   "why": "Young đi xem kịch, học khiêu vũ, thổi sáo, cưỡi ngựa → nhiều thú tiêu khiển xã hội → TRUE."
+  },
+  "7": {
+   "ev": [],
+   "why": "Bài không đề cập sức khoẻ của Young những năm cuối đời → NOT GIVEN."
+  },
+  "8": {
+   "ev": [
+    "including 46 biographical entries"
+   ],
+   "why": "Trong 63 bài cho Britannica có 46 bài tiểu sử → 46."
+  },
+  "9": {
+   "ev": [
+    "He presented his first paper, on the human eye"
+   ],
+   "why": "Bài báo đầu tiên của Young viết về mắt người → (the) human eye."
+  },
+  "10": {
+   "ev": [
+    "Young coined the term `Indo-European' to describe the family of languages"
+   ],
+   "why": "Young đặt ra thuật ngữ 'Ấn-Âu' cho họ ngôn ngữ ở châu Âu và bắc Ấn Độ → Indo-European."
+  },
+  "11": {
+   "ev": [
+    "he was greatly encouraged by Richard Brocklesby, a physician and Fellow of the Royal Society. Following Brocklesby's lead, Young decided to pursue a career in medicine."
+   ],
+   "why": "Theo gương Richard Brocklesby, Young quyết định theo nghề y → Richard Brocklesby."
+  },
+  "12": {
+   "ev": [
+    "he had been appointed to a professorship of natural philosophy at the Royal Institution"
+   ],
+   "why": "Young làm giáo sư triết học tự nhiên tại Royal Institution → (the) Royal Institution."
+  },
+  "13": {
+   "ev": [
+    "such as the introduction of gas lighting to London streets"
+   ],
+   "why": "Ông được hỏi ý kiến về việc lắp đèn khí đốt trên đường phố London → gas lighting."
+  }
+ }
+}

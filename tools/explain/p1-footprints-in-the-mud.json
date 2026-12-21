@@ -1,0 +1,81 @@
+{
+ "id": "p1-footprints-in-the-mud",
+ "q": {
+  "1": {
+   "ev": [
+    "Everybody knows that the dinosaurs became extinct as a result of a large asteroid"
+   ],
+   "why": "Tác giả viết 'ai cũng biết' khủng long tuyệt chủng do thiên thạch → không còn nghi ngờ → FALSE."
+  },
+  "2": {
+   "ev": [
+    "turned into the monsters realistically depicted in modern books and movies"
+   ],
+   "why": "Sách và phim mô tả khủng long một cách chân thực (realistically), không phóng đại → FALSE."
+  },
+  "3": {
+   "ev": [],
+   "why": "Bài chỉ nói nhóm Olsen là những người đầu tiên chứng minh việc thống trị xảy ra rất nhanh; không nói nhà khoa học khác bác bỏ ý tưởng này → NOT GIVEN."
+  },
+  "4": {
+   "ev": [
+    "Dinosaur skeletons are rare. Dinosaur footprints are, however, surprisingly abundant."
+   ],
+   "why": "Bộ xương hiếm, dấu chân lại nhiều đáng ngạc nhiên → dấu chân được tìm thấy thường xuyên hơn → TRUE."
+  },
+  "5": {
+   "ev": [
+    "These are recognisable types of footprint that cannot be matched precisely within the species of animal that left them."
+   ],
+   "why": "Ichnotaxa là các kiểu dấu chân KHÔNG khớp chính xác với loài để lại chúng → không xác định chính xác loài → FALSE."
+  },
+  "6": {
+   "ev": [
+    "four march confidently across the boundary into the Jurassic"
+   ],
+   "why": "Bốn nhóm dấu chân vượt qua ranh giới sang kỷ Jura → có nhóm sống sót từ kỷ Tam Điệp sang kỷ Jura → TRUE."
+  },
+  "7": {
+   "ev": [
+    "Dr Olsen and his colleagues suggest that the explanation for this may be a phenomenon called ecological release."
+   ],
+   "why": "Nhóm Olsen cho rằng khủng long to ra nhanh là do hiện tượng 'giải phóng sinh thái' → ecological release."
+  },
+  "8": {
+   "ev": [
+    "local lizards have grown so large that they are often referred to as dragons"
+   ],
+   "why": "Thằn lằn ở đảo Komodo to đến mức thường được gọi là rồng → dragons."
+  },
+  "9": {
+   "ev": [
+    "reach islands where they face no competitors"
+   ],
+   "why": "Bò sát đến những hòn đảo không có đối thủ cạnh tranh nên lớn rất nhanh → competitors."
+  },
+  "10": {
+   "ev": [
+    "It may, of course, have been overlooked."
+   ],
+   "why": "Lý do thứ nhất: hố va chạm có thể đã bị bỏ sót vì hố cũ bị xói mòn, vùi lấp → overlooked."
+  },
+  "11": {
+   "ev": [
+    "Alternatively, it may have vanished."
+   ],
+   "why": "Lý do thứ hai: hố có thể đã biến mất → vanished."
+  },
+  "12": {
+   "ev": [
+    "the ocean floor is constantly recycled by the tectonic processes that bring about continental drift"
+   ],
+   "why": "Đáy đại dương liên tục bị tái tạo bởi các quá trình kiến tạo gây trôi dạt lục địa → tectonic processes."
+  },
+  "13": {
+   "ev": [
+    "This is that the crater is known, but has been misdated."
+   ],
+   "why": "Khả năng thứ ba: hố đã được biết đến nhưng bị xác định sai niên đại → misdated."
+  }
+ }
+}

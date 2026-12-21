@@ -1,0 +1,81 @@
+{
+ "id": "p1-vulcan-the-planet-that-wasnt-there",
+ "q": {
+  "1": {
+   "ev": [
+    "was a major astronomical breakthrough"
+   ],
+   "why": "Việc phát hiện Sao Thiên Vương là một bước đột phá lớn của thiên văn học → TRUE."
+  },
+  "2": {
+   "ev": [
+    "by the early nineteenth century astronomers were confident that they fully understood both gravity and planetary orbits"
+   ],
+   "why": "Đầu thế kỷ 19, các nhà thiên văn tự tin đã hiểu đầy đủ lực hấp dẫn và quỹ đạo → TRUE."
+  },
+  "3": {
+   "ev": [
+    "Many scientists took little interest in his claims"
+   ],
+   "why": "Nhiều nhà khoa học không mấy quan tâm đến tuyên bố của Le Verrier → không được ủng hộ rộng rãi → FALSE."
+  },
+  "4": {
+   "ev": [],
+   "why": "Bài chỉ nói nhóm Galle dùng tính toán của Le Verrier để tìm ra Sao Hải Vương, không nói họ gặp khó khăn khi hiểu tính toán → NOT GIVEN."
+  },
+  "5": {
+   "ev": [
+    "recent research suggests his work was significantly less comprehensive than Le Verrier's"
+   ],
+   "why": "Nghiên cứu của Couch Adams kém toàn diện hơn nhiều so với Le Verrier → FALSE."
+  },
+  "6": {
+   "ev": [
+    "because there was a similar mystery to solve"
+   ],
+   "why": "Le Verrier nghiên cứu Sao Thuỷ vì quỹ đạo của nó có điểm bí ẩn, bất thường → TRUE."
+  },
+  "7": {
+   "ev": [
+    "This was in accordance with the laws of planetary motion known at the time."
+   ],
+   "why": "Khoảng cách từ Sao Thuỷ đến Mặt Trời (46–70 triệu km) phù hợp với các định luật chuyển động → distance."
+  },
+  "8": {
+   "ev": [
+    "as he was focused on searching for sunspots"
+   ],
+   "why": "Lescarbault tập trung tìm vết đen Mặt Trời chứ không săn hành tinh mới → sunspots."
+  },
+  "9": {
+   "ev": [
+    "he didn't own a reliable watch with a second hand"
+   ],
+   "why": "Ông không có đồng hồ đeo tay đáng tin cậy có kim giây → watch."
+  },
+  "10": {
+   "ev": [
+    "Le Verrier had some doubts because of the small size of this supposed planet"
+   ],
+   "why": "Le Verrier nghi ngờ vì kích thước quá nhỏ của hành tinh này → size."
+  },
+  "11": {
+   "ev": [
+    "so it was unlikely to have been missed by other observers with superior equipment"
+   ],
+   "why": "Người quan sát khác có thiết bị tốt hơn khó mà bỏ sót nó → equipment."
+  },
+  "12": {
+   "ev": [
+    "Photography had by then revolutionised astronomy, yet not a single image had captured the tiny planet."
+   ],
+   "why": "Nhiếp ảnh phát triển nhưng không bức ảnh nào chụp được Vulcan → photography."
+  },
+  "13": {
+   "ev": [
+    "Mercury was moving through space that was being `bent' by the Sun's gravity"
+   ],
+   "why": "Einstein chỉ ra lực hấp dẫn của Mặt Trời bẻ cong không gian, ảnh hưởng quỹ đạo Sao Thuỷ → gravity."
+  }
+ }
+}

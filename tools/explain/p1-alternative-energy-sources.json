@@ -1,0 +1,83 @@
+{
+ "id": "p1-alternative-energy-sources",
+ "q": {
+  "1": {
+   "ev": [
+    "It is estimated that biomass will have the largest increase among renewable energy sources"
+   ],
+   "why": "Bài nói biomass sẽ tăng mạnh nhất (80%) đến năm 2020 → một nguồn năng lượng sẽ có tác động lớn trong tương lai → B."
+  },
+  "2": {
+   "ev": [
+    "The high cost of manufacturing fuel cells has prevented the mass use of this valuable energy source."
+   ],
+   "why": "Chi phí sản xuất pin nhiên liệu cao cản trở việc sử dụng rộng rãi → chi phí là trở ngại chính → D. C sai vì gió 'không tạo chất thải hoá học'; F sai vì bài không nói chi phí sản xuất nói chung thấp."
+  },
+  "3": {
+   "ev": [
+    "Wells are drilled into geothermal reservoirs to bring the hot water or steam to the surface."
+   ],
+   "why": "Năng lượng địa nhiệt: khoan giếng để đưa nước nóng/hơi nước từ lòng đất lên → C. B (nước rơi) là thuỷ điện."
+  },
+  "4": {
+   "ev": [
+    "Fuel cells are electrochemical devices that produce electricity through a chemical reaction."
+   ],
+   "why": "Pin nhiên liệu tạo điện bằng phản ứng hoá học, 'không có bộ phận chuyển động' – không dùng tua-bin. Gió, địa nhiệt, thuỷ triều đều dùng tua-bin → D."
+  },
+  "5": {
+   "ev": [
+    "Wind energy is more efficient in windier parts of the country."
+   ],
+   "why": "Bài chỉ nói năng lượng gió hiệu quả hơn ở vùng nhiều gió, không so sánh với các dạng năng lượng khác → NOT GIVEN."
+  },
+  "6": {
+   "ev": [
+    "Wave energy conversion extracts energy from surface waves, from pressure fluctuations below the water surface, or from the full- wave."
+   ],
+   "why": "Năng lượng sóng lấy từ sóng mặt, dao động áp suất dưới mặt nước, toàn bộ sóng và tương tác gió với mặt biển → nhiều nguồn → TRUE."
+  },
+  "7": {
+   "ev": [
+    "Not only do they protect against harmful by-products, but using alternative energy helps to preserve many of the natural resources"
+   ],
+   "why": "Năng lượng thay thế vừa giảm chất thải độc hại vừa bảo tồn tài nguyên → nhiều mục đích → TRUE."
+  },
+  "8": {
+   "ev": [
+    "They are not the result of the burning of fossil fuels or the splitting of atoms."
+   ],
+   "why": "Năng lượng thay thế không đến từ việc đốt nhiên liệu hoá thạch → không nguồn nào cần nhiên liệu hoá thạch → FALSE."
+  },
+  "9": {
+   "ev": [
+    "helping to reduce the amount of toxins that are by-products of energy use"
+   ],
+   "why": "Năng lượng thay thế giúp giảm lượng chất độc sinh ra khi dùng năng lượng → 'cut' = 'reduce' → amount of toxins."
+  },
+  "10": {
+   "ev": [
+    "The use of renewable energy is contributing to our energy supply."
+   ],
+   "why": "Ngoài nhiên liệu hoá thạch và phân tách nguyên tử, năng lượng tái tạo đang góp phần vào nguồn cung → renewable energy."
+  },
+  "11": {
+   "ev": [
+    "Biomass is renewable energy that is produced from organic matter."
+   ],
+   "why": "Biomass được tạo ra từ chất hữu cơ → organic matter."
+  },
+  "12": {
+   "ev": [
+    "Geothermal energy uses heat from within the earth."
+   ],
+   "why": "Năng lượng lấy nhiệt từ lòng đất là năng lượng địa nhiệt → geothermal energy."
+  },
+  "13": {
+   "ev": [
+    "The high cost of manufacturing fuel cells has prevented the mass use of this valuable energy source."
+   ],
+   "why": "Chi phí sản xuất cao khiến pin nhiên liệu chưa được dùng rộng rãi → (high) cost."
+  }
+ }
+}

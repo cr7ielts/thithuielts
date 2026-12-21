@@ -1,0 +1,83 @@
+{
+ "id": "p1-a-decibel-hell",
+ "q": {
+  "1": {
+   "ev": [
+    "hazardous noise is sound that exceeds the time-weighted average of 85 dBA"
+   ],
+   "why": "Theo định nghĩa của NIOSH, tiếng ồn nguy hại là âm thanh vượt mức trung bình 85 dBA → 85 dBA."
+  },
+  "2": {
+   "ev": [
+    "90% of coal miners have hearing impairment by age 52"
+   ],
+   "why": "Nghiên cứu NIOSH cuối thập niên 1990: 90% thợ mỏ than bị suy giảm thính lực ở tuổi 52 (tuổi khá cao) → hearing (impairment)."
+  },
+  "3": {
+   "ev": [
+    "continued exposure to excessive noise can lead to difficulties with high-frequency sound discrimination"
+   ],
+   "why": "Trẻ tiếp xúc tiếng ồn quá mức lâu dài có thể khó phân biệt âm thanh tần số cao → high-frequency."
+  },
+  "4": {
+   "ev": [
+    "exposure to noise caused stomach contractions in healthy human beings"
+   ],
+   "why": "Nghiên cứu năm 1930: tiếng ồn gây co thắt dạ dày ở người khoẻ mạnh → stomach (contractions)."
+  },
+  "5": {
+   "ev": [
+    "countries with cities of at least 250,000 people are creating noise maps of those cities"
+   ],
+   "why": "Ở EU, các thành phố trên 250.000 dân đang lập bản đồ tiếng ồn để hỗ trợ chính sách → noise maps."
+  },
+  "6": {
+   "ev": [
+    "So a change in environment can improve a person's hearing health."
+   ],
+   "why": "William Luxford: ngừng tiếp xúc tiếng ồn thì thính lực thôi giảm; thay đổi môi trường giúp cải thiện thính lực → B."
+  },
+  "7": {
+   "ev": [
+    "Bronzaft stresses that governments worldwide need to increase funding for noise research"
+   ],
+   "why": "Bronzaft nhấn mạnh chính phủ cần tăng ngân sách cho nghiên cứu tiếng ồn → D."
+  },
+  "8": {
+   "ev": [
+    "OSHA does require that any employer with workers overexposed to noise provide protection for those employees"
+   ],
+   "why": "Craig Moulton (OSHA): chủ lao động phải bảo vệ nhân viên khỏi tiếng ồn → C."
+  },
+  "9": {
+   "ev": [
+    "an estimated 12.5% of American children have noise- induced hearing threshold shifts"
+   ],
+   "why": "Trung tâm Kiểm soát và Phòng ngừa Dịch bệnh (CDC) báo cáo 12,5% trẻ em Mỹ bị giảm thính lực do tiếng ồn → E."
+  },
+  "10": {
+   "ev": [
+    "it is estimated that 120 million people worldwide have disabling hearing difficulties"
+   ],
+   "why": "WHO: tổn thương thính lực do tiếng ồn là mối nguy phổ biến nhất trên toàn thế giới, 120 triệu người bị ảnh hưởng → A."
+  },
+  "11": {
+   "ev": [
+    "persuaded the school board to have acoustical tile installed in the classrooms adjacent to the tracks"
+   ],
+   "why": "Hội đồng trường được thuyết phục lắp gạch cách âm (acoustical tile) trong lớp học gần đường ray → dùng vật liệu đặc biệt giảm tiếng ồn → C."
+  },
+  "12": {
+   "ev": [
+    "to help leaders determine noise pollution policies"
+   ],
+   "why": "Bản đồ tiếng ồn giúp lãnh đạo đưa ra chính sách về ô nhiễm tiếng ồn → giúp chính quyền ra quyết định quản lý thành phố → D. Bẫy A: bản đồ chỉ là công cụ, không phải mục tiêu."
+  },
+  "13": {
+   "ev": [
+    "During a single day, people living in a typical urban environment can experience a wide range of sounds in many locations"
+   ],
+   "why": "Đoạn 1 nói con người khó thoát khỏi tiếng ồn và tiếng ồn gây nhiều tác hại sức khoẻ → C The Effects of Living in a Noisy World."
+  }
+ }
+}

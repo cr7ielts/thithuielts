@@ -1,0 +1,83 @@
+{
+ "id": "p1-driving-on-air",
+ "q": {
+  "1": {
+   "ev": [
+    "cars are here to stay"
+   ],
+   "why": "Ô tô vẫn tồn tại, ngành ô tô trị giá hai nghìn tỉ đô → sự phổ biến (popularity) của xe động cơ đốt trong vẫn tiếp tục → M. Cần danh từ sau 'The'."
+  },
+  "2": {
+   "ev": [
+    "No matter how costly, hazardous, or polluting they are"
+   ],
+   "why": "Dù đắt, nguy hiểm, gây ô nhiễm… xe vẫn phổ biến → 'despite there being problems' → O. 'although' không đi với cụm danh từ/V-ing."
+  },
+  "3": {
+   "ev": [
+    "Petrol-electric hybrids, already on the market, are touted as being environmentally friendly"
+   ],
+   "why": "Xe lai xăng–điện được quảng cáo là lựa chọn thay thế thân thiện môi trường → a(n) alternative (danh từ) → J."
+  },
+  "4": {
+   "ev": [
+    "he says they are barely less polluting than combustion-engine vehicles"
+   ],
+   "why": "Negre cho rằng xe lai gần như không ít ô nhiễm hơn xe động cơ đốt trong → 'not much less polluting' → C."
+  },
+  "5": {
+   "ev": [
+    "Negre's secondary aim in creating the Airpod was to bring cars within reach of consumers in the developing world."
+   ],
+   "why": "Mục tiêu thứ hai: đưa ô tô đến tay người tiêu dùng ở các nước đang phát triển → Airpod sẽ có lợi cho họ → benefit → E."
+  },
+  "6": {
+   "ev": [
+    "meaning an Airpod weighs just 220 kilograms"
+   ],
+   "why": "Airpod chỉ nặng 220 kg → K."
+  },
+  "7": {
+   "ev": [
+    "The 180 cc engine of an Airpod allows it to reach a speed of around 70 kilometres per hour"
+   ],
+   "why": "Tốc độ tối đa được xác nhận khoảng 70 km/h → G. 80 km/h là của bản hybrid chưa được thử nghiệm."
+  },
+  "8": {
+   "ev": [
+    "In fact, the same tanks are already installed on natural-gas buses."
+   ],
+   "why": "Bình chứa giống hệt đã được lắp trên xe buýt chạy khí tự nhiên → 'already in use' → L."
+  },
+  "9": {
+   "ev": [
+    "there is a battery-assisted hybrid Airpod, which Negre maintains is capable of reaching 80 kph (50 mph) and travelling around 1500 kilometres"
+   ],
+   "why": "Negre khẳng định bản hybrid đi được khoảng 1500 km với bốn lít xăng → B."
+  },
+  "10": {
+   "ev": [
+    "Then, there are those older people who can no longer afford conventional cars."
+   ],
+   "why": "Ulf Bossel cho rằng Airpod có thể thu hút người lớn tuổi không còn đủ tiền mua xe thông thường → D."
+  },
+  "11": {
+   "ev": [
+    "If the Airpod looked a little sexier, there would be the potential for it to make inroads into the golf buggy sector"
+   ],
+   "why": "Bill Robertson: nếu trông hấp dẫn hơn, Airpod mới có thể chen vào thị trường xe golf → A."
+  },
+  "12": {
+   "ev": [
+    "expressing skepticism about sufficient energy storage under reasonable pressure to drive the car any distance, let alone the alleged 220 kilometres"
+   ],
+   "why": "Hamid Khan hoài nghi xe đi được quãng đường 220 km như nhà sáng chế tuyên bố → C."
+  },
+  "13": {
+   "ev": [
+    "Negre has signed deals to manufacture his car in the US, Latin America, India, and several European countries"
+   ],
+   "why": "Negre đã ký hợp đồng sản xuất xe ở nhiều quốc gia → B."
+  }
+ }
+}

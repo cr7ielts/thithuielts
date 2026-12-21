@@ -1,0 +1,79 @@
+{
+ "id": "p2-the-future-never-dies",
+ "q": {
+  "14": {
+   "ev": [
+    "Many of those fellow species now seem bound to become extinct"
+   ],
+   "why": "Tác giả cho rằng nhiều loài dường như chắc chắn sẽ tuyệt chủng → có thể dự đoán → YES."
+  },
+  "15": {
+   "ev": [
+    "There is nothing in the physical fabric of the Earth or in our own biology to suggest that this is not possible."
+   ],
+   "why": "Không có gì trong cấu tạo Trái Đất hay sinh học con người cho thấy điều đó (sống thêm một triệu năm) là không thể → NO."
+  },
+  "16": {
+   "ev": [
+    "Yet nothing we have so far experienced shows what volcanoes can really do."
+   ],
+   "why": "Những vụ phun trào đã qua chưa cho thấy sức mạnh thật của núi lửa; Yellowstone phun sẽ làm biến đổi cả thế giới → YES."
+  },
+  "17": {
+   "ev": [],
+   "why": "Bài chỉ mô tả tác hại của một tiểu hành tinh cỡ hòn đảo nhỏ, không so sánh khả năng va chạm của tiểu hành tinh nhỏ và lớn → NOT GIVEN."
+  },
+  "18": {
+   "ev": [
+    "If the world does become inhospitable in the next few thousand or million years, the it will probably be our own fault."
+   ],
+   "why": "Nếu Trái Đất không còn sống được, nhiều khả năng là lỗi của chính con người, không phải thiên tai → NO."
+  },
+  "19": {
+   "ev": [],
+   "why": "Tác giả nói chính trị gia cần suy nghĩ theo hướng sinh học, nhưng không đánh giá khả năng họ thay đổi → NOT GIVEN."
+  },
+  "20": {
+   "ev": [
+    "because their temperature is far too high or too low to be endures"
+   ],
+   "why": "Các hành tinh khác không thể sống được vì nhiệt độ quá cao hoặc quá thấp; Trái Đất cũng có thể nghiêng về một phía → temperature."
+  },
+  "21": {
+   "ev": [
+    "In 1815, Tambora (in present-day Indonesia) expelled so much ash into the upper atmosphere"
+   ],
+   "why": "Núi lửa phun ra tro (hoặc đá nóng chảy) → ash / (molten) rock."
+  },
+  "22": {
+   "ev": [
+    "climatic effects seriously harmed food production around the world"
+   ],
+   "why": "Tro núi lửa ảnh hưởng khí hậu, làm sụt giảm sản xuất lương thực trên diện rộng → food."
+  },
+  "23": {
+   "ev": [
+    "send a tidal wave around the world as high as a small mountain"
+   ],
+   "why": "Tiểu hành tinh rơi xuống biển tạo ra sóng thần khổng lồ → tidal wave."
+  },
+  "24": {
+   "ev": [
+    "propel us into an ice age that could last for centuries"
+   ],
+   "why": "…đẩy Trái Đất vào một kỷ băng hà mới → ice age."
+  },
+  "25": {
+   "ev": [
+    "including rockets to push approaching asteroids into new trajectories"
+   ],
+   "why": "Có kế hoạch dùng tên lửa đẩy tiểu hành tinh chệch hướng → rockets."
+  },
+  "26": {
+   "ev": [
+    "We need to think, and we need our politicians to think, biologically."
+   ],
+   "why": "Tác giả kêu gọi con người và chính trị gia thay đổi cách nghĩ, hành động → D."
+  }
+ }
+}

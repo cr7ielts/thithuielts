@@ -1,0 +1,83 @@
+{
+ "id": "p2-london-swaying-footbridge",
+ "q": {
+  "14": {
+   "ev": [
+    "Then, almost from on moment to the next, when large groups of people were crossing, the wobble intensified."
+   ],
+   "why": "Lúc đầu cầu đứng yên, rồi rung nhẹ, rồi rung mạnh dần → dao động tăng sau một thời gian → A. (Đáp án 14–17: A, D, E, G.)"
+  },
+  "15": {
+   "ev": [
+    "Then it began to sway, just slightly."
+   ],
+   "why": "Cầu bất ngờ lắc ngang (sway) → D."
+  },
+  "16": {
+   "ev": [
+    "This movement became sufficiently large for people to stop walking to retain their balance"
+   ],
+   "why": "Người đi bộ phải dừng lại giữ thăng bằng, vịn tay vịn → khó đi trên mặt cầu → E."
+  },
+  "17": {
+   "ev": [
+    "sometimes to hold onto the hand rails for support"
+   ],
+   "why": "Người đi bộ cảm nhận rõ cầu rung nên phải vịn tay vịn → G. F sai: cầu không sập mà chỉ bị đóng cửa."
+  },
+  "18": {
+   "ev": [
+    "The engineers first thought that winds might be exerting excessive force on the many large flags and banners"
+   ],
+   "why": "Ban đầu kỹ sư nghĩ gió tác động lên cờ, băng rôn gây lực quá mức → winds."
+  },
+  "19": {
+   "ev": [
+    "they also discovered that the pedestrians also played a key role"
+   ],
+   "why": "Họ phát hiện người đi bộ cũng đóng vai trò then chốt → (the) pedestrians. Hai đáp án 18–19 có thể đổi chỗ."
+  },
+  "20": {
+   "ev": [
+    "Human activities, such as walking, running, jumping, swaying, etc. could cause horizontal forces"
+   ],
+   "why": "Hoạt động của con người tạo ra lực theo phương ngang → horizontal forces."
+  },
+  "21": {
+   "ev": [
+    "which in turn could cause excessive dynamic vibration in the lateral direction in the bridge"
+   ],
+   "why": "Lực ngang gây rung động quá mức theo phương ngang của cầu → (excessive dynamic) vibration."
+  },
+  "22": {
+   "ev": [
+    "The adjusted footsteps magnified the motion"
+   ],
+   "why": "Người đi bộ điều chỉnh bước chân theo nhịp cầu, càng làm chuyển động mạnh thêm → motion."
+  },
+  "23": {
+   "ev": [
+    "The tests at Imperial College involved persons walking along a specially built, 7.2m-long platform"
+   ],
+   "why": "Thử nghiệm ở Imperial College chỉ ghi được 7–8 bước chân → Imperial College."
+  },
+  "24": {
+   "ev": [
+    "the `walking on the spot' tests, although monitoring many footsteps, could not investigate normal forward walking"
+   ],
+   "why": "Thử nghiệm 'đi tại chỗ' ở Southampton không nghiên cứu được cách đi về phía trước bình thường → normal forward walking."
+  },
+  "25": {
+   "ev": [
+    "These tests done by the Arup engineers could incorporate factors not possible in the laboratory tests."
+   ],
+   "why": "Thử nghiệm với đám đông trên cầu do các kỹ sư Arup thực hiện → (the) Arup engineers."
+  },
+  "26": {
+   "ev": [
+    "The purpose of these tests was to further validate the design assumptions"
+   ],
+   "why": "Mục đích là kiểm chứng thêm các giả định thiết kế → (the) design assumptions."
+  }
+ }
+}

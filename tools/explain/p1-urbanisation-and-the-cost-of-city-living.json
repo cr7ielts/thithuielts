@@ -1,0 +1,81 @@
+{
+ "id": "p1-urbanisation-and-the-cost-of-city-living",
+ "q": {
+  "1": {
+   "ev": [
+    "buy contracts giving rights to a food stream in perpetuity"
+   ],
+   "why": "Hợp đồng đảm bảo quyền nhận một loại thực phẩm vĩnh viễn → in perpetuity."
+  },
+  "2": {
+   "ev": [
+    "a loan from a financial institution might be necessary for the beef contract"
+   ],
+   "why": "Giống mua nhà, có thể cần vay tiền tổ chức tài chính → loan."
+  },
+  "3": {
+   "ev": [
+    "The contract could also be sold at the current market price"
+   ],
+   "why": "Hợp đồng có thể được bán theo giá thị trường hiện tại → market price."
+  },
+  "4": {
+   "ev": [
+    "Naturally, at sale, the owner would make a tidy profit."
+   ],
+   "why": "Khi bán, chủ hợp đồng có thể thu được khoản lời kha khá → profit."
+  },
+  "5": {
+   "ev": [
+    "people bought contracts on items they had no intention of consuming"
+   ],
+   "why": "Người ta có thể mua hợp đồng cho thứ họ không định tiêu dùng → consuming."
+  },
+  "6": {
+   "ev": [
+    "either because the stock market is highly volatile"
+   ],
+   "why": "Khi thị trường chứng khoán biến động mạnh → volatile."
+  },
+  "7": {
+   "ev": [
+    "food-stream speculation could become a middle-class prerogative"
+   ],
+   "why": "Đầu cơ hợp đồng thực phẩm có thể thành đặc quyền của tầng lớp trung lưu → middle class."
+  },
+  "8": {
+   "ev": [
+    "Yet, the fantastic food-stream market is reminiscent of the global housing market"
+   ],
+   "why": "Thị trường hợp đồng thực phẩm chỉ là tưởng tượng (bài viết là trò đùa). Tác giả so sánh thị trường nhà ở với một thị trường thực phẩm giả định, không phải thị trường thực phẩm hiện tại → FALSE."
+  },
+  "9": {
+   "ev": [],
+   "why": "Tác giả nói muốn mọi người thuê nhà thay vì mua, nhưng không cho biết bản thân đang thuê hay sở hữu nhà → NOT GIVEN."
+  },
+  "10": {
+   "ev": [
+    "I am usually shouted down"
+   ],
+   "why": "Khi tác giả nêu ý tưởng ở bữa tiệc, bạn bè thường át lời phản đối → không cùng quan điểm → FALSE."
+  },
+  "11": {
+   "ev": [
+    "creativity (being able to modify and decorate as you please)"
+   ],
+   "why": "Tác giả thừa nhận sở hữu nhà cho phép tự sửa sang, trang trí theo ý thích → TRUE."
+  },
+  "12": {
+   "ev": [
+    "Income locked up in housing could otherwise have been spent on local businesses"
+   ],
+   "why": "Sản lượng Mỹ thấp hơn 13% vì chi phí nhà ở cao; tiền dồn vào nhà lẽ ra đã chi cho các ngành khác → TRUE."
+  },
+  "13": {
+   "ev": [
+    "but I would prefer people rent rather than buy in an effort to lower property prices"
+   ],
+   "why": "Bài dùng ví dụ thực phẩm để khiến người đọc suy nghĩ lại về thị trường nhà ở → C. D sai vì mô hình thực phẩm chỉ là phép ẩn dụ đùa."
+  }
+ }
+}
