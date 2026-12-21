@@ -1,0 +1,83 @@
+{
+ "id": "p2-childrens-literature",
+ "q": {
+  "14": {
+   "ev": [
+    "Its contents - rhymes, stories, children's games plus a free gift"
+   ],
+   "why": "A Little Pretty Pocket Book gồm vần thơ, truyện và trò chơi → stories."
+  },
+  "15": {
+   "ev": [
+    "to be pirated almost immediately in America"
+   ],
+   "why": "Sách bị in lậu sang Mỹ gần như ngay lập tức → America."
+  },
+  "16": {
+   "ev": [
+    "early 19th-century interest in folklore"
+   ],
+   "why": "Đầu thế kỷ 19, sự quan tâm đến văn hoá dân gian tăng → folklore."
+  },
+  "17": {
+   "ev": [
+    "Both nursery rhymes, selected by James Orchard Halliwell for a folklore society in 1842, and collection of fairy-stories by the scholarly Grimm brothers"
+   ],
+   "why": "Nursery rhymes và truyện cổ tích → fairy-stories."
+  },
+  "18": {
+   "ev": [
+    "described children who were always free to have the most unlikely adventures, secure in the knowledge that nothing bad could ever happen to them in the end"
+   ],
+   "why": "Truyện của Blyton và Crompton kể về những cuộc phiêu lưu không có gì nguy hại → adventures."
+  },
+  "19": {
+   "ev": [
+    "a London merchant named Thomas Boreham produced Cajanus, The Swedish Giant in 1742"
+   ],
+   "why": "Boreham vốn là thương gia, không phải nhà văn → C."
+  },
+  "20": {
+   "ev": [
+    "whose magazine The Guardian of Education (1802) carried the first regular reviews of children's books"
+   ],
+   "why": "Bà Trimmer viết các bài phê bình sách thiếu nhi → A."
+  },
+  "21": {
+   "ev": [
+    "collection of fairy-stories by the scholarly Grimm brothers, swiftly translated into English in 1823"
+   ],
+   "why": "Truyện của anh em Grimm phải dịch sang tiếng Anh → họ không viết bằng tiếng Anh → E."
+  },
+  "22": {
+   "ev": [
+    "while there were stories in print before 1700 that children often seized on when they had the chance"
+   ],
+   "why": "Trước 1700 trẻ em đã đọc truyện in (dù không viết riêng cho trẻ) → FALSE."
+  },
+  "23": {
+   "ev": [
+    "her own stories, Fabulous Histories (1786) described talking animals who were always models of sense and decorum"
+   ],
+   "why": "Truyện của Trimmer có các con vật luôn là hình mẫu đúng mực → sách thiếu nhi nên nêu gương tốt → TRUE."
+  },
+  "24": {
+   "ev": [
+    "It was she who condemned fairy-tales for their violence and general absurdity"
+   ],
+   "why": "Chỉ có Trimmer lên án bạo lực trong truyện cổ tích; bài không nói phụ huynh lo ngại → NOT GIVEN."
+  },
+  "25": {
+   "ev": [
+    "But the greatest blow to the improving children's book was to come from an unlikely source indeed: early 19th-century interest in folklore."
+   ],
+   "why": "Sự quan tâm đến văn hoá dân gian làm thay đổi hướng đi của sách thiếu nhi, khiến chúng ngày càng hướng về trẻ em → TRUE."
+  },
+  "26": {
+   "ev": [
+    "That writers of these works are now often recommended to the attention of adult as well as child readers"
+   ],
+   "why": "Ngày nay tác phẩm thiếu nhi được giới thiệu cho cả người lớn và trẻ em → có thể chia sẻ giữa các thế hệ → TRUE."
+  }
+ }
+}

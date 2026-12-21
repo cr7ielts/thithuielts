@@ -1,0 +1,83 @@
+{
+ "id": "p2-intelligence-and-giftedness",
+ "q": {
+  "14": {
+   "ev": [
+    "psychometrics has long tried to develop ways to gauge psychological qualities such as intelligence and more specific abilities, anxiety, extroversion, emotional stability"
+   ],
+   "why": "Đoạn G: trí thông minh chỉ là một trong nhiều phẩm chất tâm lý mà tâm trắc học muốn đo → G."
+  },
+  "15": {
+   "ev": [
+    "he divided the mental age by the physical age and multiplied the result by 100"
+   ],
+   "why": "Đoạn C mô tả cách tính của Stern: tuổi trí tuệ chia tuổi thực rồi nhân 100 → C."
+  },
+  "16": {
+   "ev": [
+    "Binet, however, denied that the test was measuring intelligence, its purpose was simply diagnostic, for selection only."
+   ],
+   "why": "Đoạn B: bài test của Binet không đo được trí thông minh, chỉ để chẩn đoán → hạn chế → B."
+  },
+  "17": {
+   "ev": [
+    "the term IQ was coined by Lewis M. Terman, professor of psychology and education of Stanford University, in 1916"
+   ],
+   "why": "Đoạn D: thuật ngữ IQ do giáo sư Terman đặt ra → D."
+  },
+  "18": {
+   "ev": [
+    "sought a way to separate the unable from the merely lazy"
+   ],
+   "why": "Binet được giao tìm cách tách trẻ không đủ khả năng khỏi trẻ lười → tìm những em học chưa đạt → A. (File đáp án gốc ghi B; web đã sửa.)"
+  },
+  "19": {
+   "ev": [
+    "The test previously established a norm for children of a given physical age."
+   ],
+   "why": "Bài test so sánh tuổi trí tuệ với chuẩn của từng độ tuổi → dựa trên tuổi → B."
+  },
+  "20": {
+   "ev": [
+    "Who would become officers and who enlisted men?"
+   ],
+   "why": "Quân đội Mỹ dùng bài test để chọn ai làm sĩ quan → A."
+  },
+  "21": {
+   "ev": [
+    "the main criticism was and still is that current tests don't really measure intelligence, whether intelligence can be measured at all is still controversial"
+   ],
+   "why": "Bài trình bày quá trình phát triển và các tranh cãi về độ chính xác, hạn chế của bài test IQ → C."
+  },
+  "22": {
+   "ev": [
+    "This message was however lost and caused many problems and misunderstanding later."
+   ],
+   "why": "Ý định của Binet (chỉ để chẩn đoán) bị hiểu sai → TRUE."
+  },
+  "23": {
+   "ev": [
+    "he divided the mental age by the physical age and multiplied the result by 100"
+   ],
+   "why": "Stern vẫn dùng tuổi thực trong công thức → tuổi không bị bỏ qua → FALSE."
+  },
+  "24": {
+   "ev": [
+    "by 1917, when Einstein published his grand theory of relativity, mass-scale testing was already in use"
+   ],
+   "why": "Einstein chỉ được nhắc làm mốc thời gian, không phải phản ví dụ của kết luận IQ → NOT GIVEN."
+  },
+  "25": {
+   "ev": [
+    "Intelligence testing enforced political and social prejudice"
+   ],
+   "why": "Kết quả test được dùng để phân biệt người Do Thái và người da đen → TRUE."
+  },
+  "26": {
+   "ev": [
+    "some say it cannot others say that IQ tests are psychology's greatest accomplishments"
+   ],
+   "why": "Tác giả chỉ nêu các quan điểm trái chiều, không nói việc đo trí thông minh là vô nghĩa → NOT GIVEN."
+  }
+ }
+}

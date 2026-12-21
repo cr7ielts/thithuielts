@@ -1,0 +1,81 @@
+{
+ "id": "p2-flight-from-reality",
+ "q": {
+  "14": {
+   "ev": [
+    "Modern airliners are packed with electronic devices that control the plane and handle navigation and communications."
+   ],
+   "why": "Hệ thống điện tử điều khiển máy bay và xử lý dẫn đường, liên lạc → navigation and communications."
+  },
+  "15": {
+   "ev": [
+    "Each has to meet stringent safeguards to make sure it doesn't emit radiation that would interfere with other devices"
+   ],
+   "why": "Thiết bị phải đạt tiêu chuẩn để không phát bức xạ gây nhiễu → radiation."
+  },
+  "16": {
+   "ev": [
+    "Emissions from inside the plane could also interfere with sensitive antennae on the fixed exterior."
+   ],
+   "why": "Bức xạ bên trong có thể ảnh hưởng ăng-ten nhạy bên ngoài máy bay → antennae."
+  },
+  "17": {
+   "ev": [
+    "But the devices that could be affected, such as smoke detectors and fuel level indicators"
+   ],
+   "why": "Thiết bị có thể bị ảnh hưởng: máy dò khói và đồng hồ nhiên liệu → smoke."
+  },
+  "18": {
+   "ev": [
+    "Nevertheless, it recommended a ban on their use during \"critical\" periods of flight, such as take-off and landing."
+   ],
+   "why": "RTCA đề nghị cấm dùng thiết bị trong các giai đoạn quan trọng của chuyến bay → C."
+  },
+  "19": {
+   "ev": [
+    "The use of Computers and electronic game systems is much more worrying"
+   ],
+   "why": "Marshall Cross cho rằng máy tính và máy chơi game đáng lo hơn điện thoại → D."
+  },
+  "20": {
+   "ev": [
+    "We've found cellphones actually have no impact on the navigation system"
+   ],
+   "why": "Maryanne Greczyn (Airbus): điện thoại không ảnh hưởng hệ thống dẫn đường → B."
+  },
+  "21": {
+   "ev": [
+    "Some engineers, however, such as Bruce Donham of Boeing, say that common sense suggests phones are more risky than laptops."
+   ],
+   "why": "Bruce Donham của Boeing cho rằng điện thoại rủi ro hơn laptop → E."
+  },
+  "22": {
+   "ev": [
+    "might, therefore, affect some of the older equipment on board"
+   ],
+   "why": "Nghiên cứu của Cục Hàng không Dân dụng Anh: sóng điện thoại có thể ảnh hưởng thiết bị đời cũ → A."
+  },
+  "23": {
+   "ev": [
+    "Nevertheless, many experts think it's illogical that cellphones are prohibited when computers aren't."
+   ],
+   "why": "Nhiều chuyên gia thấy cấm điện thoại mà không cấm máy tính là phi lý; Cross còn cho rằng máy tính đáng lo hơn → không phải hầu hết đều đồng ý → FALSE."
+  },
+  "24": {
+   "ev": [
+    "There's fairly convincing anecdotal evidence that some personal electronic devices have interfered with systems."
+   ],
+   "why": "Có người tin thiết bị cá nhân gây nhiễu hệ thống máy bay → TRUE."
+  },
+  "25": {
+   "ev": [
+    "But Cross complains that neither the FAA, the airlines nor the manufacturers are showing much interest in developing these."
+   ],
+   "why": "Thiết bị phát hiện tín hiệu nguy hiểm chưa được phát triển vì không cơ quan nào quan tâm và không ai được lợi nhiều → TRUE."
+  },
+  "26": {
+   "ev": [],
+   "why": "Bài chỉ nói quy định của FCC cũng cấm điện thoại trên máy bay, không nói FAA mở cuộc tranh luận với FCC → NOT GIVEN."
+  }
+ }
+}

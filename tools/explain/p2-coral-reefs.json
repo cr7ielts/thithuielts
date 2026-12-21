@@ -1,0 +1,79 @@
+{
+ "id": "p2-coral-reefs",
+ "q": {
+  "14": {
+   "ev": [
+    "shallow-water reefs form only in a zone extending from 30"
+   ],
+   "why": "Đoạn A mô tả vị trí phân bố của rạn san hô trên thế giới → A."
+  },
+  "15": {
+   "ev": [
+    "In the Philippines, for example, more than one million small-scale fishers depend directly on coral reefs for their livelihoods."
+   ],
+   "why": "Đoạn C nói lợi ích kinh tế ở từng địa phương (Indonesia, Caribbean, Úc, Philippines, Sri Lanka) → C."
+  },
+  "16": {
+   "ev": [
+    "Each year more than 1.8 million tourists visit the reef, spending an estimated AU$4.3 billion"
+   ],
+   "why": "Đoạn C đưa nhiều số liệu về giá trị kinh tế của rạn san hô → C."
+  },
+  "17": {
+   "ev": [
+    "In particular, coral mining, agricultural and urban runoff, pollution (organic and inorganic), disease, and the digging of canals"
+   ],
+   "why": "Đoạn D liệt kê các nguyên nhân khiến rạn san hô suy giảm → D."
+  },
+  "18": {
+   "ev": [
+    "Whenever people grab, kick, and walk on, or stir up sediment in the reefs, they contribute to coral reef destruction."
+   ],
+   "why": "Đoạn E: con người tác động trực tiếp (nắm, đá, giẫm) lên san hô → E."
+  },
+  "19": {
+   "ev": [
+    "Some current fishing practices are destructive and unsustainable. These include cyanide fishing, overfishing and blast fishing."
+   ],
+   "why": "Đoạn D nêu các phương pháp đánh bắt không bền vững → D."
+  },
+  "20": {
+   "ev": [
+    "They provide a home for 25% of all marine species"
+   ],
+   "why": "San hô là nơi sống của 25% sinh vật biển → TRUE."
+  },
+  "21": {
+   "ev": [
+    "The Indo-Pacific region accounts for 91.9% of this total area."
+   ],
+   "why": "Phần lớn san hô tập trung ở Ấn Độ – Thái Bình Dương, hiếm ở nhiều nơi khác → phân bố không đều → TRUE."
+  },
+  "22": {
+   "ev": [
+    "To find answers for these problems, scientists and researchers study the various factors that impact reefs."
+   ],
+   "why": "Bài chỉ nói các nhà khoa học nghiên cứu các yếu tố tác động; không nói san hô ngày càng quan trọng cho mục đích khoa học → NOT GIVEN."
+  },
+  "23": {
+   "ev": [],
+   "why": "Bài nói xuất khẩu cá cảnh, không nói bản thân san hô được trao đổi hay xuất khẩu → NOT GIVEN."
+  },
+  "24": {
+   "ev": [
+    "Further, reef tourism is an important source of employment, especially for some of the world`s poorest people."
+   ],
+   "why": "Du lịch rạn san hô là nguồn việc làm quan trọng cho người nghèo → TRUE."
+  },
+  "25": {
+   "ev": [],
+   "why": "Bài không nhắc phụ nữ và trẻ em trong nghề cá rạn san hô → NOT GIVEN."
+  },
+  "26": {
+   "ev": [
+    "Unfortunately, coral reefs are dying around the world."
+   ],
+   "why": "Bài nêu lợi ích của san hô (B, C) rồi tình trạng đáng báo động (D, E, F) → C."
+  }
+ }
+}
