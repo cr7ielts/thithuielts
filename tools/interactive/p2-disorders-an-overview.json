@@ -1,0 +1,289 @@
+{
+ "id": "p2-disorders-an-overview",
+ "kind": "reading",
+ "groups": [
+  {
+   "from": 1,
+   "to": 5,
+   "kind": "letter",
+   "instruction": "Look at the statements (Questions 1-5) and the list of disorders (A-G) below. Match each statement with the correct disorder A-G. Write the correct letter A-G next to question 1-5 below. NB There are more disorders than descriptions, so you will not use them all.",
+   "bank": [
+    {
+     "v": "A",
+     "t": "Stress"
+    },
+    {
+     "v": "B",
+     "t": "Autistic Spectrum Disorder"
+    },
+    {
+     "v": "C",
+     "t": "Attention Deficit Disorder"
+    },
+    {
+     "v": "D",
+     "t": "Schizophrenia"
+    },
+    {
+     "v": "E",
+     "t": "Attention Deficit Hyperactivity Disorder"
+    },
+    {
+     "v": "F",
+     "t": "Depression"
+    },
+    {
+     "v": "G",
+     "t": "Obsessive Compulsive Disorder"
+    }
+   ],
+   "questions": [
+    {
+     "n": 1,
+     "text": "can be positive in small doses but is generally associated with pressure"
+    },
+    {
+     "n": 2,
+     "text": "feeling that there is danger constantly present"
+    },
+    {
+     "n": 3,
+     "text": "has experiences that may or may not be part of the `real' world"
+    },
+    {
+     "n": 4,
+     "text": "active to the point of losing concentration and becoming disruptive"
+    },
+    {
+     "n": 5,
+     "text": "good at art but not at communicating"
+    }
+   ]
+  },
+  {
+   "from": 6,
+   "to": 9,
+   "kind": "gap",
+   "instruction": "Complete the table below. Write NO MORE THAN THREE WORDS from the passage for each answer. by Sufferer Autism Spectrum May excel in activities of a",
+   "notes": [
+    {
+     "level": 2,
+     "bullet": "",
+     "text": "by Sufferer Autism Spectrum May excel in activities of a Disorder {{6}} Nature."
+    },
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "Attention Deficit May appear {{7}}"
+    },
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "Disorder"
+    },
+    {
+     "level": 2,
+     "bullet": "",
+     "text": "May respond to experiencing"
+    },
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "Schizophrenia episodes of the disease by"
+    },
+    {
+     "level": 2,
+     "bullet": "",
+     "text": "behaving in very {{8}}"
+    },
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "Depression"
+    },
+    {
+     "level": 2,
+     "bullet": "",
+     "text": "May experience feelings of"
+    },
+    {
+     "level": 2,
+     "bullet": "",
+     "text": "futility that lead to thoughts of {{9}}"
+    },
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "Obsessive Compulsive May frequently experience"
+    },
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "Disorder feelings of doubt and anxiety"
+    }
+   ],
+   "noteTitle": "Disorder Personality Trait Exhibited"
+  },
+  {
+   "from": 10,
+   "to": 13,
+   "kind": "letter",
+   "instruction": "Choose the correct letter, A, B, C or D.",
+   "questions": [
+    {
+     "n": 10,
+     "text": "Which disorder could cause visible physical changes?",
+     "options": [
+      {
+       "v": "A",
+       "t": "Autistic Spectrum Disorder"
+      },
+      {
+       "v": "B",
+       "t": "Stress"
+      },
+      {
+       "v": "C",
+       "t": "Schizophrenia"
+      },
+      {
+       "v": "D",
+       "t": "Depression"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "text": "Episodes of which disorder may last for a limited period of time?",
+     "options": [
+      {
+       "v": "A",
+       "t": "ADHD"
+      },
+      {
+       "v": "B",
+       "t": "Autistic Spectrum Disorder"
+      },
+      {
+       "v": "C",
+       "t": "schizophrenia"
+      },
+      {
+       "v": "D",
+       "t": "depression"
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "text": "Which disorder can be triggered by the death of a loved one?",
+     "options": [
+      {
+       "v": "A",
+       "t": "Autistic Spectrum Disorder"
+      },
+      {
+       "v": "B",
+       "t": "ADHD"
+      },
+      {
+       "v": "C",
+       "t": "Stress"
+      },
+      {
+       "v": "D",
+       "t": "OCD"
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "text": "What characterises sufferers of OCD?",
+     "options": [
+      {
+       "v": "A",
+       "t": "the fear of going outside"
+      },
+      {
+       "v": "B",
+       "t": "the performance of rituals"
+      },
+      {
+       "v": "C",
+       "t": "the desire to hurt others"
+      },
+      {
+       "v": "D",
+       "t": "the feeling that they are helpless to ease their distress"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "passage": {
+  "title": "DISORDERS: AN OVERVIEW",
+  "paras": [
+   {
+    "mark": "",
+    "text": "Children with Autistic Spectrum Disorder have difficulty understanding what other people are saying, need help to play with other children, enjoy routines and find unfamiliar situations difficult. People with Autistic Spectrum Disorder can be good at creative activities like art, music and poetry. They can concentrate on one thing for a long time so they can become very good at something that they like doing."
+   },
+   {
+    "mark": "",
+    "text": "ADHD - Attention Deficit Hyperactivity Disorder"
+   },
+   {
+    "mark": "",
+    "text": "People with ADHD have three types of problems. Overactive behaviour (hyperactivity), impulsive behaviour and difficulty paying attention. Children with ADHD are not just very active but have a wide range of problem behaviours which can make them very difficult to care for and control. Those who have ADHD often find it difficult to fit in at school. They may also have problems getting on with other children. Some children have significant problems with concentration and attention but are not necessarily overactive or impulsive. These children are sometimes described as having Attention Deficit Disorder (ADD) rather than ADHD. ADD can easily be missed because the child is quiet and dreamy rather than disruptive. ADHD is not related to intelligence. Children with all levels of ability can have ADHD."
+   },
+   {
+    "mark": "",
+    "text": "Stress"
+   },
+   {
+    "mark": "",
+    "text": "Stress can be defined as the way you feel when you're under abnormal pressure. All sorts of situations can cause stress. The most common, however, involve work, money matters and relationships with partners, children or other family members. Stress may be caused either by major upheavals and life events such as divorce, unemployment, moving house and bereavement, or by a series of minor irritations such as feeling undervalued at work or dealing with difficult children. Some stress can be positive and research has suggested that a moderate level of stress makes us perform better. It also makes us more alert and can help us in challenging situations such as job interviews or public speaking. Stressful situations can also be exhilarating and some people actually thrive on the excitement that comes with dangerous sports or other `high-risk' activities."
+   },
+   {
+    "mark": "",
+    "text": "Schizophrenia"
+   },
+   {
+    "mark": "",
+    "text": "Schizophrenia is a diagnosis given to some people who have severely disrupted beliefs and experiences. During an episode of schizophrenia, a person's experience and interpretation of the outside world is disrupted - they may lose touch with reality, see or hear things that are not there and act in unusual ways in response to these `hallucinations'. An episode of schizophrenia can last for several weeks and can be very frightening. The causes are unknown but episodes of schizophrenia appear to be associated with changes in some brain chemicals. Stressful experiences and some recreational drugs are sometimes thought to trigger an episode."
+   },
+   {
+    "mark": "",
+    "text": "Depression"
+   },
+   {
+    "mark": "",
+    "text": "Depression describes a range of moods, from the low spirits that we all experience, to a severe problem that interferes with everyday life. The latter type sometimes referred to as `clinical depression', is defined as `a persistent exaggeration of the everyday feelings that accompany sadness'. If you have severe depression you may experience low mood, loss of interest and pleasure as well as feelings of worthlessness and guilt. You may also experience tearfulness, poor concentration, reduced energy, reduced or increased appetite, changes in weight, sleep problems and anxiety. You may even feel that life is not worth living and plan or attempt suicide."
+   },
+   {
+    "mark": "",
+    "text": "Obsessive Compulsive Disorder in Adults"
+   },
+   {
+    "mark": "",
+    "text": "Imagine you are getting up in the morning. You know you will need to go to the bathroom, but the thought of accidentally touching the doorknob is frightening. There may be dangerous bacteria on it. Of course, you cleaned the entire bathroom yesterday, including the usual series of spraying disinfectant, washing and rinsing. As usual, it took a couple of hours to do it the right way. Even then you we ren't sure whether you had missed an area, so you had to re-wash the floor. Naturally, the doorknob was sprayed and rubbed three times with a bactericidal spray. Now the thought that you could have missed a spot on the doorknob makes you very nervous."
+   },
+   {
+    "mark": "",
+    "text": "This description might give you some sense of the tormented and anxious world that people with Obsessive Compulsive Disorder (OCD) live in. It is a world filled with dangers from outside and from within. Often elaborate rituals and thoughts are used to ward off feared events, but no amount of mental or physical activity seems adequate, so doubt and anxiety are often present."
+   },
+   {
+    "mark": "",
+    "text": "People who do not have OCD may perform behaviours in a ritualistic way, repeating, checking, or washing things out of habit or concern. Generally, this is done without much, if any, worry. What distinguishes OCD as a psychiatric disorder is that the experience of obsessions, and the performance of rituals, reaches such as intensity or frequency that it causes significant psychological distress and interferes in a significant way with psychosocial functioning. The guideline of at least one hour spent on symptoms per day is often used as a measure of `significant interference'. However, among patients who try to avoid situations that bring on anxiety and compulsions, the actual symptoms may not consume an hour. Yet the quantity of time lost from having to avoid objects or situations would clearly constitute interfering with functioning. Consider, for instance, a welfare mother who throws out more than $100 of groceries a week because of contamination fears. Although this behaviour has a major effect on her functioning, it might not consume one hour per day."
+   },
+   {
+    "mark": "",
+    "text": "Patients with OCD describe their experience as having thoughts (obsessions) that they associate with some danger. The sufferer generally recognises that it is his or her own thoughts, rather than something imposed by someone else (as in some paranoid schizophrenic patients). However, the disturbing thoughts cannot be dismissed, and simply nag at the sufferer. Something must then be done to relieve the danger and mitigate the fear. This leads to actions and thoughts that are intended to neutralize the danger. These are the compulsions. Because these behaviours seem to give the otherwise `helplessly anxious' person something to combat the danger, they are temporarily reassuring. However, since the `danger' is typically irrational or imaginary, it simply returns, thereby triggering another cycle of the briefly reassuring compulsions. From the standpoint of classical conditioning, this pattern of painful obsession followed by temporarily reassuring compulsion eventually produces an intensely ingrained habit. It is rare to see obsessions without compulsions."
+   },
+   {
+    "mark": "",
+    "text": "The two most common obsessions are fears of contamination and fear of harming oneself or others, while the two most common compulsions are checking and cleaning."
+   }
+  ]
+ }
+}

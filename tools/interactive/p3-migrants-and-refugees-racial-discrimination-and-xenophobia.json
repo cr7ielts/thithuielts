@@ -1,0 +1,225 @@
+{
+ "id": "p3-migrants-and-refugees-racial-discrimination-and-xenophobia",
+ "kind": "reading",
+ "groups": [
+  {
+   "from": 27,
+   "to": 30,
+   "kind": "letter",
+   "instruction": "Complete each sentence with the correct ending, A-F, below.",
+   "bank": [
+    {
+     "v": "A",
+     "t": "are always culturally or physically distinct from the perpetrators of the acts of wrongdoing."
+    },
+    {
+     "v": "B",
+     "t": "tend to share a likeness with the perpetrators of the crime."
+    },
+    {
+     "v": "C",
+     "t": "may still find themselves the victims of xenophobic behaviour."
+    },
+    {
+     "v": "D",
+     "t": "has been observed in many different parts of the world."
+    },
+    {
+     "v": "E",
+     "t": "will eventually reach a position of total submission."
+    },
+    {
+     "v": "F",
+     "t": "has a controlling hand in the affairs of one or more of the other sections of society."
+    }
+   ],
+   "questions": [
+    {
+     "n": 27,
+     "text": "An upward trend in violence perpetrated against non-national minority groups by radical nationals"
+    },
+    {
+     "n": 28,
+     "text": "Where racism occurs, the dominant group promotes a hierarchical system in which it"
+    },
+    {
+     "n": 29,
+     "text": "Persons not considered to be culturally or physically distinct from the majority"
+    },
+    {
+     "n": 30,
+     "text": "Racism differs from xenophobia in that victims of the former"
+    }
+   ]
+  },
+  {
+   "from": 31,
+   "to": 34,
+   "kind": "letter",
+   "instruction": "Choose the correct letter A, B, C or D.",
+   "questions": [
+    {
+     "n": 31,
+     "text": "Which of the following migrants are there more of?",
+     "options": [
+      {
+       "v": "A",
+       "t": "internally displaced persons"
+      },
+      {
+       "v": "B",
+       "t": "refugees"
+      },
+      {
+       "v": "C",
+       "t": "internal migrants"
+      },
+      {
+       "v": "D",
+       "t": "immigrant workers"
+      }
+     ]
+    },
+    {
+     "n": 32,
+     "text": "The author of the text believes that",
+     "options": [
+      {
+       "v": "A",
+       "t": "racism is inevitable when people emigrate."
+      },
+      {
+       "v": "B",
+       "t": "governments are finding it difficult to stop racism and xenophobia."
+      },
+      {
+       "v": "C",
+       "t": "the exploitation of minority groups deters others from migrating."
+      },
+      {
+       "v": "D",
+       "t": "xenophobia does not exist within minority groups."
+      }
+     ]
+    },
+    {
+     "n": 33,
+     "text": "There is no real way of knowing how many migrants are discriminated against because",
+     "options": [
+      {
+       "v": "A",
+       "t": "not all racial abuse cases are documented or looked into."
+      },
+      {
+       "v": "B",
+       "t": "the number of migrants is increasing at an alarming rate."
+      },
+      {
+       "v": "C",
+       "t": "migrants don't complain about being abused."
+      },
+      {
+       "v": "D",
+       "t": "only serious cases are documented."
+      }
+     ]
+    },
+    {
+     "n": 34,
+     "text": "People in authority sometimes",
+     "options": [
+      {
+       "v": "A",
+       "t": "exaggerate the seriousness of the problem."
+      },
+      {
+       "v": "B",
+       "t": "create the problem."
+      },
+      {
+       "v": "C",
+       "t": "deny there is a problem."
+      },
+      {
+       "v": "D",
+       "t": "are eager to solve the problem."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "from": 35,
+   "to": 40,
+   "kind": "tfng",
+   "instruction": "Do the following statements agree with the information given in Reading Passage 3? TRUE if the statement agrees with the information FALSE if the statement contradicts the information NOT GIVEN if there is no information on this",
+   "questions": [
+    {
+     "n": 35,
+     "text": "Most migrants flee their country of origin because of political or social disorder."
+    },
+    {
+     "n": 36,
+     "text": "Most internal migrants leave the countryside for the cities."
+    },
+    {
+     "n": 37,
+     "text": "Governments are often reluctant to acknowledge that racial discrimination and xenophobia exist."
+    },
+    {
+     "n": 38,
+     "text": "Migrants are exploited and abused because they create a sense of insecurity for extremist groups."
+    },
+    {
+     "n": 39,
+     "text": "People who are racist or xenophobic are uneducated and hostile."
+    },
+    {
+     "n": 40,
+     "text": "People returning to their country of ancestry do not face xenophobia."
+    }
+   ]
+  }
+ ],
+ "passage": {
+  "title": "Migrants and Refugees: Racial Discrimination and Xenophobia",
+  "paras": [
+   {
+    "mark": "",
+    "text": "Today, one in every 50 human being is a migrant worker, a refugee or asylum seeker, or an immigrant living in a foreign country. Current estimates by the United Nations and the International Organisation for Migration indicate that some 150 million people live temporarily or permanently outside their countries of origin (2.5% of the world population). Many of these, 80-97 million, are estimated to be migrant workers with members of their families. Another 12 million are refugees outside their country of origin. These figures do not include the estimated 20 million Internally Displaced Persons forcibly displaced with their own country, nor the tens of millions more of internal migrants, mainly rural to urban, in countries around the world."
+   },
+   {
+    "mark": "",
+    "text": "Increasing ethnic and racial diversity of societies is the inevitable consequence of migration. Increasing migration means that a growing number of states have become or are becoming more multi-ethnic, and are confronted with the challenge of accommodating peoples of different cultures, races, religions and languages. Addressing the reality of increased diversity means finding political, legal, social and economic mechanisms to ensure mutual respect and to mediate relations across differences. But xenophobia and racism have become manifest in some societies which have received substantial numbers of immigrants, as workers or as asylum-seekers. In those countries, the migrants have become the targets in internal disputes about national identity. In the last few decades, the emergence of new nation-states has often been accompanied by ethnic exclusion."
+   },
+   {
+    "mark": "",
+    "text": "As governments grapple with the new realities of their multi-ethnic societies, there has been a marked increase in discrimination and violence directed against migrants, refugees and other non-national by extremist groups in many parts of the world. The lack of any systematic documentation or research over time makes it unclear whether there is a real increase in the level of abuse or in the level of exposure and reporting. Unfortunately, there is more than enough anecdotal evidence to show that violations of the human rights of migrants, refugees and other non-nationals are so generalized, widespread and commonplace that they are a defining feature of international migration today."
+   },
+   {
+    "mark": "",
+    "text": "The extent of racial discrimination and xenophobia is often played down and sometimes denied by authorities. Racial discrimination is defined in international law as being: any distinction, exclusion, restriction or preference based on race, colour, descent or national or ethnic origin which has the purpose or effect of nullifying or impairing the recognition, enjoyment or exercise, on an equal footing, of human rights and fundamental freedoms in the political, economic, social, cultural or any other field of public life."
+   },
+   {
+    "mark": "",
+    "text": "Racism and xenophobia are distinct phenomena, although they often overlap. While racism generally implies distinction based on a difference in physical characteristics, such as skin colour, hair type, facial features, etc, xenophobia denotes behaviour specifically based on the perception that `the other' is foreign to or originates from outside the community or nation. By the standard dictionary definition, xenophobia is the intense dislike or fear of stranger or people from other countries. As a sociologist puts it, `xenophobia is an attitudinal orientation of hostility against non-natives in a given population.'"
+   },
+   {
+    "mark": "",
+    "text": "The definition of xenophobia and its differentiation from racism and racial discrimination is a still-evolving concept. One of the regional Preparatory Meetings for a recent World Conference suggested that:"
+   },
+   {
+    "mark": "",
+    "text": "- Racism is an ideological construct that assigns a certain race and/or ethnic group to a position of power over others on the basis of physical and cultural attributes, as well as economic wealth, involving hierarchical relations where the superior race exercises domination and control over others."
+   },
+   {
+    "mark": "",
+    "text": "- Xenophobia describes attitudes, prejudices and behaviour that reject, exclude and often vilify persons, based on the perception that they are outsiders or foreigners in the community, society or with respect to national identity."
+   },
+   {
+    "mark": "",
+    "text": "In many cases, it is difficult to distinguish between racism and xenophobia as motivations for behaviour, since differences in physical characteristics are often assumed to distinguish a person from the common identity. However, manifestations of xenophobia occur against people of identical physical characteristics, even of shared ancestry, when such people arrive, return or migrate to states or areas where occupants consider them outsiders."
+   }
+  ]
+ }
+}

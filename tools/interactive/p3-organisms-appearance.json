@@ -1,0 +1,131 @@
+{
+ "id": "p3-organisms-appearance",
+ "kind": "reading",
+ "groups": [
+  {
+   "from": 29,
+   "to": 33,
+   "kind": "letter",
+   "instruction": "Look at the following statements and the list of researchers below. Match each statement with the correct researcher(s), A-E. NB You may use any letter more than once.",
+   "bank": [
+    {
+     "v": "A",
+     "t": "Darwin"
+    },
+    {
+     "v": "B",
+     "t": "Leiming Yin"
+    },
+    {
+     "v": "C",
+     "t": "Summons and Love"
+    },
+    {
+     "v": "D",
+     "t": "Elizabeth Turner"
+    },
+    {
+     "v": "E",
+     "t": "Brasier"
+    }
+   ],
+   "questions": [
+    {
+     "n": 29,
+     "text": "studied brownish, oily sandstone cores."
+    },
+    {
+     "n": 30,
+     "text": "announced embryos on the inside surrounded by hard, spiky shells."
+    },
+    {
+     "n": 31,
+     "text": "claimed that the expended burial of carbon resulted in the series of ice ages."
+    },
+    {
+     "n": 32,
+     "text": "wrote in the first edition of On the Origin of Species."
+    },
+    {
+     "n": 33,
+     "text": "discovered 24-isopropylcholestane."
+    }
+   ]
+  },
+  {
+   "from": 34,
+   "to": 36,
+   "kind": "gap",
+   "instruction": "Answer the questions below. Choose NO MORE THAN THREE WORDS from the passage for each answer.",
+   "questions": [
+    {
+     "n": 34,
+     "text": "What is an ancient seabed in China, conserving some weird fossils?"
+    },
+    {
+     "n": 35,
+     "text": "What made organisms decompose in the depths of ancient oceans?"
+    },
+    {
+     "n": 36,
+     "text": "What was written by Brasier to swell burial of carbon resulting from the rise of large cells and groups of cells?"
+    }
+   ]
+  },
+  {
+   "from": 37,
+   "to": 40,
+   "kind": "gap",
+   "instruction": "Complete the summary below. Choose NO MORE THAN FOUR WORDS from the passage for each answer.",
+   "notes": [
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "From the oceans fluctuated, {{37}} of increasing levels played a vital part in the increase of oceanic oxygen in the atmosphere. Actually, Brasier considers the connection of {{38}} and {{39}} goes deeper. According to Darwin's Lost World, he claims that carbon burial was getting more inhaled {{40}} outside of the atmosphere, caused the series of ice ages that was supported with the first organism generated from bacteria."
+    }
+   ],
+   "noteTitle": "Fuel of Life"
+  }
+ ],
+ "passage": {
+  "title": "Organism's Appearance",
+  "paras": [
+   {
+    "mark": "",
+    "text": "As Darwin discovered his evolution theory, the earliest known fossils were left in rocks which he called the Silurian age. Older rocks seemed to contain no fossils. The apparently sudden appearance of subtle animals like trilobites was not inconsistent with Darwin's thoughts of gradual evolution. \"If my theory will be true, it is unquestionable that before the lowest Silurian stratum was deposited... the world swarmed with living creatures. To the question of why we do not find records of these vast primordial periods, I can give no satisfactory answer,\" Darwin wrote in the first edition of On the Origin of Species. His puzzle is known as Darwin's dilemma."
+   },
+   {
+    "mark": "",
+    "text": "Of course, we have discovered a lot of fossils from the earliest periods. Rocks of 3.8 billion years old have signs of life, and the first recognizable bacteria come out in rocks of 3.5 billion years old. During the Ediacaran, approximately one billion years ago, multi- cellular plants with red and green algae appeared and approximately 575 million years ago was found in the first multi-cellular animals."
+   },
+   {
+    "mark": "",
+    "text": "Even so, there are many perplexing questions. Why did animals evolve so late in the day? And why did the ancestors of modern animals apparently evolve in a geological blink of an eye during the early Cambrian period between 542 and 520 million years ago? Recently, a series of discoveries could help to explain these long-lasting mysteries. These discoveries suggest that the earliest animals evolved much earlier than we thought, perhaps over 850 million years ago. However, the really extraordinary part is that these early animals may have completely changed the planet, paving the way for the larger and more complex animals to follow them."
+   },
+   {
+    "mark": "",
+    "text": "Several aspects of the biggest discoveries have come from an ancient seabed in China, called the Doushantuo Formation, where unusual conditions conserved some extraordinary fossils. During the last part of the Ediacaran period, layers between 550 and 580 million years old include tiny spheres made of from one to dozens of different cells - just like animals' first embryos. A couple of things have suggested that they are the property of giant bacteria, but a series of studies over the past decade have left little doubt that they are really animal embryos."
+   },
+   {
+    "mark": "",
+    "text": "Leiming Yin, a researcher at the Nanjing Institute of Geology and Paleontology in China, reported discovering embryos encased inside hard, spiky shells unlike anything produced by bacteria in 2007. Furthermore, evidence of shells that apart from the deficiency of conserved embryos on the inside are identical can be seen in rocks as old as 632 million years - the appearance of the Ediacaran period - suggesting that the animal embryos themselves go back this far."
+   },
+   {
+    "mark": "",
+    "text": "Other more tentative discoveries push the appearance of animals back even further. Roger Summons, a researcher in the Massachusetts Institute of Technology, and his colleague Gordon Love studies brownish, oily sandstone cores drilled from 4 kilometres below the desert of Oman. The oily remains of dead organisms drifted down to the depths of ancient oceans, where they decomposed slowly because of the lack of oxygen. No visible fossils are present but within that oil are molecular fossils - chemicals taken from the ancient organisms. In layers that are 635 to 713 million years old, Summons and Love discovered 24-isopropylcholestane (24-IPC), a stable form of a kind of cholesterol that these days are only discovered in the cell membranes of certain sponges. \"The sponge biomass must have been so substantial,\" says Love, now at the University of California, Riverside. \"They were ecologically outstanding.\""
+   },
+   {
+    "mark": "",
+    "text": "Fuel of Life"
+   },
+   {
+    "mark": "",
+    "text": "With the oceans changed, the stage was finally set for the evolution of more complicated body forms. The idea that increasing oxygen levels played a major role in the explosion of life during the Cambrian period is far from new, but most of the researchers attribute the increase in oceanic oxygen to the increase in the atmosphere. If Butterfield is right, it was basically because of animals taking over from bacteria. \"These geochemical signatures [of oxygenation] are not causing the evolution of animals,\" he insists. \"They're consequences of the dawn of animals.\""
+   },
+   {
+    "mark": "",
+    "text": "\"He is right,\" says Brasier. In fact, he thinks the link between complex life and the transformation of the planet runs even deeper. In Darwin's Lost World, a book published earlier this year, Brasier suggests that the improved burial of carbon resulting from the rising of large cells and groups of cells - perhaps with plants like seaweed - sucked carbon dioxide out of the atmosphere, setting off the series of ice ages that aided the first animals to wrestle for control of the oceans with bacteria. \"Rather than being the cause of animal evolution, the ice ages may well have been the response to it,\" he says."
+   }
+  ]
+ }
+}

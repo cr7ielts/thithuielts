@@ -1,0 +1,199 @@
+{
+ "id": "p1-the-beginning-of-football",
+ "kind": "reading",
+ "groups": [
+  {
+   "from": 1,
+   "to": 7,
+   "kind": "heading",
+   "instruction": "Reading Passage 1 has ten paragraphs A-J. Choose the correct headings for paragraphs D-J from the list of headings below. List of Headings",
+   "bank": [
+    {
+     "v": "i",
+     "t": "Limited success in suppressing the game"
+    },
+    {
+     "v": "ii",
+     "t": "Opposition to the role of football in schools"
+    },
+    {
+     "v": "iii",
+     "t": "A way of developing moral values"
+    },
+    {
+     "v": "iv",
+     "t": "Football matches between countries"
+    },
+    {
+     "v": "v",
+     "t": "A game that has survived"
+    },
+    {
+     "v": "vi",
+     "t": "Separation into two sports"
+    },
+    {
+     "v": "vii",
+     "t": "Proposals for minor improvements"
+    },
+    {
+     "v": "viii",
+     "t": "Attempts to standardize the game"
+    },
+    {
+     "v": "ix",
+     "t": "Probably not an early version of football"
+    },
+    {
+     "v": "x",
+     "t": "A chaotic activity with virtually no rules"
+    }
+   ],
+   "questions": [
+    {
+     "n": 1,
+     "text": "Paragraph D"
+    },
+    {
+     "n": 2,
+     "text": "Paragraph E"
+    },
+    {
+     "n": 3,
+     "text": "Paragraph F"
+    },
+    {
+     "n": 4,
+     "text": "Paragraph G"
+    },
+    {
+     "n": 5,
+     "text": "Paragraph H"
+    },
+    {
+     "n": 6,
+     "text": "Paragraph I"
+    },
+    {
+     "n": 7,
+     "text": "Paragraph J"
+    }
+   ]
+  },
+  {
+   "from": 8,
+   "to": 13,
+   "kind": "letter",
+   "instruction": "Complete each sentence with the correct ending A-L from the box below.",
+   "bank": [
+    {
+     "v": "A",
+     "t": "was seen as something to be encouraged in the young."
+    },
+    {
+     "v": "B",
+     "t": "involved individual players having different responsibilities."
+    },
+    {
+     "v": "C",
+     "t": "was influenced by a game from another country."
+    },
+    {
+     "v": "D",
+     "t": "was a cooperative effort by all the players."
+    },
+    {
+     "v": "E",
+     "t": "distracted people from more important activities."
+    },
+    {
+     "v": "F",
+     "t": "was played by teams of a fixed size."
+    },
+    {
+     "v": "G",
+     "t": "was less popular than it later became."
+    },
+    {
+     "v": "H",
+     "t": "was often played by one community against another."
+    },
+    {
+     "v": "I",
+     "t": "formed part of a celebration."
+    }
+   ],
+   "questions": [
+    {
+     "n": 8,
+     "text": "Tsu'chu"
+    },
+    {
+     "n": 9,
+     "text": "Kemari"
+    },
+    {
+     "n": 10,
+     "text": "Harpastum"
+    },
+    {
+     "n": 11,
+     "text": "From the 8th centuries, football in the British Isles"
+    },
+    {
+     "n": 12,
+     "text": "In the past, the authorities legitimately despised the football and acted on the belief that football."
+    },
+    {
+     "n": 13,
+     "text": "When it was accepted in academic settings, football."
+    }
+   ]
+  }
+ ],
+ "passage": {
+  "title": "The Beginning of Football!",
+  "paras": [
+   {
+    "mark": "A",
+    "text": "Football as we now know it developed in Britain in the 19th century, but the game is far older than this. In fact, the term has historically been applied to games played on foot, as opposed to those played on horseback, so `football' hasn't always involved kicking a ball. It has generally been played by men, though at the end of the 17th century, games were played between married and single women in a town in Scotland. The married women regularly won."
+   },
+   {
+    "mark": "B",
+    "text": "The very earliest form of football for which we have evidence is the `tsu'chu', which was played in China and may date back 3,000 years. It was performed in front of the Emperor during festivities to mark his birthday. It involved kicking a leather ball through a 30-40 cm opening into a small net fixed onto long bamboo canes - a feat that demanded great skill and excellent technique."
+   },
+   {
+    "mark": "C",
+    "text": "Another form of the game, also originating from the Far East, was the Japanese `kemari' which dates from about the fifth century and is still played today. This is a type of circular football game, a more dignified and ceremonious experience requiring certain skills, but not competitive in the way the Chinese game was, nor is there the slightest sign of struggle for possession of the ball. The players had to pass the ball to each other, in a relatively small space, trying not to let it touch the ground."
+   },
+   {
+    "mark": "D",
+    "text": "The Romans had a much livelier game, `harpastum'. Each team member had his own specific tactical assignment took a noisy interest in the proceedings and the score. The role of the feet was so small as scarcely to be of consequence. The game remained popular for 700 or 800 years, but, although it was taken to England, it is doubtful whether it can be considered as a forerunner of contemporary football."
+   },
+   {
+    "mark": "E",
+    "text": "The game that flourished in Britain from the 8th to the 19th centuries was substantially different from all the previously known forms - more disorganised, more violent, more spontaneous and usually played by an indefinite number of players. Frequently, the games took the forms of a heated contest between whole villages. Kicking opponents were allowed, as in fact was almost everything else."
+   },
+   {
+    "mark": "F",
+    "text": "There was tremendous enthusiasm for football, even though the authorities repeatedly intervened to restrict it, as a public nuisance. In the 14th and 15th centuries, England, Scotland and France all made football punishable by law, because of the disorder that commonly accompanied it, or because the well-loved recreation prevented subjects from practicing more useful military disciplines. None of these efforts had much effect."
+   },
+   {
+    "mark": "G",
+    "text": "The English passion for football was particularly strong in the 16th century, influenced by the popularity of the rather better organised Italian game of `calcio'. English football was as rough as ever, but it found a prominent supporter in the school headmaster Richard Mulcaster. He pointed out that it had positive educational value and promoted health and strength. Mulcaster claimed that all that was needed was to refine it a little, limit the number of participants in each team and, more importantly, have a referee to oversee the game."
+   },
+   {
+    "mark": "H",
+    "text": "The game persisted in a disorganised form until the early 19th century, when a number of influential English schools developed their own adaptations. In some, including Rugby School, the ball could be touched with the hands or carried; opponents could be tripped up and even kicked. It was recognised in educational circles that, as a team game, football helped to develop such fine qualities as loyalty, selflessness, cooperation, subordination and deference to the team spirit. A `games cult' developed in schools and some form of football became an obligatory part of the curriculum."
+   },
+   {
+    "mark": "I",
+    "text": "In 1863, developments reached a climax. At Cambridge University, an initiative began to establish some uniform standards and rules that would be accepted by everyone, but there were essentially two camps: the minority - Rugby School and some others - wished to continue with their own form of the game, in particular allowing players to carry the ball. In October of the same year, eleven London clubs and schools sent representatives to establish a set of fundamental rules to govern the matches played amongst them. This meeting marked the birth of the Football Association."
+   },
+   {
+    "mark": "J",
+    "text": "The dispute concerning kicking and tripping opponents and carrying the ball was discussed thoroughly at this and subsequent meetings, until eventually, on 8 December, the die-hard exponents of the Rugby style withdrew, marking a final split between rugby and football. Within eight years, the Football Association already had 50 member clubs, and the first football competition in the world was started - the FA Cup."
+   }
+  ]
+ }
+}

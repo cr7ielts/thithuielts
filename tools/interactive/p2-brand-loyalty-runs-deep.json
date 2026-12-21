@@ -1,0 +1,233 @@
+{
+ "id": "p2-brand-loyalty-runs-deep",
+ "kind": "reading",
+ "groups": [
+  {
+   "from": 14,
+   "to": 18,
+   "kind": "letter",
+   "instruction": "Choose the correct letter: A, B, C, or D.",
+   "questions": [
+    {
+     "n": 14,
+     "text": "In this article, the writer refers to food products that are sold",
+     "options": [
+      {
+       "v": "A",
+       "t": "at markets."
+      },
+      {
+       "v": "B",
+       "t": "wholesale."
+      },
+      {
+       "v": "C",
+       "t": "online."
+      },
+      {
+       "v": "D",
+       "t": "retail."
+      }
+     ]
+    },
+    {
+     "n": 15,
+     "text": "In Sydney, shoppers can buy beer from",
+     "options": [
+      {
+       "v": "A",
+       "t": "China and Indonesia."
+      },
+      {
+       "v": "B",
+       "t": "India and South Africa."
+      },
+      {
+       "v": "C",
+       "t": "Poland."
+      },
+      {
+       "v": "D",
+       "t": "Vietnam."
+      }
+     ]
+    },
+    {
+     "n": 16,
+     "text": "The greater variety of goods and brands now available is mainly due to:",
+     "options": [
+      {
+       "v": "A",
+       "t": "cheaper production and more migration."
+      },
+      {
+       "v": "B",
+       "t": "changes in migration and international trade."
+      },
+      {
+       "v": "C",
+       "t": "cheaper production and transport."
+      },
+      {
+       "v": "D",
+       "t": "changes in migration and transport."
+      }
+     ]
+    },
+    {
+     "n": 17,
+     "text": "The writer thinks supermarkets ____ should change their products slightly.",
+     "options": [
+      {
+       "v": "A",
+       "t": "in Australia"
+      },
+      {
+       "v": "B",
+       "t": "in India and the US"
+      },
+      {
+       "v": "C",
+       "t": "in Switzerland"
+      },
+      {
+       "v": "D",
+       "t": "worldwide"
+      }
+     ]
+    },
+    {
+     "n": 18,
+     "text": "The writer suggests that:",
+     "options": [
+      {
+       "v": "A",
+       "t": "the quality of products at specialist shops will always be better than at supermarkets."
+      },
+      {
+       "v": "B",
+       "t": "specialist shops will close down because supermarkets will be cheaper."
+      },
+      {
+       "v": "C",
+       "t": "specialist shops already supply minority groups, so supermarkets shouldn't bother."
+      },
+      {
+       "v": "D",
+       "t": "specialist shops already supply minority groups, yet supermarkets should compete with them."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "from": 19,
+   "to": 19,
+   "kind": "letter",
+   "instruction": "",
+   "questions": [
+    {
+     "n": 19,
+     "text": "Which chart below - A, B, or C - best describes the relationship between shoppers at one Sydney supermarket, and what research suggests that same supermarket should sell?",
+     "options": [
+      {
+       "v": "A",
+       "t": "one Sydney supermarket, and what research suggests that same supermarket should"
+      },
+      {
+       "v": "B",
+       "t": "sell?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "from": 20,
+   "to": 26,
+   "kind": "letter",
+   "instruction": "Which study/studies do the following statements relate to?",
+   "bank": [
+    {
+     "v": "A",
+     "t": "if the information relates only to Atkin's study"
+    },
+    {
+     "v": "B",
+     "t": "if the information relates only to Bronnenberg's study"
+    },
+    {
+     "v": "C",
+     "t": "if the information relates to both Atkin's and Bronnenberg's studies"
+    }
+   ],
+   "questions": [
+    {
+     "n": 20,
+     "text": "There was a correlation between brands a shopper used in childhood, and his or her preferences as an adult."
+    },
+    {
+     "n": 21,
+     "text": "One reason for the popularity of smaller brands was that many people surveyed came from another state where those brands were bigger."
+    },
+    {
+     "n": 22,
+     "text": "Even living in a new state for a very long time did not mean that shoppers chose new brands."
+    },
+    {
+     "n": 23,
+     "text": "In general, food became more expensive during the time of the study. Despite this, families bought favourite brands and ate less."
+    },
+    {
+     "n": 24,
+     "text": "Taxes on products from other states also increased the cost of food. This did not stop migrants from buying what they were used to."
+    },
+    {
+     "n": 25,
+     "text": "Children may be the target of more food advertising now."
+    },
+    {
+     "n": 26,
+     "text": "Advertising and price were once thought to be the main reasons for buying products. This theory has been modified now."
+    }
+   ]
+  }
+ ],
+ "passage": {
+  "title": "BRAND LOYALTY RUNS DEEP",
+  "paras": [
+   {
+    "mark": "",
+    "text": "At almost any supermarket in Sydney, Australia, food from all over the world fills the shelves. Perhaps you fancy some Tick Tock Rooibos tea made in South Africa, or some Maharaja's Choice Rogan Josh sauce from India. Alongside local Foster's beer, Chinese Tsingtao and Indonesian Bintang are both to be found. For homesick Britons, the confectionary aisle is stocked with Mars Bars and Bountys, while for pining Poles sweets manufactured by firms like Wawel or Solidarposc are available. Restaurants in Sydney range from Afghan to Zambian, catering for different ethnic groups as well as the rest of the curious general public."
+   },
+   {
+    "mark": "",
+    "text": "All of this variety is a result of population movement and changes in global trade, and, to a lesser extent, reduced production and transportation costs. While Australia can claim around 40% of its population as the first generation, other countries, like Switzerland, may have fewer international migrants, but still, have people who move from city to city in search of work. Even since the 1990s, taxes or tariffs on imported goods have decreased dramatically. The World Trade Organisation, for example, has promulgated the idea of zero tariffs, which has been adopted into legislation by many member states. It is estimated that within a century, agriculture worldwide has increased its efficiency five-fold. Faster and better-integrated road and rail services, containerisation, and the ubiquitous aeroplane have sped up transport immeasurably."
+   },
+   {
+    "mark": "",
+    "text": "Even with this rise in the availability of non-local products, recent studies suggest that supermarkets should do more to increase their number to match more closely the proportion of shoppers from those countries or regions. Thus, if 10% of a supermarket's customers originate in Vietnam, there ought to be 10% Vietnamese products in store. If Americans from southern states dominate in one northern neighbourhood, southern brands should also be conspicuous. Admittedly, there are already specialist shops that cater to minority groups, but minorities do frequent supermarkets."
+   },
+   {
+    "mark": "",
+    "text": "Two separate studies by Americans Bart Bronnenberg and David Atkin have found that brand loyalty (choosing Maharaja's Choice over Patak's, or Cadbury's over Nestl•) is not only determined by advertising, but also by a consumer's past. If a product featured in a person's early life in one place, then, as a migrant, he or she is likely to buy that same product even though it is more expensive than an otherwise identical locally-produced one."
+   },
+   {
+    "mark": "",
+    "text": "In the US context, between 2006 and 2008, Bronnenberg analysed data from 38,000 families who had bought 238 different kinds of packaged goods. Although the same brands could be found across America, there were clear differences in what people purchased. In general, there were two leading brands in each kind of packaged good, but there were smaller brands that assumed a greater proportion of consumers' purchases than was statistically likely. One explanation for this is that 16% of people surveyed came from interstate, and these people preferred products from their home states. Over time, they did buy more products from their adopted state, but, surprisingly, it took two decades for their brand loyalty to halve. Even people who had moved interstate 50 years previously maintained a preference for home-state brands. It seems the habits of food buying change more slowly than we think."
+   },
+   {
+    "mark": "",
+    "text": "Bronnenberg's findings were confirmed by Atkin's in India although there was something more unexpected that Atkin discovered. Firstly, during the period of his survey, the cost of all consumables rose considerably in India. As a result, families reduced their spending on food, and their calorific intake fell accordingly. It is also worth noting that although India is one country, states impose tariffs or taxes on products from other Indian states, ensuring that locally-produced goods remain cheaper. As in the US, internal migrants bought food from their native place even when it was considerably more expensive than local alternatives, and at a time when you might expect families to be economising. This element made the brand-loyalty theory even more convincing."
+   },
+   {
+    "mark": "",
+    "text": "There is one downside to these findings. In relatively closed economies, such as India's, people develop tastes that they take with them wherever they go; in a more globalised economy, such as America's, what people eat may be more varied, but still dependent on early exposure to brands. Therefore, according to both researchers, more advertising may now be directed at minors since brand loyalty is established in childhood and lasts a lifetime. In a media-driven world where children are already bombarded with information, their parents may not consider appropriate yet more advertising is hardly welcome."
+   },
+   {
+    "mark": "",
+    "text": "For supermarkets, this means that wherever there are large communities of expatriates or immigrants, it is essential to calculate the demographics carefully in order to supply those shoppers with their favourite brands as in light of Atkin and Bronnenberg's research, advertising and price are not the sole motivating factors for purchase as was previously thought."
+   }
+  ]
+ }
+}

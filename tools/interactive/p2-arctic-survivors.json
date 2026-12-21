@@ -1,0 +1,207 @@
+{
+ "id": "p2-arctic-survivors",
+ "kind": "reading",
+ "groups": [
+  {
+   "from": 14,
+   "to": 20,
+   "kind": "letter",
+   "instruction": "Choose the correct answer A, B, C or D.",
+   "questions": [
+    {
+     "n": 14,
+     "text": "Animals that live in the Arctic",
+     "options": [
+      {
+       "v": "A",
+       "t": "can withstand extremely difficult living conditions."
+      },
+      {
+       "v": "B",
+       "t": "often freeze solid during winter."
+      },
+      {
+       "v": "C",
+       "t": "are mainly reptilian."
+      },
+      {
+       "v": "D",
+       "t": "are mostly frogs or toads."
+      }
+     ]
+    },
+    {
+     "n": 15,
+     "text": "Where do lemmings live?",
+     "options": [
+      {
+       "v": "A",
+       "t": "on the surface of the snow"
+      },
+      {
+       "v": "B",
+       "t": "in tunnels built under the frozen ocean"
+      },
+      {
+       "v": "C",
+       "t": "in wide tunnels deep underground"
+      },
+      {
+       "v": "D",
+       "t": "about 50 cm below the surface of the snow."
+      }
+     ]
+    },
+    {
+     "n": 16,
+     "text": "Fur is",
+     "options": [
+      {
+       "v": "A",
+       "t": "thick layers of hair."
+      },
+      {
+       "v": "B",
+       "t": "common to all animal classes."
+      },
+      {
+       "v": "C",
+       "t": "unhelpful to Arctic animals."
+      },
+      {
+       "v": "D",
+       "t": "the life preserver only for small Arctic mammals."
+      }
+     ]
+    },
+    {
+     "n": 17,
+     "text": "Why is trapped air a good insulator?",
+     "options": [
+      {
+       "v": "A",
+       "t": "It is a good conductor of heat."
+      },
+      {
+       "v": "B",
+       "t": "Air helps us to breathe."
+      },
+      {
+       "v": "C",
+       "t": "It is a bad conductor of heat."
+      },
+      {
+       "v": "D",
+       "t": "It absorbs heat and cold very well."
+      }
+     ]
+    },
+    {
+     "n": 18,
+     "text": "If the temperature at the tip of the fur of an arctic fox is minus ten degrees, the temperature at the surface of the skin will be closer to",
+     "options": [
+      {
+       "v": "A",
+       "t": "forty degrees."
+      },
+      {
+       "v": "B",
+       "t": "ten degrees."
+      },
+      {
+       "v": "C",
+       "t": "thirty degrees."
+      },
+      {
+       "v": "D",
+       "t": "thirty-five degrees."
+      }
+     ]
+    },
+    {
+     "n": 19,
+     "text": "What is an endotherm?",
+     "options": [
+      {
+       "v": "A",
+       "t": "an animal that can generate heat inside its body"
+      },
+      {
+       "v": "B",
+       "t": "an animal that cannot generate heat inside its body"
+      },
+      {
+       "v": "C",
+       "t": "an animal that never gets cold"
+      },
+      {
+       "v": "D",
+       "t": "an animal that has special insulation"
+      }
+     ]
+    },
+    {
+     "n": 20,
+     "text": "Thermoregulation and fur help Arctic mammals",
+     "options": [
+      {
+       "v": "A",
+       "t": "cope with hot temperatures."
+      },
+      {
+       "v": "B",
+       "t": "protect themselves from the elements."
+      },
+      {
+       "v": "C",
+       "t": "regulate the temperature of their surroundings."
+      },
+      {
+       "v": "D",
+       "t": "create a layer of trapped air within their fur."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "from": 21,
+   "to": 26,
+   "kind": "gap",
+   "instruction": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+   "notes": [
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "show an amazing {{21}} of the severe winter conditions. These animals have to use their food resources to keep their body temperature high so that the biochemical {{22}} inside them continue to run. One thing that helps them keep their bodies warm is their {{23}} which consists of thick layers of hair that provide insulation for their bodies; it is their life {{24}} The layer of trapped air that they also have provides very effective insulation from cold because it is not a good {{25}} of heat. In the case of an Arctic mammal getting cold, it deals with it by increasing its {{26}} rate to generate more heat."
+    }
+   ],
+   "noteTitle": "The Arctic winter is something few animals can survive, but there are a select few that"
+  }
+ ],
+ "passage": {
+  "title": "Arctic Survivors",
+  "paras": [
+   {
+    "mark": "",
+    "text": "The Arctic is an area located at the northern-most part of the Earth and includes the Arctic Ocean, Canada, Russia, Greenland, the United States, Norway, Sweden, Finland and Iceland. It consists of an ice-covered ocean, surrounded by treeless permafrost. The area can be defined as north of the Arctic Circle, the approximate limit of the midnight sun and the polar night. The average temperature in July, which is the warmest month, is below 10 oC. Colder summer temperatures cause the size, abundance, productivity and variety of plants to decrease. Trees cannot grow in the Arctic, but in its warmest parts, shrubs are common and can reach 2 metres in height."
+   },
+   {
+    "mark": "",
+    "text": "A thick blanket of snow lies several feet deep all over the ground. The sun appears for only a few brief hours each day before sinking below the horizon as blackness cloaks the land. As it vanished, a bitter chill tightens its grip. The Arctic is not a place to be in the throes of winter; it is hostile to almost all animal life. Amphibians would freeze solid here. Nor can reptiles withstand the extreme cold. And yet there are animals here, animals that exhibit a remarkable tolerance of the most inhospitable conditions on the planet. Less than half a metre beneath the surface of the snow, a furry white creature, no bigger than a hamster, scurries along a tunnel. It is a collared lemming. It and other members of its family have excavated a complex home within the snowfield, but it costs the lemmings a great deal to survive here. They pay by using some of their precious and scarce food supply to generate heat within their bodies so that their biochemical processes can continue to function efficiently. But in order to keep fuel costs to a minimum, they must conserve as much energy as they can. A thick insulating coat of fine fur covering all but the lemmings' eyes achieves this. Fur is the life preserver of the Arctic."
+   },
+   {
+    "mark": "",
+    "text": "Only one class of animals have fur - mammals. Fur is comprised of dense layers of hair follicles. Hair is composed of a substance called keratin. It grows constantly, its roots embedded in the skin and surrounded by nerve fibres so that its owner can sense any movement of the hair. It is this precious fur that gives land mammals the edge necessary to survive the harsh Arctic winter. Without it, wolves, lemmings and arctic foxes alike would surely perish."
+   },
+   {
+    "mark": "",
+    "text": "The insulation provided by fur comes not from the fur itself, but largely from the layer of air trapped within the fur. Air is an extremely effective insulator, which is the same as saying it is a poor conductor, i.e. it has a very limited ability to conduct heat away from a warm surface. Studies reveal that if a layer of air of about five centimetres could be held in place close to the skin, it would provide the same insulation as does the impressively dense winter coat of the arctic fox. If an arctic fox or wolf is exposed to an air temperature of about minus ten degrees, the temperature near the tips of the fur will match the air temperature, but at the surface of the skin, it will be closer to thirty degrees. This represents a temperature difference of around forty degrees. Such effective insulation is only made possible by the layer of trapped air contained within the long, fine and densely packed fur."
+   },
+   {
+    "mark": "",
+    "text": "But Arctic mammals have more in their arsenal than just fur to protect them from the elements. Unlike amphibians, reptiles and other classes of animals, they are endotherms, meaning they can generate their own body heat. This is another of the defining characteristics of mammals. It is the mammalian ability to generate heat internally that enables the arctic fox or the lemming to remain warm and active in very cold conditions. Generating heat internally, Arctic mammals can regulate their body temperature independent of external conditions; this is known as thermoregulation. When Arctic mammals are cold, they raise their metabolic rate and produce more heat. When they are warm, the reverse happens. Together, thermoregulation and fur make Arctic mammals perfectly equipped to face the toughest conditions the Arctic can throw at them."
+   }
+  ]
+ }
+}

@@ -1,0 +1,243 @@
+{
+ "id": "p3-bismarck-a-master-of-political-and-diplomatic-juggling",
+ "kind": "reading",
+ "groups": [
+  {
+   "from": 27,
+   "to": 31,
+   "kind": "letter",
+   "instruction": "Choose the correct answer A, B, C or D.",
+   "questions": [
+    {
+     "n": 27,
+     "text": "In little more than nine years as Prussian Chancellor Bismarck had",
+     "options": [
+      {
+       "v": "A",
+       "t": "succeeded in reuniting Germany and defeating Austria and France."
+      },
+      {
+       "v": "B",
+       "t": "divided his country and lost two wars."
+      },
+      {
+       "v": "C",
+       "t": "succeeded in suppressing the Socialist party."
+      },
+      {
+       "v": "D",
+       "t": "abolished the parliament."
+      }
+     ]
+    },
+    {
+     "n": 28,
+     "text": "What happened after Bismarck enacted laws to weaken the Catholic church?",
+     "options": [
+      {
+       "v": "A",
+       "t": "He changed his policy and made the church an ally."
+      },
+      {
+       "v": "B",
+       "t": "The church's influence weakened."
+      },
+      {
+       "v": "C",
+       "t": "France declared war on Germany."
+      },
+      {
+       "v": "D",
+       "t": "He didn't succeed and his influence was severely weakened."
+      }
+     ]
+    },
+    {
+     "n": 29,
+     "text": "What had happened to the Socialist party by 1890?",
+     "options": [
+      {
+       "v": "A",
+       "t": "It had taken power from Bismarck."
+      },
+      {
+       "v": "B",
+       "t": "It had lost its influence."
+      },
+      {
+       "v": "C",
+       "t": "Its popularity had risen three-fold."
+      },
+      {
+       "v": "D",
+       "t": "It became very powerful in parliament."
+      }
+     ]
+    },
+    {
+     "n": 30,
+     "text": "After reuniting Germany what was Bismarck's belief on foreign policy?",
+     "options": [
+      {
+       "v": "A",
+       "t": "He needed to wage war with all countries that posed a military threat."
+      },
+      {
+       "v": "B",
+       "t": "Preserving the peace and isolating France would benefit him."
+      },
+      {
+       "v": "C",
+       "t": "Germany needed to befriend France to form a powerful alliance."
+      },
+      {
+       "v": "D",
+       "t": "He wanted to form an alliance with Britain and France."
+      }
+     ]
+    },
+    {
+     "n": 31,
+     "text": "The article concludes that Bismarck",
+     "options": [
+      {
+       "v": "A",
+       "t": "made few mistakes and left a positive legacy."
+      },
+      {
+       "v": "B",
+       "t": "was not at all successful."
+      },
+      {
+       "v": "C",
+       "t": "was always tolerant of those who had different opinions."
+      },
+      {
+       "v": "D",
+       "t": "was not actually a master of political juggling."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "from": 32,
+   "to": 34,
+   "kind": "tfng",
+   "instruction": "Do the following statements agree with the information given in Reading Passage 3? TRUE if the statement agrees with the information FALSE if the statement contradicts the information NOT GIVEN if there is no information on this",
+   "questions": [
+    {
+     "n": 32,
+     "text": "The Congress of Berlin was a great personal success for Bismarck."
+    },
+    {
+     "n": 33,
+     "text": "Bismarck refused to build alliances with Russia or Austria."
+    },
+    {
+     "n": 34,
+     "text": "Bismarck considered his reign as German chancellor a failure."
+    }
+   ]
+  },
+  {
+   "from": 35,
+   "to": 40,
+   "kind": "heading",
+   "instruction": "Reading Passage 3 has six paragraphs, A-F. Choose the correct heading, i-ix, from the list of headings below.",
+   "bank": [
+    {
+     "v": "i",
+     "t": "A critical analysis"
+    },
+    {
+     "v": "ii",
+     "t": "Early career and rise to power"
+    },
+    {
+     "v": "iii",
+     "t": "Foreign policy"
+    },
+    {
+     "v": "iv",
+     "t": "Powerful friends"
+    },
+    {
+     "v": "v",
+     "t": "Separating church and state"
+    },
+    {
+     "v": "vi",
+     "t": "Socialist threat"
+    },
+    {
+     "v": "vii",
+     "t": "Political decline"
+    },
+    {
+     "v": "viii",
+     "t": "Creating a virtual dictatorship"
+    },
+    {
+     "v": "ix",
+     "t": "A change of mind"
+    }
+   ],
+   "questions": [
+    {
+     "n": 35,
+     "text": "Paragraph A"
+    },
+    {
+     "n": 36,
+     "text": "Paragraph B"
+    },
+    {
+     "n": 37,
+     "text": "Paragraph C"
+    },
+    {
+     "n": 38,
+     "text": "Paragraph D"
+    },
+    {
+     "n": 39,
+     "text": "Paragraph E"
+    },
+    {
+     "n": 40,
+     "text": "Paragraph F"
+    }
+   ]
+  }
+ ],
+ "passage": {
+  "title": "Bismarck: A Master of Political and Diplomatic Juggling?",
+  "paras": [
+   {
+    "mark": "A",
+    "text": "Otto Von Bismarck's rise up the political ladder was swift and relentless. Having entered parliament in 1847, he always harboured lofty ambitions, chief among them perhaps being the reunification of Germany into one strong, centrally controlled state, though his own personal thirst for power was arguably even stronger. On becoming Prussian Chancellor, he set about fulfilling his ambitions and in doing so proved himself to be a diplomat of some considerable skill. Victory in the Austro-Prussian war effectively ended Austria as a factor in German affairs. His political and military juggling was taken a step further when he orchestrated a situation where France declared war on Germany in 1870, making the French seem responsible for a conflict he had always intended to create. And following another swift military triumph, this time over the French, the German empire was proclaimed in January 1871."
+   },
+   {
+    "mark": "B",
+    "text": "In little more than nine years, Bismarck realised his lifelong ambition, steering Germany to reunification. And be defeating Austria and France in quick succession, he also created a power vacuum on mainland Europe which he was determined to fill himself. This was another opportunity for Bismarck to demonstrate his political and diplomatic cunning. He set about creating a dictatorial Germany in which he, as head of the Prussian parliament, would automatically become chancellor of the German empire. He drafted a new German constitution to suit his own purposes and, despite maintaining a veneer of democracy, the German parliament was effectively powerless to oppose him. Provinces that were slow to support him were enticed with bribes and before long the German empire was his to command."
+   },
+   {
+    "mark": "C",
+    "text": "It is a testament to his political skill that Bismarck achieved so much s quickly. At this point in his colourful political career, he did appear, for all intents and purposes, a master of political and diplomatic juggling. But challenges lay ahead and Bismarck's next target was the Catholic church, which he deemed too powerful and a threat to his political dominance. He proceeded to enact a series of laws which seriously eroded the power of the church. However, his plans backfired and Bismarck was forced to make a political U-turn. Though here again, he somehow managed to save face. The damage to his reputation was limited and indeed by the late 1870s, he had even managed to win over the church whose support he now needed."
+   },
+   {
+    "mark": "D",
+    "text": "Bismarck viewed the growing popularity of the Socialist Democratic Party as a serious threat. He bided his time and used the attempted assassination of the Kaiser as an excuse to attack the socialists in 1878, blaming them for the attempt on the Kaiser's life. He immediately arrested the leaders, banned party meetings and suppressed socialist newspapers. But despite his efforts to destroy the socialist movement, its popularity had trebled by 1890. Just as his interventions with the church had not gone as planned, Bismarck once again failed to achieve his objective; though, to his credit, he held on to power."
+   },
+   {
+    "mark": "E",
+    "text": "His domestic position was relatively secure after 1871 and Bismarck devoted a lot of his time to foreign policy. Having used war to unite Germany and make her great, Bismarck now believed that his ambitions were best served by peace. His plan to isolate a hostile France would require all his considerable diplomatic skills. The Dreikaiserbund agreement of 1873 between Germany, Austria-Hungary and Russia was a first step towards doing just that. The Balkan crisis, a conflict involving Russia and Austria- Hungary, severely tested his diplomatic credentials, but his answer was to offer himself as an `honest broker' to help resolve the dispute. The subsequent Congress of Berlin which he hosted was an outstanding success and only served to reinforce Bismarck's reputation as a shrewd diplomat. Bismarck's foreign policy would continue in this vein throughout his reign as Chancellor. He built up strategic alliances with the big powers, Russia, Italy and Austria-Hungary, in the hope that he could keep his main threats, France and Britain, isolated."
+   },
+   {
+    "mark": "F",
+    "text": "In truth, Bismarck's reign as chancellor of the German empire does seem to confirm him as a shrewd and wily diplomat and politician, one whose objectives were broadly achieved. Does this mean his so-called juggling was a success? Perhaps, but Bismarck left a less than perfect legacy. He created a Germany in which the Kaiser had the ultimate say in domestic affairs and enjoyed far too much power should he choose to wield it. This meant that the future of the empire largely depended on the strength and character of just one man, the Kaiser. A weak Kaiser would be disastrous for the country's welfare, and so it would soon prove. In the final analysis, Bismarck put Germany back on the map again as a great power during his reign, but we should not forget that he created the political situation that would be the downfall of his country in the end. His political and diplomatic juggling, therefore, simply cannot be considered a total success."
+   }
+  ]
+ }
+}

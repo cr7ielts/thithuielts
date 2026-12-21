@@ -1,0 +1,141 @@
+{
+ "id": "p2-terrific-tupperware",
+ "kind": "reading",
+ "groups": [
+  {
+   "from": 14,
+   "to": 17,
+   "kind": "letter",
+   "instruction": "The text has eight paragraphs: A-H. Which paragraph, A-H, has the following information?",
+   "questions": [
+    {
+     "n": 14,
+     "text": "The benefits of Tupperware in the kitchen."
+    },
+    {
+     "n": 15,
+     "text": "Opposing views on Tupperware and the position of women."
+    },
+    {
+     "n": 16,
+     "text": "A sales model which might spoil the friendship."
+    },
+    {
+     "n": 17,
+     "text": "Worldwide availability of Tupperware."
+    }
+   ]
+  },
+  {
+   "from": 18,
+   "to": 22,
+   "kind": "letter",
+   "instruction": "Look at questions 18-22 and the list of countries below. Match each statement with a country.",
+   "bank": [
+    {
+     "v": "A",
+     "t": "Andorra"
+    },
+    {
+     "v": "B",
+     "t": "China"
+    },
+    {
+     "v": "C",
+     "t": "Germany"
+    },
+    {
+     "v": "D",
+     "t": "US"
+    }
+   ],
+   "questions": [
+    {
+     "n": 18,
+     "text": "Consumers here are now less keen on the pyramid sales model"
+    },
+    {
+     "n": 19,
+     "text": "Tupperware buyers in this country give money to help others"
+    },
+    {
+     "n": 20,
+     "text": "Young women here lead the way in the purchase of Tupperware"
+    },
+    {
+     "n": 21,
+     "text": "The writer uses this to represent many countries"
+    },
+    {
+     "n": 22,
+     "text": "Just after World War II, Tupperware was established here"
+    }
+   ]
+  },
+  {
+   "from": 23,
+   "to": 27,
+   "kind": "ynng",
+   "instruction": "Do the following statements agree with the claims of the writer in Reading Passage 2? YES if the statement agrees with the claims of the writer NO if the statement contradicts the claims of the writer NOT GIVEN if it is impossible to say what the writer thinks about this",
+   "questions": [
+    {
+     "n": 23,
+     "text": "Keeping food fresh is something Tupperware does well."
+    },
+    {
+     "n": 24,
+     "text": "Tupperware was responsible for a negative image of women in the 1950s."
+    },
+    {
+     "n": 25,
+     "text": "Rebranding in China has been unsuccessful."
+    },
+    {
+     "n": 26,
+     "text": "Tupperware containers are good for the environment."
+    },
+    {
+     "n": 27,
+     "text": "The future of Tupperware Brands Corporation is assured."
+    }
+   ]
+  }
+ ],
+ "passage": {
+  "title": "TERRIFIC TUPPERWARE",
+  "paras": [
+   {
+    "mark": "A",
+    "text": "Throw open anyone's kitchen cupboards from Andorra to Zimbabwe, and you'll find colourful plastic products for the preparation, serving, and storage of food. Chances are, some of these are Tupperware."
+   },
+   {
+    "mark": "B",
+    "text": "For many people in developed countries, Tupperware is redolent of the 1950s when grandma and her friends bought and sold it at `Tupperware parties'. Some would even say Tupperware became a cultural icon in that decade. However, these days, while parties are still popular, online sales are challenging the model. Indeed, since 2000, more Tupperware franchises have opened in China than anywhere else."
+   },
+   {
+    "mark": "C",
+    "text": "Take the Hundred Benefits shop in Hangzhou, one of China's fastest-growing cities. Located in a chic part of town, it's full of twenty-somethings who haven't yet had a child but are building a nest. They've got plenty of expendable income, and they're picking out items to reflect their new-found optimism. China is undergoing a home-decorating revolution after years of dull, unreliable products. Furthermore, the average size of living space for urban Chinese has almost doubled recently, so there's room for lots of stuff. But why choose A Tupperware? It's functional as well as fun. It's sealable, stackable, durable, microwave-and-freezable, dishwasher-friendly, and culturally sensitive: four-layer traditional Chinese lunch-boxes, revamped in bright sexy colours, grace the shelves of the Hundred Benefits shop."
+   },
+   {
+    "mark": "D",
+    "text": "What is the Tupperware story? The special plastic used in it was invented in 1938 by an American called Earl Tupper. The famous seals, which keep the air out and freshness in, came later. Tupper's company was established in 1946, and for more than 40 years boasted every success, but, recently, Tupperware Brands Corporation has been sold several times, and its parent company, Illinois Tool Works, has announced that declining American prospects may mean resale."
+   },
+   {
+    "mark": "E",
+    "text": "Until the 1990s, Tupperware relied totally on a pyramid sales model. In this, a person buys products from a person above him or her, rather than from a wholesale company or retail shop, and after-sale of the new product to a third party gives a small percentage of the money to the person from whom he or she originally bought. In turn, when the person on the lowest level recruits more vendors, those people return percentages to the person above. Initially, Tupperware operated like this because it was not available in shops. A more direct line between the manufacturer and the buyer results in cheaper products, and, as Tupperware is largely sold in the home, women suddenly have an independent income. A disadvantage might be that since people typically buy from and sell to friends, there are pressures at ordinary social gatherings to do deals, which some people may consider unethical. This raises the question: am I going for a pleasant dinner at Alison's; or am I expected to buy a set of measuring cups from her as I leave? This pyramid model is prohibited in China and has lost favour in many countries like Britain, Germany, Australia, and New Zealand, where once it was all- pervasive. At present, most US sales are still on the party plan, but online and franchise sales are catching up."
+   },
+   {
+    "mark": "F",
+    "text": "Tupperware became fashionable after World War II. During the war, large numbers of women were in paid employment outside the home while their men were away fighting. When the men returned, the women mostly resumed their household duties. There are widely divergent views about Tupperware's role at this time. Some feminists propose that the company promulgated an image of women confined to the kitchen, making the female pursuit of a career less likely. Others say that the pyramid sales model allowed women to earn, promoting autonomy and prosperity. In particular, those who were pregnant and at home could enjoy some extra cash."
+   },
+   {
+    "mark": "G",
+    "text": "Effective rebranding of Tupperware has taken place in the East, but what about in America? Well, the Tupperware website there has developed a `Chain of Confidence' programme to improve sales. In this, women reinforce the notion of female solidarity by purchasing Tupperware and swapping true stories. Over a million dollars from this programme has also been donated to a girls' charity."
+   },
+   {
+    "mark": "H",
+    "text": "What the future holds for the pretty plastic product is uncertain. Will Tupperware become a relic of the past like cane baskets and wooden tea chests, or will online social programmes and avid Chinese consumers save the company?"
+   }
+  ]
+ }
+}
