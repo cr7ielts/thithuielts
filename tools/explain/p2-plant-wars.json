@@ -1,0 +1,89 @@
+{
+ "id": "p2-plant-wars",
+ "q": {
+  "14": {
+   "ev": [
+    "We might not normally think of plants this way, but much like humans and animals, they too have to fight for survival on a daily basis."
+   ],
+   "why": "Thực vật giống con người và động vật, cũng phải đấu tranh sinh tồn hằng ngày → humans and animals."
+  },
+  "15": {
+   "ev": [
+    "taller trees have greater access to natural light"
+   ],
+   "why": "Cây cao hơn nhận được nhiều ánh sáng tự nhiên hơn → natural light."
+  },
+  "16": {
+   "ev": [
+    "Others, though, manage to defend their territory through \"allelopathy\", or chemical warfare."
+   ],
+   "why": "Chiến tranh hoá học ở thực vật còn gọi là allelopathy → allelopathy."
+  },
+  "17": {
+   "ev": [
+    "plants convert the nutrients they absorb from the ground to energy"
+   ],
+   "why": "Chất dinh dưỡng được chuyển thành năng lượng → energy."
+  },
+  "18": {
+   "ev": [
+    "with the aid of a type of organic compound known as metabolites"
+   ],
+   "why": "Chất chuyển hoá là một loại hợp chất hữu cơ → organic compound."
+  },
+  "19": {
+   "ev": [
+    "they degenerate into toxic substances that have the power to inhibit growth in nearby plants once they soak them up"
+   ],
+   "why": "DIBOA và DIMBOA ức chế sự phát triển của cây khác → inhibit growth."
+  },
+  "20": {
+   "ev": [
+    "but we now finally understand the \"molecular mechanism\" behind it"
+   ],
+   "why": "Nghiên cứu năm 2015 tìm ra cơ chế phân tử của hiện tượng → molecular mechanism."
+  },
+  "21": {
+   "ev": [
+    "Qualitative defences can be lethal even in small doses"
+   ],
+   "why": "Phòng vệ định tính gây chết dù ở liều nhỏ → small doses."
+  },
+  "22": {
+   "ev": [
+    "can protect the plant against all herbivores"
+   ],
+   "why": "Phòng vệ định lượng chống được mọi loài ăn cỏ → all herbivores. (Sơ đồ gọi nhóm này là 'Secondary'.)"
+  },
+  "23": {
+   "ev": [
+    "Quantitative defences are also not as immediately lethal"
+   ],
+   "why": "Không gây chết ngay lập tức → immediately lethal."
+  },
+  "24": {
+   "ev": [
+    "the acacia tree has \"hollowed-out structures\" which invite ant colonies to build a home in them"
+   ],
+   "why": "Kiến làm tổ trong các cấu trúc rỗng của cây keo → hollowed-out structures."
+  },
+  "25": {
+   "ev": [
+    "but also the ones as big as giraffes"
+   ],
+   "why": "Kiến bảo vệ cây khỏi cả loài lớn như hươu cao cổ → giraffes."
+  },
+  "26": {
+   "ev": [
+    "certain allelochemicals-the aforementioned chemical compounds"
+   ],
+   "why": "Allelochemicals chính là các hợp chất (chất chuyển hoá thứ cấp) đã nhắc ở trên → TRUE."
+  },
+  "27": {
+   "ev": [
+    "\"clinical trials at the University Clinics Tübingen currently assess the efficacy of these plant toxins in cancer patients\""
+   ],
+   "why": "Bài nói có thử nghiệm lâm sàng, nhưng không nói các nhà sinh học thực vật và y học đang hợp tác → NOT GIVEN."
+  }
+ }
+}

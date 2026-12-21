@@ -1,0 +1,81 @@
+{
+ "id": "p3-space-based-solar-power",
+ "q": {
+  "28": {
+   "ev": [
+    "and beam this to receivers in the Earth's equatorial zone"
+   ],
+   "why": "Trạm thu đặt ở vùng xích đạo → bản đồ B (đường kẻ dọc xích đạo)."
+  },
+  "29": {
+   "ev": [
+    "SBSP is a system that would harness sunlight in space, convert it into electrical energy, and beam this to receivers"
+   ],
+   "why": "Năng lượng được chuyển thành điện và truyền xuống dưới dạng vi sóng, không phải truyền ánh sáng mặt trời → FALSE."
+  },
+  "30": {
+   "ev": [
+    "SBSP satellites would be in low orbit 1100 kilometres (684 miles) above the Earth."
+   ],
+   "why": "Vệ tinh ở độ cao 1.100 km, không phải 100 km → FALSE."
+  },
+  "31": {
+   "ev": [
+    "In space, however, solar power collection could occur around the clock."
+   ],
+   "why": "Trong không gian có thể thu năng lượng suốt ngày đêm → TRUE."
+  },
+  "32": {
+   "ev": [],
+   "why": "Bài không nói ai có rectenna cũng nhận được năng lượng → NOT GIVEN."
+  },
+  "33": {
+   "ev": [
+    "the hollow equilateral triangular frame is 336 metres (1103 feet) long"
+   ],
+   "why": "Khung tam giác dài 336 mét → 336."
+  },
+  "34": {
+   "ev": [
+    "on the floor of the `tent' sit a solar converter and a transmitting antenna"
+   ],
+   "why": "Bộ chuyển đổi năng lượng mặt trời → converter."
+  },
+  "35": {
+   "ev": [
+    "The antenna sends microwaves to Earth."
+   ],
+   "why": "Ăng-ten gửi vi sóng xuống Trái Đất → microwaves."
+  },
+  "36": {
+   "ev": [
+    "is received by a large oval-shaped `rectenna'"
+   ],
+   "why": "Trạm thu trên mặt đất là rectenna → rectenna."
+  },
+  "37": {
+   "ev": [
+    "(1) general configuration"
+   ],
+   "why": "Cấu hình tổng thể phát triển nhất, nằm ở đầu biểu đồ → general configuration."
+  },
+  "38": {
+   "ev": [
+    "The solar array and transmitting antenna are second in terms of development."
+   ],
+   "why": "Dàn pin mặt trời nằm cạnh ăng-ten phát → solar array."
+  },
+  "39": {
+   "ev": [
+    "Testing methods are relatively unsolved."
+   ],
+   "why": "Phương pháp thử nghiệm tương đối chưa giải quyết → testing methods."
+  },
+  "40": {
+   "ev": [
+    "But the majority of those against SBSP consider it expensive and unnecessary given that many other forms of renewable energy on Earth are operating successfully."
+   ],
+   "why": "Đa số người phản đối cho rằng nên tập trung vào năng lượng sạch trên mặt đất → C."
+  }
+ }
+}

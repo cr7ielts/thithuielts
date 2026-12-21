@@ -1,0 +1,89 @@
+{
+ "id": "p3-carbon-capture-and-storage",
+ "q": {
+  "27": {
+   "ev": [
+    "Germany has less reliance at 41%, which is also the global average."
+   ],
+   "why": "Mức trung bình toàn cầu là 41% → A."
+  },
+  "28": {
+   "ev": [
+    "they are not billed for the 6-7 million metric tons of CO2 their local plant belches out"
+   ],
+   "why": "Người dân không phải trả tiền cho lượng CO2 nhà máy thải ra → D. 113 USD là tiền điện hằng tháng."
+  },
+  "29": {
+   "ev": [
+    "where CO2 is pumped into oil fields to maintain pressure and ease extraction"
+   ],
+   "why": "Ống dẫn từ nhà máy điện bơm CO2 xuống lòng đất → A."
+  },
+  "30": {
+   "ev": [
+    "or separated from natural gas and pumped out of exhausted coal fields or other deep seams"
+   ],
+   "why": "Mũi tên 30 chỉ khí tự nhiên được tách CO2 → C theo đáp án gốc."
+  },
+  "31": {
+   "ev": [
+    "There is also a plan for the injection of CO2 into saline aquifers, 1,000 metres beneath the seabed"
+   ],
+   "why": "Tầng chứa nước mặn sâu 1.000 m dưới đáy biển → E."
+  },
+  "32": {
+   "ev": [
+    "oxygen, coal, and water ae burnt together to produce a synthetic gas called Syngas"
+   ],
+   "why": "Than được đưa vào buồng khí hoá cùng oxy và nước → B."
+  },
+  "33": {
+   "ev": [
+    "to produce a synthetic gas called Syngas - mainly hydrogen - which drives two sets of turbines"
+   ],
+   "why": "Khí tổng hợp Syngas đi ra từ đỉnh buồng khí hoá → G."
+  },
+  "34": {
+   "ev": [
+    "then, as the cooling Syngas travel through water, steam-driven ones"
+   ],
+   "why": "Tua-bin thứ hai chạy bằng hơi nước → F."
+  },
+  "35": {
+   "ev": [
+    "Several countries are keen to scale up CCS as it may reduce carbon emissions quickly"
+   ],
+   "why": "CCS có thể giảm nhanh lượng khí thải carbon → carbon emissions."
+  },
+  "36": {
+   "ev": [
+    "powerful lobby groups for CCS exist among professionals in mining and engineering"
+   ],
+   "why": "Các nhóm vận động hành lang mạnh trong ngành khai mỏ, kỹ thuật ủng hộ CCS → powerful lobby groups."
+  },
+  "37": {
+   "ev": [
+    "replacing coal with zero-emission photovoltaic (PV) cells to produce solar energy would require covering an area nearly 20,720 square kilometres"
+   ],
+   "why": "Năng lượng mặt trời cần diện tích rất lớn → solar."
+  },
+  "38": {
+   "ev": [
+    "massive state subsidies would be necessary for CCS to work"
+   ],
+   "why": "CCS cần trợ cấp nhà nước khổng lồ → massive state subsidies."
+  },
+  "39": {
+   "ev": [
+    "Some CCS technology is untried"
+   ],
+   "why": "Một số công nghệ CCS chưa được thử nghiệm → untried."
+  },
+  "40": {
+   "ev": [
+    "the LCOE from a conventional natural gas power plant without CCS is $0.0686/kWh"
+   ],
+   "why": "Chi phí điện khí tự nhiên là 0,0686 USD/kWh → $0.0686/kWh."
+  }
+ }
+}

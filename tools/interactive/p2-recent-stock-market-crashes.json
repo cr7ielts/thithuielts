@@ -1,0 +1,246 @@
+{
+ "id": "p2-recent-stock-market-crashes",
+ "kind": "reading",
+ "groups": [
+  {
+   "from": 14,
+   "to": 19,
+   "kind": "letter",
+   "instruction": "Choose the correct letter A, B, C, or D.",
+   "questions": [
+    {
+     "n": 14,
+     "text": "What do most economists agree about the financial crashes from 1994 to 2013?",
+     "options": [
+      {
+       "v": "A",
+       "t": "They were the worst global markets had ever experienced."
+      },
+      {
+       "v": "B",
+       "t": "Global stocks fell around 40% for a period of 240 days."
+      },
+      {
+       "v": "C",
+       "t": "They were particularly acute in the US."
+      },
+      {
+       "v": "D",
+       "t": "They were more severe than those between 1974 and 1993."
+      }
+     ]
+    },
+    {
+     "n": 15,
+     "text": "What does John Coates think about risk-taking among stock-market traders?",
+     "options": [
+      {
+       "v": "A",
+       "t": "It is almost invariably dangerous."
+      },
+      {
+       "v": "B",
+       "t": "It was prevalent at Goldman Sachs and Deutsche Bank."
+      },
+      {
+       "v": "C",
+       "t": "It should be regulated by the US Federal Reserve."
+      },
+      {
+       "v": "D",
+       "t": "It can sometimes assist a weak market."
+      }
+     ]
+    },
+    {
+     "n": 16,
+     "text": "What is some popular belief about traders?",
+     "options": [
+      {
+       "v": "A",
+       "t": "They are clever, calm, and acquisitive."
+      },
+      {
+       "v": "B",
+       "t": "They are usually men who are good at maths."
+      },
+      {
+       "v": "C",
+       "t": "They love danger and seek it out."
+      },
+      {
+       "v": "D",
+       "t": "They do not deserve their high salaries."
+      }
+     ]
+    },
+    {
+     "n": 17,
+     "text": "What did Coates find in blood samples from London traders in 2013?",
+     "options": [
+      {
+       "v": "A",
+       "t": "They had high levels of testosterone and dopamine."
+      },
+      {
+       "v": "B",
+       "t": "They produced excessive glucose and oxygen."
+      },
+      {
+       "v": "C",
+       "t": "They experienced high blood pressure."
+      },
+      {
+       "v": "D",
+       "t": "They drank large amounts of alcohol."
+      }
+     ]
+    },
+    {
+     "n": 18,
+     "text": "How do neuroscientists now view the brain?",
+     "options": [
+      {
+       "v": "A",
+       "t": "As an extraordinary computer."
+      },
+      {
+       "v": "B",
+       "t": "As an organ to control movement."
+      },
+      {
+       "v": "C",
+       "t": "As the main producer of adrenaline and cortisol."
+      },
+      {
+       "v": "D",
+       "t": "As a significant enhancer of pleasure."
+      }
+     ]
+    },
+    {
+     "n": 19,
+     "text": "Why might a person wait to see a dentist have extremely high cortisol levels?",
+     "options": [
+      {
+       "v": "A",
+       "t": "He or she may dislike going to the dentist."
+      },
+      {
+       "v": "B",
+       "t": "He or she may be worried about the procedure."
+      },
+      {
+       "v": "C",
+       "t": "He or she may not have a specific appointment."
+      },
+      {
+       "v": "D",
+       "t": "He or she may not be able to afford the consultation."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "from": 20,
+   "to": 24,
+   "kind": "gap",
+   "instruction": "Complete the flowchart below. Choose ONE WORD ONLY from the passage for each answer.",
+   "notes": [
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "COATES' REASONS FOR THE SEVERITY OF RECENT CRASHES"
+    },
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "1. Increased risk-taking by traders: this occurs when the market is rising → a rise in traders' adrenaline levels → further risk-taking"
+    },
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "2. Increased risk-aversion by traders: this occurs when there is too much {{20}} in the market → a rise in traders' {{21}} levels → immobilisation of traders"
+    },
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "3. US Federal Reserve policy: known as {{22}} Guidance, this was supposed to calm the market → traders' disregard for small, regular interest-rate rises and their {{23}} speculation → {{24}} risk-taking"
+    },
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "All three → market collapse"
+    }
+   ],
+   "img": "img/reading/p2-recent-stock-market-crashes-20.png",
+   "imgAlt": "Coates reasons for the severity of recent crashes"
+  },
+  {
+   "from": 25,
+   "to": 27,
+   "kind": "ynng",
+   "instruction": "Do the following statements agree with the claims of the writer in Passage 2? YES if the statement agrees with the claims of the writer. NO if the statement contradicts the claims of the writer. NOT GIVEN if it is impossible to say what the writer thinks about this.",
+   "questions": [
+    {
+     "n": 25,
+     "text": "Coates' views are held by many other economists."
+    },
+    {
+     "n": 26,
+     "text": "Coates' suggestion of less transparency at the Fed is sound."
+    },
+    {
+     "n": 27,
+     "text": "Raising the number of female traders may solve the problem."
+    }
+   ]
+  }
+ ],
+ "passage": {
+  "title": "Recent stock-market crashes",
+  "paras": [
+   {
+    "mark": "",
+    "text": "For as long as there have been financial markets, there have been financial crises. Most economists agree, however, that from 1994 to 2013 crashes were deeper and the resultant troughs longer-lasting than in the 20-year period leading up to 1994. Two notable crashes, the Nifty Fifty in the mid-l 970s and Black Monday in 1987, had an average loss of about 40% of the value of global stocks, and recovery took 240 days each, whereas the Dot-com and credit crises, post-1994, had an average loss of about 52%, and endured for 430 days. What economists do not agree upon is why recent crises have been so severe or how to prevent their recurrence."
+   },
+   {
+    "mark": "",
+    "text": "John Coates, from the University of Cambridge in the UK and a former trader for Goldman Sachs and Deutsche Bank, believes three separate but related phenomena explain the severity. The first is dangerous but predictable risk-taking on the part of traders. The second is a lack of any risk-taking when markets become too volatile. (Coates does not advocate risk-aversion since risk-taking may jumpstart a depressed market.) The last is a new policy of transparency by the US Federal Reserve - known as the Fed - that may have encouraged stock-exchange complacency, compounding the dangerous risk-taking."
+   },
+   {
+    "mark": "",
+    "text": "Many people imagine a trader to have a great head for maths and a stomach for the rollercoaster ride of the market, but Coates downplays arithmetic skills, and doubts traders are made of such stern stuff. Instead, he draws attention to the physiological nature of their decisions. Admittedly, there are women in the industry, but traders are overwhelmingly male, and testosterone appears to affect their choices."
+   },
+   {
+    "mark": "",
+    "text": "Another common view is that traders are greedy as well as thrill-seeking. Coates has not researched financial incentive, but blood samples taken from London traders who engaged in simulated risk-taking exercises for him in 2013 confirmed the prevalence of testosterone, cortisol, and dopamine - a neurotransmitter precursor to adrenalin associated with raised blood pressure and sudden pleasure."
+   },
+   {
+    "mark": "",
+    "text": "Certainly anyone faced with danger has a stress response involving the body's preparation for impending movement - for what is sometimes called 'Fight or flight', but, as Coates notes, any physical act at all produces a stress response: even a reader's eye movement along words in this line requires cortisol and adrenalin. Neuroscientists now see the brain not as a computer that acts neutrally, involved in a process of pure thought, but as a mechanism to plan and carry out a movement, since every single piece of information humans absorb has an attendant pattern of physical arousal."
+   },
+   {
+    "mark": "",
+    "text": "For muscles to work, fuel is needed, so cortisol and adrenalin employ glucose from other muscles and the liver. To burn the fuel, oxygen is required, so slightly deeper or faster breathing occurs. To deliver fuel and oxygen to the body, the heart pumps a little harder and blood pressure rises. Thus, the stress response is a normal part of life, as well as a resource in fighting or fleeing. Indeed, it is a highly pleasurable experience in watching an action movie, making love or pulling off a multi-million-dollar stock-market deal."
+   },
+   {
+    "mark": "",
+    "text": "Cortisol production also increases during exposure to uncertainty. For example, people who live next to a train line adjust to the noise of passing trains, but visitors to their home are disturbed. The phenomenon is equally well-known of anticipation being worse than an event itself: sitting in the waiting room thinking about a procedure may be more distressing than occupying the dentist's chair and having one. Interestingly, if a patient does not know approximately when he or she will be called for that procedure, cortisol levels are the most elevated of all. This appeared to happen with the London traders participating in some of Coates' gambling scenarios."
+   },
+   {
+    "mark": "",
+    "text": "When there is too much volatility in the stock market, Coates suspects adrenaline levels decrease while cortisol levels increase, explaining why traders take fewer risks at that time. In fact, typically traders freeze, becoming almost incapable of buying or selling anything but the safest bonds. In Coates' opinion, the market needs investment as it falls and at rock bottom - at such times, greed is good."
+   },
+   {
+    "mark": "",
+    "text": "The third matter - the behaviour of the Fed - Coates thinks could be controlled, albeit counterintuitively. Since 1994, the US Federal Reserve has adopted a policy called Forward Guidance. Under this, the public is informed at regular intervals of the Fed's plans for short-term interest rates. Recently, rates have been raised by small but predictable increments. By contrast, in the past, the machinations of the Fed were largely secret, and its interest rates fluctuated apparently randomly. Coates hypothesises these meant traders were on guard and less likely to indulge in wild speculation. In introducing Forward Guidance, the Fed hoped to lower stock and housing prices; instead, before the crash of 2008, the market surged from further risk- taking, like an unleashed pit bull terrier."
+   },
+   {
+    "mark": "",
+    "text": "There are many economists who disagree with Coates, but he has provided some physiological evidence for both traders' recklessness and immobilisation and made the radical proposal of greater opacity at the Fed. Although, as others have noted, we could just let more women onto the floor."
+   }
+  ]
+ }
+}
