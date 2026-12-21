@@ -1,0 +1,89 @@
+{
+ "id": "p3-can-hurricanes-be-moderated-or-diverted",
+ "q": {
+  "27": {
+   "ev": [
+    "Besides, absolutely nothing stands in their way. But can we ever find a way to control these formidable forces of nature?"
+   ],
+   "why": "Đoạn A đặt câu hỏi: liệu bão có không thể bị khuất phục? → v."
+  },
+  "28": {
+   "ev": [
+    "Hurricanes grow in the form of thunderstorm clusters above the tropical seas."
+   ],
+   "why": "Đoạn B giải thích bão hình thành thế nào → ii."
+  },
+  "29": {
+   "ev": [
+    "Our current studies are inspired by my past intuition when I was learning about chaos theory 30 years ago."
+   ],
+   "why": "Đoạn C: tác giả quay lại ý tưởng cũ từ 30 năm trước → vi."
+  },
+  "30": {
+   "ev": [
+    "our research team ran simulation experiments on computers for a hurricane named Iniki"
+   ],
+   "why": "Đoạn D: thí nghiệm mô phỏng trên máy tính để đổi hướng cơn bão → iii."
+  },
+  "31": {
+   "ev": [
+    "leaving Kauai untouched"
+   ],
+   "why": "Đoạn E: cơn bão bị đổi hướng trong mô phỏng, đảo Kauai không bị ảnh hưởng → có thể đã cứu nhiều sinh mạng → vii."
+  },
+  "32": {
+   "ev": [
+    "Future earth-orbiting solar power stations, equipped with large mirrors to focus the sun's rays"
+   ],
+   "why": "Đoạn F: cách dùng công nghệ tương lai (trạm điện mặt trời quỹ đạo) để điều khiển bão → iv."
+  },
+  "33": {
+   "ev": [
+    "exquisitely targeted clouds bearing silver iodide or other rainfall-inducing elements might deprive a hurricane of the water it needs"
+   ],
+   "why": "Đoạn G: các biện pháp như gieo mây bạc iodua → viii theo đáp án gốc."
+  },
+  "34": {
+   "ev": [
+    "Hurricanes grow in the form of thunderstorm clusters above the tropical seas."
+   ],
+   "why": "Bão bắt đầu là các cụm giông → thunderstorm clusters. File đáp án gốc ghi 'thunderstorms'; web đã sửa theo chữ trong bài."
+  },
+  "35": {
+   "ev": [
+    "Condensation gives out heat in the process"
+   ],
+   "why": "Sự ngưng tụ giải phóng nhiệt → condensation."
+  },
+  "36": {
+   "ev": [
+    "This so- called invisible heat of condensation makes the air more buoyant"
+   ],
+   "why": "'Nhiệt ẩn' của sự ngưng tụ làm không khí nổi lên → heat."
+  },
+  "37": {
+   "ev": [
+    "creating the familiar eye -- the calm centre hub that a hurricane spins around"
+   ],
+   "why": "Hình thành 'mắt bão' – tâm yên tĩnh → eye."
+  },
+  "38": {
+   "ev": [
+    "When reaching the land, the hurricane no longer has a continuous supply of warm water"
+   ],
+   "why": "Khi vào đất liền, bão mất nguồn nước ấm nên yếu đi → land."
+  },
+  "39": {
+   "ev": [
+    "thanks to the advancement of computer simulation and remote-sensing technologies over the last 10 years, I can now renew my enthusiasm"
+   ],
+   "why": "Tiến bộ của công nghệ mô phỏng máy tính giúp tác giả nghiên cứu lại → B. D chỉ là ý tưởng ban đầu."
+  },
+  "40": {
+   "ev": [
+    "so it took us by surprise that our first simulation turned out to be an immediate success"
+   ],
+   "why": "Họ ngạc nhiên vì thí nghiệm đầu tiên đã thành công như mong muốn → C."
+  }
+ }
+}

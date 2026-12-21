@@ -65,20 +65,25 @@
     {
      "level": 1,
      "bullet": "",
-     "text": "by universities and organizations Universities / People Activity Test at {{23}} Limited ability to have 7-8 footsteps `walking on the spot' at Not enough data on Southampton {{24}}"
+     "text": "Universities / People → Activity"
     },
     {
      "level": 0,
      "bullet": "",
-     "text": "Crowd test conducted by Aim to verify {{26}}"
+     "text": "Test at {{23}} → limited ability to have 7-8 footsteps"
     },
     {
      "level": 0,
      "bullet": "",
-     "text": "{{25}}"
+     "text": "'Walking on the spot' at Southampton → not enough data on {{24}}"
+    },
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "Crowd test conducted by {{25}} → aim to verify {{26}}"
     }
    ],
-   "noteTitle": "Research programs launched"
+   "noteTitle": "Research programs launched by universities and organizations"
   }
  ],
  "passage": {

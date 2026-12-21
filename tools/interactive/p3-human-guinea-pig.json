@@ -1,0 +1,107 @@
+{
+ "id": "p3-human-guinea-pig",
+ "kind": "reading",
+ "groups": [
+  {
+   "from": 29,
+   "to": 36,
+   "kind": "gap",
+   "instruction": "Complete the summary below. Choose NO MORE THAN THREE WORDS from the passage for each answer.",
+   "notes": [
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "For testing experimental {{29}}, there are 50 million people being used as guinea pigs looking for remedies to {{30}} in clinical trials in spite of the risks throughout the world. Actually, that means people are both eager for life's considerable milestone of {{31}} to make up insufficient labour pay in their lives and {{32}} to participate in a trial. These ethical dilemmas have influenced health problems in {{33}} where drug companies encouraged their trials."
+    },
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "From these situations between {{34}} and, international human rights frameworks like {{35}} should inform people of poverty of the poor countries which have a lack of {{36}} ethical regulations."
+    }
+   ]
+  },
+  {
+   "from": 37,
+   "to": 39,
+   "kind": "gap",
+   "instruction": "Complete the sentences below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+   "questions": [
+    {
+     "n": 37,
+     "text": "Whilst some choose to cure themselves, some participated due to ____"
+    },
+    {
+     "n": 38,
+     "text": "Hopelessness for either ____ or ____ does not work for fair decision-making."
+    },
+    {
+     "n": 39,
+     "text": "Drug companies invest a lot of money in developing countries, causing ____"
+    }
+   ]
+  },
+  {
+   "from": 40,
+   "to": 40,
+   "kind": "letter",
+   "instruction": "Choose the correct letter, A, B, C or D.",
+   "questions": [
+    {
+     "n": 40,
+     "text": "Which of the following phrases best describes the main aim of Reading Passage 3?",
+     "options": [
+      {
+       "v": "A",
+       "t": "to warn the guinea pigs are likely to have financial problems"
+      },
+      {
+       "v": "B",
+       "t": "to describe how clinical trials were rapidly increasing and how serious they were"
+      },
+      {
+       "v": "C",
+       "t": "to suggest that the Nuremberg Code is needed in other countries"
+      },
+      {
+       "v": "D",
+       "t": "to examine how drug companies promoted the use of guinea pigs"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "passage": {
+  "title": "Human Guinea Pig",
+  "paras": [
+   {
+    "mark": "",
+    "text": "There are 50 million people in the world being used as guinea pigs in clinical trials testing experimental drugs. Apart from potentially risking part of their lives, applicants must pass a severe series of tests just to be able to participate in some trials. However, acceptance means more tests, negative side effects and a considerable disturbance to their daily lives. So what's in it for them? As journalist Alex O'Meara explains in Chasing Medical Miracles, some participate out of genuine altruism, whilst some are looking for cures for their own disorders. O'Meara having diabetes himself volunteered for a risky transplant of insulin-producing cells from the liver, and his story spread through the book."
+   },
+   {
+    "mark": "",
+    "text": "O'Meara knows people choose to participate for life's great motivator: money. Clinical trials are a huge business, making up to $24 billion annually, and the cash they offer as compensation has become a sought-after way to make extra money. This exchange of money often involves people who are sick and vulnerable and emphasises the dark ethical waters in which current clinical trials are mired."
+   },
+   {
+    "mark": "",
+    "text": "At intervals, the ill feel compelled to join a trial to get medical care. Some unethical researchers, desperate to recruit the large numbers needed to make their researchers statistically valid, take advantage of this. It can be difficult for ill people to take that, at best, they are taking experimental medicine and at worst they are taking nothing at all."
+   },
+   {
+    "mark": "",
+    "text": "Desperation for money or medicine is never a basis for unbiased decision-making. How can a researcher be sure a person is giving their true consent? And if a person gets better as a result of taking an experimental drug, what happens when their drug supply finishes after the trial?"
+   },
+   {
+    "mark": "",
+    "text": "These ethical quandaries have influenced healthcare in develop countries where clinical trials are a prospering industry. According to Adriana Petryna in When Experiments Travel, in spite of the fact that drug companies are moving their trials to developing countries, only 10% of drug research addresses disorders that influence the world's poor. Such diseases make up to 90% of the global disease burden. Establishing ethical and legal responsibilities is also becoming harder, she reports. With an increased number of subcontractors included in trials, it is clear that no one is overly concerned about patient welfare."
+   },
+   {
+    "mark": "",
+    "text": "From this theory, international human rights frameworks such as the Nuremberg Code should ensure that participants are not taking any positive effect. In reality, largely poor and illiterate populations are being exploited. Besides, ethical regulations in poor countries are rarely strict, therefore researchers can get away with recruiting people into HIV trials knowing that they will die without the experimental drug."
+   },
+   {
+    "mark": "",
+    "text": "O' Meara also reports about drug company's greed and the inability of regulators to control the rapidly increasing number of trials. The US Food and Drug Administration inspects less than 1% of the 350,000 registered trial sites. Drug firms are managing non- profit organizations that are undertaking just 30% of trials. However, in spite of their faults, clinical trials are still an essential tool of modern medicine."
+   }
+  ]
+ }
+}

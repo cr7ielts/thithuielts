@@ -1,0 +1,83 @@
+{
+ "id": "p2-the-disease-multiple-sclerosis",
+ "q": {
+  "15": {
+   "ev": [
+    "MS patients can have one of two main varieties of the disease: the relapsing form and the primary progressive form."
+   ],
+   "why": "Đoạn B nêu hai thể chính của bệnh → B."
+  },
+  "16": {
+   "ev": [
+    "Sense of touch can be lost so that the body is unable to feel the heat or cold"
+   ],
+   "why": "Đoạn I: mất xúc giác, không cảm nhận được nóng lạnh → I."
+  },
+  "17": {
+   "ev": [
+    "First, tiny patches of inflammation occur in the brain or spinal cord."
+   ],
+   "why": "Đoạn H mô tả diễn tiến của bệnh trong cơ thể (viêm, mất lớp bảo vệ, tổn thương sợi trục) → H."
+  },
+  "18": {
+   "ev": [
+    "a number of medical treatments have been shown to reduce relapses and slow the progression of the disease"
+   ],
+   "why": "Đoạn J: các phương pháp điều trị → J."
+  },
+  "19": {
+   "ev": [
+    "Where people live can be seen to have a clear effect"
+   ],
+   "why": "Đoạn G: ảnh hưởng của vị trí địa lý → G."
+  },
+  "20": {
+   "ev": [
+    "Multiple sclerosis (MS) is a disease in which the patient's immune system attacks the central nervous system."
+   ],
+   "why": "Bảng nói về các thể của bệnh đa xơ cứng → Multiple sclerosis / MS."
+  },
+  "21": {
+   "ev": [
+    "This is the most common form of MS; 80-90% of people have this form of the disease when they are first diagnosed."
+   ],
+   "why": "Thể tái phát (relapsing form) chiếm 80–90% người bệnh → relapsing form. File đáp án gốc ghi 'Relapse form'; web đã sửa theo chữ trong bài."
+  },
+  "22": {
+   "ev": [
+    "This condition affects about 10-15% of sufferers at diagnosis."
+   ],
+   "why": "Thể tiến triển nguyên phát chiếm khoảng 10–15% → 10-15%."
+  },
+  "23": {
+   "ev": [
+    "Where people live can be seen to have a clear effect"
+   ],
+   "why": "Một nguyên nhân là nơi người bệnh sinh sống → where people live."
+  },
+  "24": {
+   "ev": [
+    "It commonly affects Caucasian people"
+   ],
+   "why": "Bệnh thường gặp ở người da trắng → Caucasian."
+  },
+  "25": {
+   "ev": [
+    "the incidence of MS is generally much higher in northern countries with temperate climates than in warmer southern countries"
+   ],
+   "why": "Bệnh phổ biến hơn ở nơi khí hậu ôn đới → temperate. File đáp án gốc ghi 'colder' (không có trong bài); web đã sửa."
+  },
+  "26": {
+   "ev": [
+    "Studies of identical twins have shown that if one twin has the disease, then it is likely that the other twin will develop it."
+   ],
+   "why": "Nếu một người trong cặp sinh đôi mắc bệnh, người kia dễ mắc theo → twin."
+  },
+  "27": {
+   "ev": [
+    "tiny patches of inflammation occur in the brain or spinal cord"
+   ],
+   "why": "Viêm ở não hoặc tuỷ sống → spinal cord."
+  }
+ }
+}

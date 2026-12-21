@@ -1,0 +1,85 @@
+{
+ "id": "p3-using-mathematics-to-secure-our-money",
+ "q": {
+  "27": {
+   "ev": [
+    "Nowadays, cryptography is central to how our money is kept secure"
+   ],
+   "why": "Đoạn B: mật mã học là 'chìa khoá' hiện đại để bảo vệ tiền → vii."
+  },
+  "28": {
+   "ev": [
+    "All these numbers form a type of cryptographic key."
+   ],
+   "why": "Đoạn C: các dãy số (số thẻ, mã PIN) có mặt khắp đời sống → i."
+  },
+  "29": {
+   "ev": [
+    "A very different approach was developed in the 1970s, based on a different way of using the keys."
+   ],
+   "why": "Đoạn D: cách tiếp cận mới với hai khoá công khai và riêng → x."
+  },
+  "30": {
+   "ev": [
+    "The first is a process that allows the user, Amir, to calculate two numerical keys"
+   ],
+   "why": "Đoạn E: RSA hoạt động như thế nào → ii."
+  },
+  "31": {
+   "ev": [
+    "The effectiveness of RSA depends on two things."
+   ],
+   "why": "Đoạn F: lý do RSA hiệu quả → viii."
+  },
+  "32": {
+   "ev": [
+    "It took 17 years to solve this problem, using the combined efforts of over 600 people. So clearly it is a very secure system."
+   ],
+   "why": "Đoạn G: bằng chứng RSA an toàn → v."
+  },
+  "33": {
+   "ev": [
+    "Nowadays, cryptography is central to how our money is kept secure"
+   ],
+   "why": "Mật mã giúp giữ tiền an toàn → secure / safe."
+  },
+  "34": {
+   "ev": [
+    "On a practical level, it is clear that the work of code-makers has been introduced into our daily financial lives."
+   ],
+   "why": "Thẻ tín dụng là ví dụ về ảnh hưởng của những người tạo mã → code-makers."
+  },
+  "35": {
+   "ev": [
+    "has two keys; a 'public key' and a 'private key'"
+   ],
+   "why": "Hai khoá: khoá công khai… → public (key)."
+  },
+  "36": {
+   "ev": [
+    "has two keys; a 'public key' and a 'private key'"
+   ],
+   "why": "…và khoá riêng → private key."
+  },
+  "37": {
+   "ev": [],
+   "why": "Bài không nói ngân hàng trực tuyến khiến người ta lo lắng → NOT GIVEN."
+  },
+  "38": {
+   "ev": [
+    "However, as we shall see, modern cryptosystems are very different in the way the keys are used."
+   ],
+   "why": "Cách dùng khoá hiện đại rất khác trước → YES."
+  },
+  "39": {
+   "ev": [
+    "However, the main problem was that the key itself needed to be communicated to both parties before they could use it."
+   ],
+   "why": "Vấn đề chính là phải chuyển khoá cho cả hai bên, không phải hai bên không giải mã được → NO."
+  },
+  "40": {
+   "ev": [],
+   "why": "Bài nói RSA rất an toàn nhưng không nói đây là hệ thống an toàn nhất có thể có → NOT GIVEN."
+  }
+ }
+}

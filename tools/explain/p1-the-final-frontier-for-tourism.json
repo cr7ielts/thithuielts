@@ -1,0 +1,81 @@
+{
+ "id": "p1-the-final-frontier-for-tourism",
+ "q": {
+  "1": {
+   "ev": [
+    "whatever the lure, the quest to venture into space has become an obsession for many"
+   ],
+   "why": "Đoạn A: khát khao khám phá vũ trụ không bao giờ thoả mãn của con người → vi Insatiable desire for adventure."
+  },
+  "2": {
+   "ev": [
+    "Was this a beginning or the culmination of years of endeavour that pushed science to its very limits?"
+   ],
+   "why": "Đoạn B nói về chuyến lên Mặt Trăng năm 1969, hiện tại và kế hoạch tương lai của NASA → ii."
+  },
+  "3": {
+   "ev": [
+    "In 2001, an American multimillionaire, Dennis Tito, became the first space tourist"
+   ],
+   "why": "Đoạn C kể về những du khách vũ trụ đầu tiên (Tito, Shuttleworth) → vii."
+  },
+  "4": {
+   "ev": [
+    "If Eric Anderson, president of Space Adventures, the company that organised Tito and Shuttleworth's trips, is to be believed, it will be the next big thing."
+   ],
+   "why": "Đoạn D nói về tương lai của du lịch vũ trụ: giá rẻ hơn, khách sạn không gian → v. i sai vì tác giả cho rằng giá cao không phải vấn đề chính."
+  },
+  "5": {
+   "ev": [
+    "Even the Hilton Hotel Group wants to get in on the act with talk of plans to build a Hilton on the moon."
+   ],
+   "why": "Đoạn E: các kế hoạch tàu chở khách lên Mặt Trăng và khách sạn Hilton trên Mặt Trăng → viii Moon hotels."
+  },
+  "6": {
+   "ev": [
+    "Dennis Tito, became the first space tourist, spending ten days on the International Space Station"
+   ],
+   "why": "Dennis Tito ở 10 ngày trên Trạm Vũ trụ Quốc tế → C."
+  },
+  "7": {
+   "ev": [
+    "A year later, South African millionaire Mark Shuttleworth followed in his footsteps."
+   ],
+   "why": "Mark Shuttleworth là du khách vũ trụ thứ hai → D."
+  },
+  "8": {
+   "ev": [
+    "is to be believed, it will be the next big thing"
+   ],
+   "why": "Eric Anderson tin du lịch vũ trụ sẽ là 'cơn sốt lớn tiếp theo' → B."
+  },
+  "9": {
+   "ev": [
+    "Gene Meyers, the company's president, predicts that in 2020 a five-day holiday at the hotel will cost less than $25,000."
+   ],
+   "why": "Gene Meyers dự đoán năm 2020 kỳ nghỉ 5 ngày ở khách sạn vũ trụ sẽ dưới 25.000 USD → rẻ hơn → E. F là của công ty Space Island Group, không phải lời dự đoán của ông."
+  },
+  "10": {
+   "ev": [
+    "each with a private room offering truly unique views of the Earth's sunset"
+   ],
+   "why": "Tàu của Bigelow cho ngắm hoàng hôn trên Trái Đất, không phải trên Mặt Trăng → FALSE."
+  },
+  "11": {
+   "ev": [],
+   "why": "Bài chỉ nói Hilton muốn xây khách sạn trên Mặt Trăng, không nói về chuyến đi giá rẻ → NOT GIVEN."
+  },
+  "12": {
+   "ev": [
+    "A return to the moon has been scheduled sooner"
+   ],
+   "why": "NASA dự định lên Sao Hoả sau 2020, nhưng quay lại Mặt Trăng sớm hơn (khoảng 2018) → TRUE."
+  },
+  "13": {
+   "ev": [
+    "At present, space tourism is undoubtedly reserved for an elite and wealthy few"
+   ],
+   "why": "Hiện nay du lịch vũ trụ chỉ dành cho số ít người giàu → TRUE."
+  }
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "id": "p2-european-heat-wave",
+ "q": {
+  "14": {
+   "ev": [
+    "the average temperature for the summer months was 3.78 oC above the long-term norm"
+   ],
+   "why": "Nhiệt độ trung bình mùa hè 2003 cao hơn mức bình thường 3,78 độ → khoảng 4 độ → TRUE."
+  },
+  "15": {
+   "ev": [
+    "It's very unusual in a statistical sense."
+   ],
+   "why": "Jones nói con số này rất bất thường về mặt thống kê, không nằm trong phạm vi bình thường → FALSE."
+  },
+  "16": {
+   "ev": [
+    "But the final degree of it is likely to be due to global warming, caused by human actions."
+   ],
+   "why": "Một phần nhiệt độ tăng là do nóng lên toàn cầu từ hoạt động con người → TRUE."
+  },
+  "17": {
+   "ev": [],
+   "why": "Bài không nói người dân thành phố lớn đo nhiệt độ hai lần một ngày → NOT GIVEN."
+  },
+  "18": {
+   "ev": [
+    "Until now, the warming has been manifesting itself mainly in winters that have been less cold than in summers that have been much hotter."
+   ],
+   "why": "Trước 2003, nóng lên toàn cầu thể hiện chủ yếu ở mùa đông ấm hơn chứ không phải mùa hè nóng hơn → TRUE."
+  },
+  "19": {
+   "ev": [],
+   "why": "Bài chỉ nói các khu trượt tuyết ở vùng thấp có thể biến mất, không nói xây khu mới trên cao → NOT GIVEN."
+  },
+  "20": {
+   "ev": [
+    "still comes behind 1976 and 1995, when there were longer periods of intense heat"
+   ],
+   "why": "Mùa hè 2003 ở Anh vẫn xếp sau năm 1976 và 1995 → 1976 and 1995."
+  },
+  "21": {
+   "ev": [
+    "much as the 2000 floods have revolutionised the way the Government is thinking about flooding in the UK"
+   ],
+   "why": "Trận lũ năm 2000 đã thay đổi cách Chính phủ Anh nghĩ về lũ lụt → (the) 2000 floods."
+  },
+  "22": {
+   "ev": [
+    "The 15,000 excess deaths in France during August"
+   ],
+   "why": "Pháp có thêm 15.000 ca tử vong trong tháng 8 → France."
+  },
+  "23": {
+   "ev": [
+    "in the global temperature record, which goes back to 1856"
+   ],
+   "why": "Số liệu nhiệt độ toàn cầu có từ năm 1856 → 1856."
+  },
+  "24": {
+   "ev": [
+    "behind 1998 and 2002"
+   ],
+   "why": "2003 là năm nóng thứ ba, sau 1998 và 2002 → 1998 and 2002."
+  },
+  "25": {
+   "ev": [
+    "The 10 hottest years in the record have all now occurred since 1990."
+   ],
+   "why": "Cả 10 năm nóng nhất đều từ năm 1990 trở đi → 1990."
+  },
+  "26": {
+   "ev": [
+    "It was the warmest summer in the past 500 years and probably way beyond that"
+   ],
+   "why": "Mùa hè 2003 nóng nhất trong 500 năm qua, có thể hơn nữa → 500."
+  },
+  "27": {
+   "ev": [
+    "The three months of June, July and August were the warmest ever recorded in western and central Europe"
+   ],
+   "why": "Bài nói về mùa hè nóng nhất lịch sử ở châu Âu năm 2003 → D."
+  }
+ }
+}

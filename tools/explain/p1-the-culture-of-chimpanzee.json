@@ -1,0 +1,87 @@
+{
+ "id": "p1-the-culture-of-chimpanzee",
+ "q": {
+  "1": {
+   "ev": [
+    "Most attempts to document cultural diversity among chimpanzees have relied solely on officially published accounts of the behaviors recorded at each research site."
+   ],
+   "why": "Đoạn H: các nghiên cứu chỉ dựa vào tài liệu công bố chính thức → H."
+  },
+  "2": {
+   "ev": [
+    "To remedy these problems, the two of us decided to take a new approach."
+   ],
+   "why": "Đoạn J: hai tác giả đưa ra cách làm mới để khắc phục vấn đề → J."
+  },
+  "3": {
+   "ev": [
+    "First, scientists typically don't publish an extensive list of all the activities they do not see at a particular location."
+   ],
+   "why": "Đoạn I nêu ba lý do khiến nghiên cứu trước đây có vấn đề → I."
+  },
+  "4": {
+   "ev": [
+    "they classified each behavior in term of its occurrence or absence in the chimpanzee community studied"
+   ],
+   "why": "Đoạn K: phân loại các hành vi (customary, habitual, present, absent, unknown) → K."
+  },
+  "5": {
+   "ev": [
+    "One Zairian viewer was heard to exclaim, \"Ah, this ape is so like me, I can no longer eat him.\""
+   ],
+   "why": "Đoạn G: ví dụ cho thấy thái độ của người dân địa phương thay đổi, giúp bảo tồn tinh tinh → G."
+  },
+  "6": {
+   "ev": [],
+   "why": "Bài nói văn hoá tinh tinh chỉ đứng sau con người về độ phức tạp, không nói nhà khoa học có thể làm chúng có văn hoá như người → NOT GIVEN."
+  },
+  "7": {
+   "ev": [
+    "Homo sapiens and Pan troglodytes have coexisted for hundreds of millennia and share more than 98 percent of their genetic material"
+   ],
+   "why": "Người và tinh tinh cùng tồn tại hàng trăm nghìn năm và có chung hơn 98% vật chất di truyền → TRUE."
+  },
+  "8": {
+   "ev": [
+    "In these initial studies, as the chimpanzees became accustomed to close observation, the remarkable discoveries began."
+   ],
+   "why": "Ngay từ những nghiên cứu đầu tiên đã có nhiều phát hiện bất ngờ về hành vi của tinh tinh → TRUE."
+  },
+  "9": {
+   "ev": [
+    "But they do have the capacity to pass on behavioral traits from generation to generation, not through their genes but by learning."
+   ],
+   "why": "Tinh tinh truyền hành vi văn hoá qua học hỏi, không phải qua gen → FALSE."
+  },
+  "10": {
+   "ev": [
+    "Most attempts to document cultural diversity among chimpanzees have relied solely on officially published accounts"
+   ],
+   "why": "Các nghiên cứu trước chỉ dựa vào tài liệu công bố, không dùng cả hành vi không quan sát được → FALSE."
+  },
+  "11": {
+   "ev": [
+    "That began to change in the 1960s"
+   ],
+   "why": "Những phát hiện bất ngờ bắt đầu từ thập niên 1960 → (in) the 1960s."
+  },
+  "12": {
+   "ev": [
+    "began their studies of wild chimpanzees at two field sites in Tanzania"
+   ],
+   "why": "Hai địa điểm nghiên cứu của Nishida và Goodall đều ở Tanzania → Tanzania."
+  },
+  "13": {
+   "ev": [
+    "as the chimpanzees became accustomed to close observation"
+   ],
+   "why": "Tinh tinh phải làm quen với việc bị quan sát gần → (close) observation."
+  },
+  "14": {
+   "ev": [
+    "She ventured that some variations had what she termed a cultural origin."
+   ],
+   "why": "Goodall gọi một số khác biệt là có 'nguồn gốc văn hoá' → cultural origin."
+  }
+ }
+}

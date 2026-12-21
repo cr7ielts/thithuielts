@@ -1,0 +1,81 @@
+{
+ "id": "p2-seed-hunting",
+ "q": {
+  "14": {
+   "ev": [
+    "Those heady days of exploration and discovery may be over, but they have been replaced by a pressing need to preserve our natural history for the future."
+   ],
+   "why": "Ngày xưa người ta sưu tầm hạt giống để khám phá, nay là để bảo tồn → mục đích khác nhau → TRUE."
+  },
+  "15": {
+   "ev": [],
+   "why": "Bài nói Millennium Seed Bank là kho hạt hoang dã lớn nhất thế giới, không nói nó là kho đầu tiên → NOT GIVEN."
+  },
+  "16": {
+   "ev": [
+    "Experts predict that during the next 50 years a further one billion hectares of wilderness will be converted to farmland in developing countries alone."
+   ],
+   "why": "Việc biến đất hoang thành đất nông nghiệp là một mối đe doạ lớn → TRUE."
+  },
+  "17": {
+   "ev": [
+    "Seed conservation techniques were originally developed by farmers"
+   ],
+   "why": "Kỹ thuật bảo quản hạt giống vốn do nông dân phát triển → TRUE."
+  },
+  "18": {
+   "ev": [
+    "But he admits that the biggest challenge is finding, naming and categorizing all the world's plants."
+   ],
+   "why": "Công nghệ không phải hy vọng duy nhất; còn cần người tìm, đặt tên, phân loại và thu thập hạt giống → FALSE."
+  },
+  "19": {
+   "ev": [
+    "Many seed banks are themselves under threat due to a lack of funds."
+   ],
+   "why": "Nhiều ngân hàng hạt giống bị đe doạ vì thiếu kinh phí → TRUE."
+  },
+  "20": {
+   "ev": [
+    "Others collect to conserve, working to halt the sad slide into extinction facing so many plant species."
+   ],
+   "why": "Một số người sưu tầm để bảo vệ các loài khỏi tuyệt chủng → extinction."
+  },
+  "21": {
+   "ev": [
+    "on the lookout for species that will yield the drugs or crops of the future"
+   ],
+   "why": "Người khác sưu tầm vì hạt giống có thể tạo ra thuốc hoặc cây trồng → drugs / crops."
+  },
+  "22": {
+   "ev": [
+    "Among the pioneers of this botanical treasure hunt was John Tradescant"
+   ],
+   "why": "Những người tiên phong gồm cả người làm vườn và nhà thực vật học → pioneers."
+  },
+  "23": {
+   "ev": [
+    "was so driven to expand his collections that he sent botanists around the world at his own expense"
+   ],
+   "why": "Sir Joseph Banks tự bỏ tiền cử các nhà thực vật học đi khắp thế giới → Sir Joseph Banks."
+  },
+  "24": {
+   "ev": [
+    "Within its underground vaults are 260 million dried seeds from 122 countries, all stored at -20 Celsius"
+   ],
+   "why": "Hạt giống được cất trong hầm ngầm ở -20°C → underground vaults. File đáp án gốc ghi 'underground vanlts' (sai chính tả); web đã sửa."
+  },
+  "25": {
+   "ev": [
+    "Besides providing staple food crops, plants are a source of many machines and the principal supply of fuel and building materials"
+   ],
+   "why": "Thực vật cung cấp lương thực → A. (Đáp án 25–26: A, B.)"
+  },
+  "26": {
+   "ev": [
+    "the principal supply of fuel and building materials in many parts of the world"
+   ],
+   "why": "…và nhiên liệu → B."
+  }
+ }
+}

@@ -375,7 +375,7 @@ def instruction(block, lo):
 
 # ---------------- bài đọc (Reading) ----------------
 def passage_of(text):
-    marks = list(re.finditer(r'(?m)^[^\S\n]*([A-J])\s{1,4}(?=[A-Z“"‘\'`])', text))
+    marks = list(re.finditer(r'(?m)^[^\S\n]*([A-L])\s{1,4}(?=[A-Z“"‘\'`])', text))
     # bài đọc kết thúc ở dòng "Questions N" (hoặc tiêu đề phần đề in lại: "READING PASSAGE 2 / You should spend…")
     qlines = [m.start() for m in re.finditer(r'(?im)^[^\S\n]*(?:Questions?\s+\d|reading passage\s*\d|you should spend about)', text)]
     q_between = lambda a, b: any(a < q < b for q in qlines)
