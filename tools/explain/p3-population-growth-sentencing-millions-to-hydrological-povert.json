@@ -1,0 +1,85 @@
+{
+ "id": "p3-population-growth-sentencing-millions-to-hydrological-povert",
+ "q": {
+  "27": {
+   "ev": [],
+   "why": "Bài nói người ăn nhiều thịt dùng nhiều ngũ cốc (gián tiếp tốn nước), không nói người ăn chay uống ít nước hơn → NOT GIVEN."
+  },
+  "28": {
+   "ev": [
+    "A US diet rich in livestock products requires 800 kilograms of grain per person a year, whereas diets in India, dominated by a starchy food staple such as rice, typically need only 200 kilograms."
+   ],
+   "why": "Khẩu phần Ấn Độ cần 200kg ngũ cốc, Mỹ cần 800kg → TRUE."
+  },
+  "29": {
+   "ev": [],
+   "why": "Bài không so sánh lượng nước trồng ngũ cốc với chăn nuôi bò → NOT GIVEN."
+  },
+  "30": {
+   "ev": [
+    "their residential water use can easily triple"
+   ],
+   "why": "Người từ quê lên phố dùng nước gấp ba → TRUE."
+  },
+  "31": {
+   "ev": [
+    "Perhaps, but given the difficulty in winning a water war, the competition for water seems more likely to take place in world grain markets."
+   ],
+   "why": "Bài nói chiến tranh tương lai có thể vì nước chứ không phải dầu; tác giả cho rằng cạnh tranh sẽ diễn ra trên thị trường ngũ cốc, không phải đánh nhau vì lương thực → FALSE."
+  },
+  "32": {
+   "ev": [
+    "Last year, Iran imported 7 million tons of wheat"
+   ],
+   "why": "Iran nhập 7 triệu tấn lúa mì, không nói gì về dầu của Ai Cập, Nhật → NOT GIVEN."
+  },
+  "33": {
+   "ev": [
+    "Using the rule of thumb that it takes 1,000 tons of water to produce 1 ton of grain"
+   ],
+   "why": "Đoạn C: lượng nước tưới cần cho sản xuất ngũ cốc → C."
+  },
+  "34": {
+   "ev": [
+    "Over-pumping is a new phenomenon, one largely confined to the last half-century."
+   ],
+   "why": "Đoạn E: bơm hút quá mức nước ngầm → E."
+  },
+  "35": {
+   "ev": [
+    "population growth is sentencing millions of people to hydrological poverty, a local form of poverty that is difficult to escape"
+   ],
+   "why": "Đoạn B: tăng dân số gây 'nghèo về nước' → B."
+  },
+  "36": {
+   "ev": [
+    "Industrialisation takes even more water than urbanisation."
+   ],
+   "why": "Đoạn F: công nghiệp hoá cần nhiều nước hơn → F."
+  },
+  "37": {
+   "ev": [
+    "We live in a water-challenged world, one that is becoming more so each year as 80 million additional people stake their claims to the Earth's water resources."
+   ],
+   "why": "Nguồn nước cạn dần do dân số thế giới tăng nhanh → B."
+  },
+  "38": {
+   "ev": [
+    "As people move up the food chain, consuming more beef, pork, poultry, eggs, and dairy products, they use more grain."
+   ],
+   "why": "Ăn nhiều thịt thì cần nhiều ngũ cốc để nuôi gia súc → tốn nước → A."
+  },
+  "39": {
+   "ev": [
+    "restoring the balance between water use and developing a sustainable supply will depend primarily on demand-side initiatives, such as stabilising population"
+   ],
+   "why": "Ổn định/giảm dân số giúp giảm dùng nước mà không ảnh hưởng nguồn lương thực → D."
+  },
+  "40": {
+   "ev": [
+    "The countries that will \"win\" in this competition will be those that are financially strongest, not those that are militarily strongest."
+   ],
+   "why": "Nước giàu nhất sẽ thắng → B."
+  }
+ }
+}

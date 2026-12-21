@@ -1,0 +1,83 @@
+{
+ "id": "p3-e-training",
+ "q": {
+  "28": {
+   "ev": [
+    "E-learning is the unifying term to describe the fields of online learning, web-based training, and technology-delivered instruction, which can be a great benefit to corporate e-learning."
+   ],
+   "why": "Đoạn A giới thiệu e-learning và lợi ích tiết kiệm chi phí khi áp dụng (IBM, Ernst and Young) → i."
+  },
+  "29": {
+   "ev": [
+    "In addition to generally positive economic benefits, other advantages such as convenience, standardized delivery, self-paced learning"
+   ],
+   "why": "Đoạn B: các lợi ích khác ngoài kinh tế → ix."
+  },
+  "30": {
+   "ev": [
+    "In addition to higher performance results, there are other immediate benefits to students"
+   ],
+   "why": "Đoạn C: kết quả học tập tốt hơn nhờ tài liệu đa phương tiện → iv."
+  },
+  "31": {
+   "ev": [
+    "On the other hand, nobody said E-training technology would be cheap."
+   ],
+   "why": "Đoạn D: chi phí công nghệ rất lớn → vii."
+  },
+  "32": {
+   "ev": [
+    "E-learning isn't expected to replace the classroom entirely."
+   ],
+   "why": "Đoạn E: các hạn chế của e-training so với lớp học truyền thống → v."
+  },
+  "33": {
+   "ev": [
+    "Nowadays, a go-between style of the Blended learning, which refers to a mixing of different learning environments, is gaining popularity."
+   ],
+   "why": "Đoạn F: xu hướng học kết hợp (blended learning) → iii."
+  },
+  "34": {
+   "ev": [
+    "IBM, for instance, claims that the institution of its e-training program, Basic Blue, whose purpose is to train new managers, saved the company in the range of $200 million in 1999."
+   ],
+   "why": "Đoạn A: Basic Blue giúp IBM tiết kiệm 200 triệu đô → A."
+  },
+  "35": {
+   "ev": [
+    "have made e-learning a high priority for many corporations. E-learning is widely believed to offer flexible \"any time, any place\" learning."
+   ],
+   "why": "Đoạn B: e-learning được ưu tiên nhờ tính linh hoạt → B."
+  },
+  "36": {
+   "ev": [
+    "It combines traditional face-to-face classroom methods with more modern computer-mediated activities."
+   ],
+   "why": "Đoạn F: kết hợp học trực tiếp và trực tuyến đang thịnh hành → F."
+  },
+  "37": {
+   "ev": [
+    "Today, over half of the 400-plus courses that Rockwell Collins offers are delivered instantly to its clients in an e-learning format"
+   ],
+   "why": "Đoạn D: Rockwell Collins cung cấp khoá học tức thì cho khách hàng → D."
+  },
+  "38": {
+   "ev": [
+    "For one thing, bandwidth limitations are still an issue in presenting multimedia over the Internet."
+   ],
+   "why": "Hạn chế băng thông khi trình chiếu đa phương tiện → B."
+  },
+  "39": {
+   "ev": [
+    "If your company has a unique corporate culture is would be difficult to convey that to first time employees through a computer monitor."
+   ],
+   "why": "Khó truyền đạt văn hoá doanh nghiệp cho nhân viên mới → C."
+  },
+  "40": {
+   "ev": [
+    "Professor Wallin estimated that it required between 500 and 1,000 person-hours"
+   ],
+   "why": "Cần nhiều thời gian chuẩn bị để giữ khoá học cập nhật → E."
+  }
+ }
+}

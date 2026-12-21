@@ -1,0 +1,95 @@
+{
+ "id": "p2-the-pioneer-anomaly",
+ "q": {
+  "14": {
+   "ev": [
+    "The late 1990s were an important time for the field of astrophysics"
+   ],
+   "why": "Section D mô tả bối cảnh khoa học thời điểm nghiên cứu của Anderson (vũ trụ giãn nở) → D."
+  },
+  "15": {
+   "ev": [
+    "Once all the data had been collected, the formidable task of going through the volumes of information began."
+   ],
+   "why": "Section G mô tả cách Turyshev tiến hành phân tích dữ liệu → G."
+  },
+  "16": {
+   "ev": [
+    "were the first spacecraft to travel beyond the solar system's main asteroid belt"
+   ],
+   "why": "Section B kể hành trình của tàu Pioneer qua vành đai tiểu hành tinh, Sao Mộc → B."
+  },
+  "17": {
+   "ev": [
+    "as punch cards were still the preferred method of data storage back in the 1970s"
+   ],
+   "why": "Section F: thời đó dữ liệu thường được lưu trên thẻ đục lỗ → F."
+  },
+  "18": {
+   "ev": [
+    "Since the two spacecraft had stopped communicating with earth"
+   ],
+   "why": "Section E: tàu đã ngừng liên lạc nên Turyshev chỉ dùng được dữ liệu cũ → E."
+  },
+  "19": {
+   "ev": [
+    "thanks to a recent study published in the journal Physical Review Letter"
+   ],
+   "why": "Section A nêu tên tạp chí khoa học → A."
+  },
+  "20": {
+   "ev": [
+    "attributed to the effect of dribbles of leftover propellant still in the fuel lines"
+   ],
+   "why": "Section C nêu giả thuyết ban đầu về sự giảm tốc: do nhiên liệu còn sót → C."
+  },
+  "21": {
+   "ev": [
+    "Pioneer 11 first in 1995, and Pioneer 10 less than a decade later in 2003"
+   ],
+   "why": "Pioneer 10 ngừng liên lạc sau Pioneer 11 → E."
+  },
+  "22": {
+   "ev": [
+    "with the monetary aid of the Planetary Society and its eager, dedicated members"
+   ],
+   "why": "Planetary Society tài trợ và hỗ trợ thu thập dữ liệu → đóng vai trò then chốt → A."
+  },
+  "23": {
+   "ev": [
+    "the scientists involved in the project had anticipated most of the slowing down due to \"the gravitational pull of the Sun and other massive objects in the solar system\""
+   ],
+   "why": "Phần lớn sự giảm tốc đã được dự tính do lực hấp dẫn của các thiên thể (yếu tố bên ngoài) → H."
+  },
+  "24": {
+   "ev": [
+    "Anderson et al's confirmation of the Pioneer Anomaly the same year"
+   ],
+   "why": "Nghiên cứu của Anderson cùng năm với phát hiện vũ trụ giãn nở nhanh dần → B."
+  },
+  "25": {
+   "ev": [
+    "All in all, there were more than 43 gigabytes of data-an admirable result"
+   ],
+   "why": "Hơn 43 GB dữ liệu – nhiều ngoài mong đợi vì NASA không bắt buộc lưu trữ → G."
+  },
+  "26": {
+   "ev": [
+    "including JPL engineers and retired TRW engineers who had worked on the Pioneer project"
+   ],
+   "why": "Các cựu thành viên dự án Pioneer được mời giúp diễn giải dữ liệu → A."
+  },
+  "27": {
+   "ev": [
+    "it was the electrical subsystems and the decay of plutonium in the Pioneer power sources that were to blame for the spacecraft's bizarre trajectory-more specifically the heat they emitted"
+   ],
+   "why": "Nguyên nhân là nhiệt toả ra từ thiết kế của Pioneer → D."
+  },
+  "28": {
+   "ev": [
+    "It was neither quick nor easy"
+   ],
+   "why": "Giai đoạn phân tích dữ liệu tốn rất nhiều thời gian → F."
+  }
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "id": "p3-let-there-be-light",
+ "q": {
+  "28": {
+   "ev": [
+    "the director of the Griffith Observatory was bombarded with phone calls by locals who reported an unusual phenomenon they thought was caused by the quake"
+   ],
+   "why": "Section B: người dân LA tưởng bầu trời đầy sao là do động đất → ví dụ hài hước về sự thiếu hiểu biết → B."
+  },
+  "29": {
+   "ev": [
+    "Research by the US Department of Justice showed that outdoor lighting may not deter crime."
+   ],
+   "why": "Section F: chiếu sáng không đồng nghĩa với an toàn → F."
+  },
+  "30": {
+   "ev": [
+    "The IDA draws attention to the hazards of light pollution and works with manufacturers, planners, legislators, and citizens"
+   ],
+   "why": "Section E mô tả hoạt động của IDA → E."
+  },
+  "31": {
+   "ev": [
+    "their hatchlings are meant to follow light reflected from the moon and stars to go from their sandy nests to the sea"
+   ],
+   "why": "Section C: rùa con bị ánh đèn đường dẫn sai hướng → C."
+  },
+  "32": {
+   "ev": [
+    "However, with lower running costs, LEDs may be left on longer, or installed in places that were previously unlit."
+   ],
+   "why": "Section A liệt kê các mặt trái của đèn LED → A."
+  },
+  "33": {
+   "ev": [
+    "in people like shift workers exposed to too much artificial light of any kind"
+   ],
+   "why": "Quá nhiều ánh sáng nhân tạo làm tăng bệnh nghiêm trọng → artificial."
+  },
+  "34": {
+   "ev": [
+    "it is thought that almost 70% of people can no longer see the Milky Way"
+   ],
+   "why": "Gần 70% người không còn thấy Dải Ngân Hà → 70."
+  },
+  "35": {
+   "ev": [
+    "It is estimated that around 500 million migratory birds are killed each year"
+   ],
+   "why": "Khoảng 500 triệu chim di cư chết mỗi năm → 500."
+  },
+  "36": {
+   "ev": [
+    "As insects play an important role in pollination, and in providing food for birds, their destruction is a grave concern."
+   ],
+   "why": "Tác giả xem việc động vật bị chết vì ánh sáng ban đêm là đáng lo ngại → YES."
+  },
+  "37": {
+   "ev": [
+    "Unfortunately, as the developing world urbanises, it also lights up brightly, rather than opting for sustainability."
+   ],
+   "why": "'Unfortunately' cho thấy tác giả không ủng hộ việc các nước đang phát triển chiếu sáng nhiều hơn → NO."
+  },
+  "38": {
+   "ev": [
+    "IDA campaigns have also reduced street lighting in several US states and changed national legislation in Italy."
+   ],
+   "why": "Bài chỉ nói luật ở Ý thay đổi, không nói người Ý có cần lo hay không → NOT GIVEN."
+  },
+  "39": {
+   "ev": [
+    "a highway lit well only at interchanges was as safe as one lit along its entire length"
+   ],
+   "why": "Đường chỉ chiếu sáng ở nút giao vẫn an toàn như chiếu sáng toàn tuyến → không cần đèn sáng dọc đường → NO."
+  },
+  "40": {
+   "ev": [
+    "encourage lighting only what is necessary when necessary"
+   ],
+   "why": "Tác giả ủng hộ chỉ chiếu sáng khi cần, giảm mạnh ánh sáng ban đêm để trả lại bầu trời sao → D."
+  }
+ }
+}

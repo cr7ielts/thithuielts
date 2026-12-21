@@ -1,0 +1,83 @@
+{
+ "id": "p3-internal-and-external-marketing",
+ "q": {
+  "28": {
+   "ev": [
+    "advertised that the welfare of patients was the company's number one priority, while employees were told that their main goal was to increase the value of their stock options through cost reductions"
+   ],
+   "why": "Công ty bảo hiểm y tế nói với khách hàng một đằng, với nhân viên một nẻo → D."
+  },
+  "29": {
+   "ev": [
+    "By drawing attention to the gap between the promise and the reality, it prompted destructive press coverage."
+   ],
+   "why": "British Rail tung chiến dịch quá sớm, gây báo chí chỉ trích và làm nhân viên mất tinh thần → C."
+  },
+  "30": {
+   "ev": [
+    "The campaign was successful largely because it gave employees a sense of direction and purpose"
+   ],
+   "why": "Chiến dịch e-business của IBM truyền cảm hứng cho nhân viên và giúp IBM dẫn đầu → B."
+  },
+  "31": {
+   "ev": [
+    "a campaign focusing on customers' distaste for flying was deeply discouraging to the staff"
+   ],
+   "why": "Khẩu hiệu 'Rising' của United làm nhân viên nản lòng và không cải thiện được dịch vụ → F."
+  },
+  "32": {
+   "ev": [
+    "It turned out that company leaders had not made an effort to sell the change internally"
+   ],
+   "why": "Công ty tài chính đổi thông điệp với khách hàng nhưng không truyền đạt nội bộ → thông điệp trong và ngoài khác nhau → D. (File đáp án gốc ghi C; web đã sửa.)"
+  },
+  "33": {
+   "ev": [
+    "By talking about such inventive moves, the company hopes to keep the spirit of innovation that characterizes its ad campaigns alive"
+   ],
+   "why": "Nike dùng giai thoại huyền thoại để truyền cảm hứng cho nhân viên → A."
+  },
+  "34": {
+   "ev": [
+    "it gave employees an incentive to match the Japanese"
+   ],
+   "why": "Khẩu hiệu của Ford tạo động lực và kỳ vọng thực tế cho nhân viên → E."
+  },
+  "35": {
+   "ev": [
+    "At most companies, however, internal and external communications are often mismatched."
+   ],
+   "why": "Ở đa số công ty, thông điệp trong và ngoài thường lệch nhau → FALSE."
+  },
+  "36": {
+   "ev": [
+    "people are four times more likely to associate the term \"e-business\" with IBM than with its nearest competitor"
+   ],
+   "why": "Hiện nay IBM nổi bật nhất về e-business → TRUE."
+  },
+  "37": {
+   "ev": [
+    "In 1996, United Airlines shelved its \"Come Fly the Friendly Skies\" slogan when presented with a survey"
+   ],
+   "why": "Năm 1996, United bỏ khẩu hiệu cũ sau một khảo sát → TRUE."
+  },
+  "38": {
+   "ev": [
+    "By talking about such inventive moves, the company hopes to keep the spirit of innovation"
+   ],
+   "why": "Bài chỉ nói Nike hy vọng giữ tinh thần đổi mới, không nói hiệu quả kinh doanh được cải thiện → NOT GIVEN."
+  },
+  "39": {
+   "ev": [
+    "IBM was also using the campaign to align employees around the idea of the Internet as the future of technology"
+   ],
+   "why": "Chiến lược: phát động chiến dịch truyền cảm hứng trong nội bộ (IBM) → B."
+  },
+  "40": {
+   "ev": [
+    "In the 1980s, Ford turned \"Quality is Job!\" from an internal rallying cry into a consumer slogan"
+   ],
+   "why": "Chiến lược: dùng khẩu hiệu phù hợp (Ford, United) → E."
+  }
+ }
+}
