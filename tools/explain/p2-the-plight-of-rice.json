@@ -1,0 +1,83 @@
+{
+ "id": "p2-the-plight-of-rice",
+ "q": {
+  "1": {
+   "ev": [
+    "it is now grown in flooded paddy fields from sea level to high mountains"
+   ],
+   "why": "Lúa được trồng từ ngang mực nước biển tới vùng núi cao, không chỉ ở vùng thấp → FALSE."
+  },
+  "2": {
+   "ev": [
+    "A staple throughout Asia and large parts of Africa"
+   ],
+   "why": "Bài chỉ nói lúa gạo là lương thực chính ở châu Phi, không nói trồng ở châu Phi bao lâu → NOT GIVEN."
+  },
+  "3": {
+   "ev": [
+    "paddies worldwide are not producing what they once did, for reasons largely unknown to science"
+   ],
+   "why": "Năng suất giảm vì những lý do khoa học phần lớn chưa biết; bài không nhắc sâu bệnh → NOT GIVEN."
+  },
+  "4": {
+   "ev": [
+    "Norman Borlaug, an American plant pathologist, began advising Punjab State in northwestern India to grow a new semi-dwarf variety of wheat"
+   ],
+   "why": "Borlaug khuyên trồng LÚA MÌ bán lùn, không phải lúa gạo → FALSE."
+  },
+  "5": {
+   "ev": [
+    "which saved the lives of millions of people by almost doubling rice yields"
+   ],
+   "why": "Cách mạng Xanh gần như tăng gấp đôi năng suất (khoảng 100%) → TRUE."
+  },
+  "6": {
+   "ev": [
+    "it does not thin out, keel over, and drown like traditional varieties"
+   ],
+   "why": "Giống truyền thống mọc cao, mảnh (thin) rồi đổ rạp."
+  },
+  "7": {
+   "ev": [
+    "its short thick stem is able to absorb chemical fertilisers"
+   ],
+   "why": "IR8 hấp thụ phân bón qua thân (stem) ngắn, dày."
+  },
+  "8": {
+   "ev": [
+    "the plant expends energy on producing a large panicle of heavy seeds, ensuring a greater crop"
+   ],
+   "why": "Bông lúa lớn, hạt nặng → vụ mùa (crop) lớn hơn."
+  },
+  "9": {
+   "ev": [
+    "which produce up to four times more edible grain than non-modified strains"
+   ],
+   "why": "Sub 1 cho lượng hạt gấp tới bốn (four) lần."
+  },
+  "10": {
+   "ev": [
+    "In 2010, a handful of farmers worldwide were planting IRRI Sub 1 rice; now, over five million are doing so."
+   ],
+   "why": "Nay hơn năm triệu (five million) nông dân trồng Sub 1."
+  },
+  "11": {
+   "ev": [
+    "IRRI scientists have identified one variety of rice, known as Odisha, that flowers in the early morning"
+   ],
+   "why": "Giống Odisha ra hoa vào sáng sớm (morning)."
+  },
+  "12": {
+   "ev": [
+    "others consider it more prudent to devote resources to tackling obesity"
+   ],
+   "why": "Nhiều nước muốn dồn nguồn lực chống béo phì hơn là thúc đẩy sản xuất lúa → C."
+  },
+  "13": {
+   "ev": [
+    "And, as they do so, cities expand, eating up fertile land for food production."
+   ],
+   "why": "Đô thị mở rộng 'ăn' mất đất màu mỡ → B."
+  }
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "id": "p1-plain-english-campaign",
+ "q": {
+  "1": {
+   "ev": [
+    "In the first 18 months, its sales rocketed, drawing in about an extra"
+   ],
+   "why": "Hợp đồng bảo hiểm viết bằng tiếng Anh dễ hiểu giúp doanh số tăng vọt → có lợi ích kinh tế → TRUE."
+  },
+  "2": {
+   "ev": [
+    "With medical labels, there is a serious gap between what the professionals think is clear and what is really clear to patients."
+   ],
+   "why": "Bài nói về nhãn thuốc khó hiểu, không nói bác sĩ dùng thuật ngữ khi nói chuyện với bệnh nhân → NOT GIVEN."
+  },
+  "3": {
+   "ev": [
+    "President Ronald Reagan's executive order of 19 February 1981, revoking President Carter's earlier executive order, has definitely slowed the pace of plain English legislation"
+   ],
+   "why": "Sau Carter, Tổng thống Reagan huỷ sắc lệnh, làm chậm phong trào → tác động kém rõ hơn trước → TRUE."
+  },
+  "4": {
+   "ev": [],
+   "why": "Bài không nói người vận động gặp khó khăn khi nói chuyện với quan chức → NOT GIVEN."
+  },
+  "5": {
+   "ev": [],
+   "why": "Bài nêu số vụ kiện ở New York, Massachusetts, không nói thẩm phán kiểm tra công việc định kỳ → NOT GIVEN."
+  },
+  "6": {
+   "ev": [
+    "Never before have consumers had as many choices in areas like financial services, travel, telephone services, and supermarket products."
+   ],
+   "why": "Người tiêu dùng có nhiều lựa chọn hơn bao giờ hết (siêu thị từ 9.000 lên 22.000 mặt hàng) → áp lực đọc nhãn tăng, không giảm → FALSE."
+  },
+  "7": {
+   "ev": [
+    "full of bizarre housing finance jargon and waffle about Acts of Parliament"
+   ],
+   "why": "Lá thư của hội đồng đầy thuật ngữ và lời lẽ dài dòng (jargon and waffle) về đạo luật."
+  },
+  "8": {
+   "ev": [
+    "there is a serious gap between what the professionals think is clear and what is really clear to patients"
+   ],
+   "why": "Có khoảng cách (gap) lớn giữa điều chuyên gia nghĩ là rõ và điều bệnh nhân thật sự hiểu."
+  },
+  "9": {
+   "ev": [
+    "Unclear instructions on do-it-yourself products cause expense and frustration to customers."
+   ],
+   "why": "Lĩnh vực đáng chú ý khác: sản phẩm tự lắp ráp (do-it-yourself)."
+  },
+  "10": {
+   "ev": [
+    "Unclear instructions on do-it-yourself products cause expense and frustration to customers."
+   ],
+   "why": "Hướng dẫn không rõ gây tốn kém và bực bội (frustration)."
+  },
+  "11": {
+   "ev": [
+    "The writer is then like a first-time user, discovering how to use the product in a step-by-step way."
+   ],
+   "why": "Người viết nên tự coi mình là người dùng lần đầu (first-time user)."
+  },
+  "12": {
+   "ev": [
+    "The only legal language that has been tested for centuries in the courts is precise enough to deal with a mortgage"
+   ],
+   "why": "Phản đối: chỉ ngôn ngữ pháp lý (legal) mới đủ chính xác…"
+  },
+  "13": {
+   "ev": [
+    "The only legal language that has been tested for centuries in the courts is precise enough to deal with a mortgage"
+   ],
+   "why": "…vì đã được kiểm nghiệm hàng thế kỷ ở toà án (courts)."
+  },
+  "14": {
+   "ev": [
+    "What is needed today is not a brake on the movement's momentum but another push toward plain English contracts from consumers."
+   ],
+   "why": "Cần một cú hích mới từ người tiêu dùng (consumers)."
+  }
+ }
+}

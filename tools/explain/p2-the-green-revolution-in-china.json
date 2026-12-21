@@ -1,0 +1,79 @@
+{
+ "id": "p2-the-green-revolution-in-china",
+ "q": {
+  "1": {
+   "ev": [
+    "China's highest government body published their conclusions from the second research session on continental climate change over a period of twelve months"
+   ],
+   "why": "Chính phủ Trung Quốc công bố kết luận đợt nghiên cứu thứ hai về biến đổi khí hậu trong vòng 12 tháng → YES (theo đáp án đề)."
+  },
+  "2": {
+   "ev": [
+    "the Chinese prime minister was very keen to raise climate change as an important issue at the upcoming G8 summit"
+   ],
+   "why": "Thủ tướng muốn nêu biến đổi khí hậu là MỘT vấn đề quan trọng tại G8, không phải chủ đề chính về khí thải → NO (theo đáp án đề)."
+  },
+  "3": {
+   "ev": [],
+   "why": "Bài so sánh mức giảm khí thải của EU và Trung Quốc, không nói Trung Quốc phải bồi thường cho EU → NOT GIVEN."
+  },
+  "4": {
+   "ev": [
+    "According to the Clean Revolution in China, China is a nation that is more than aware of its environmental issues"
+   ],
+   "why": "Tổ chức phi chính phủ Climate Group đưa ra bức tranh thật hơn về vấn đề môi trường của Trung Quốc → YES."
+  },
+  "5": {
+   "ev": [],
+   "why": "Bài nói thị trường pin mặt trời Trung Quốc còn nhỏ, không nói năng lượng mặt trời đã làm tăng tổng năng lượng → NOT GIVEN."
+  },
+  "6": {
+   "ev": [
+    "Both wind and solar power are so successful, but their origins are very different."
+   ],
+   "why": "Điện gió và điện mặt trời đều rất thành công dù khởi đầu khác nhau → không kém hiệu quả → NO. (File đáp án gốc ghi YES; web đã sửa.)"
+  },
+  "7": {
+   "ev": [
+    "In China, the solar market has been a small business, because the cells are so expensive."
+   ],
+   "why": "Pin mặt trời quá đắt nên thị trường trong nước nhỏ → YES."
+  },
+  "8": {
+   "ev": [
+    "China now has the highest level of carbon dioxide emissions in the world"
+   ],
+   "why": "Trung Quốc thải khí CO2 (carbon dioxide) cao nhất thế giới."
+  },
+  "9": {
+   "ev": [
+    "A non- governmental organization (Climate Group) newspaper report presents a slightly different picture."
+   ],
+   "why": "Số liệu dễ gây hiểu lầm được một tổ chức phi chính phủ (NGO) điều chỉnh."
+  },
+  "10": {
+   "ev": [
+    "they are able to aid the central government to introduce laws, like the National Renewable Energy Law in 2006"
+   ],
+   "why": "Năm 2006, Luật Năng lượng tái tạo (Renewable Energy Law) đặt mục tiêu cứng."
+  },
+  "11": {
+   "ev": [
+    "it has guaranteed at least three per cent of renewable energy sources, such as biomass, solar and wind"
+   ],
+   "why": "Nguồn tái tạo gồm sinh khối, mặt trời, gió (solar/wind/biomass)."
+  },
+  "12": {
+   "ev": [
+    "with central government aid China is ready for new policies, subsidies and advanced technology"
+   ],
+   "why": "Điện gió dựa trên trợ cấp, chính sách và công nghệ (technology) tiên tiến."
+  },
+  "13": {
+   "ev": [
+    "the role of the Climate Group is important in developing domestic markets"
+   ],
+   "why": "Climate Group cần hỗ trợ phát triển thị trường trong nước."
+  }
+ }
+}

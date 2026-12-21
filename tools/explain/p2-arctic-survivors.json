@@ -1,0 +1,83 @@
+{
+ "id": "p2-arctic-survivors",
+ "q": {
+  "14": {
+   "ev": [
+    "And yet there are animals here, animals that exhibit a remarkable tolerance of the most inhospitable conditions on the planet."
+   ],
+   "why": "Động vật Bắc Cực chịu được điều kiện khắc nghiệt nhất → A. Lưỡng cư và bò sát không sống được ở đây nên B, C, D sai."
+  },
+  "15": {
+   "ev": [
+    "Less than half a metre beneath the surface of the snow, a furry white creature, no bigger than a hamster, scurries along a tunnel."
+   ],
+   "why": "Lemming sống dưới mặt tuyết chưa đến nửa mét, tức khoảng 50 cm → D."
+  },
+  "16": {
+   "ev": [
+    "Fur is comprised of dense layers of hair follicles."
+   ],
+   "why": "Lông thú gồm nhiều lớp lông dày đặc → A. Chỉ thú có lông nên B sai."
+  },
+  "17": {
+   "ev": [
+    "Air is an extremely effective insulator, which is the same as saying it is a poor conductor"
+   ],
+   "why": "Không khí cách nhiệt tốt vì dẫn nhiệt kém → C."
+  },
+  "18": {
+   "ev": [
+    "the temperature near the tips of the fur will match the air temperature, but at the surface of the skin, it will be closer to thirty degrees"
+   ],
+   "why": "Đầu lông −10 độ thì bề mặt da gần 30 độ → C. 40 độ là mức chênh lệch, không phải nhiệt độ da."
+  },
+  "19": {
+   "ev": [
+    "they are endotherms, meaning they can generate their own body heat"
+   ],
+   "why": "Endotherm là động vật tự tạo nhiệt bên trong cơ thể → A."
+  },
+  "20": {
+   "ev": [
+    "Together, thermoregulation and fur make Arctic mammals perfectly equipped to face the toughest conditions the Arctic can throw at them."
+   ],
+   "why": "Điều hoà thân nhiệt và lông giúp thú Bắc Cực chống chọi khắc nghiệt thời tiết → 'protect themselves from the elements' → B."
+  },
+  "21": {
+   "ev": [
+    "animals that exhibit a remarkable tolerance of the most inhospitable conditions on the planet"
+   ],
+   "why": "'show an amazing ___' = 'exhibit a remarkable tolerance' → tolerance."
+  },
+  "22": {
+   "ev": [
+    "so that their biochemical processes can continue to function efficiently"
+   ],
+   "why": "'biochemical ___ continue to run' = 'biochemical processes can continue to function' → processes."
+  },
+  "23": {
+   "ev": [
+    "A thick insulating coat of fine fur covering all but the lemmings' eyes achieves this."
+   ],
+   "why": "Thứ giúp giữ ấm gồm nhiều lớp lông dày là bộ lông → fur."
+  },
+  "24": {
+   "ev": [
+    "Fur is the life preserver of the Arctic."
+   ],
+   "why": "Lông là 'life preserver' (phao cứu sinh) → preserver."
+  },
+  "25": {
+   "ev": [
+    "Air is an extremely effective insulator, which is the same as saying it is a poor conductor"
+   ],
+   "why": "'not a good ___ of heat' = 'a poor conductor' → conductor."
+  },
+  "26": {
+   "ev": [
+    "When Arctic mammals are cold, they raise their metabolic rate and produce more heat."
+   ],
+   "why": "Khi lạnh, chúng tăng tốc độ trao đổi chất để sinh nhiệt → metabolic."
+  }
+ }
+}
