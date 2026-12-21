@@ -1,0 +1,81 @@
+{
+ "id": "p2-hello-happiness",
+ "q": {
+  "1": {
+   "ev": [
+    "Once the basic criteria of adequate shelter and nutrition are satisfied, increased wealth plays no significant role."
+   ],
+   "why": "Chỗ ở đầy đủ (adequate shelter) là tiêu chí cơ bản, tức nhu cầu cơ bản → C."
+  },
+  "2": {
+   "ev": [
+    "Married people live on average three years longer and enjoy greater physical and psychological health than the unmarried and, surprisingly, couples in a cohabitation relationship."
+   ],
+   "why": "Người đã kết hôn khoẻ mạnh, hạnh phúc hơn cả cặp sống chung không cưới → E."
+  },
+  "3": {
+   "ev": [
+    "Choice, and citizens' belief that they can affect the political process, increase subjective well-being."
+   ],
+   "why": "Niềm tin rằng mình tác động được tới quá trình chính trị làm tăng hạnh phúc → G."
+  },
+  "4": {
+   "ev": [
+    "Statistically, wealthier nations do not achieve higher scores on the happiness-ometer than developing or underdeveloped nations."
+   ],
+   "why": "Dù ở mức cá nhân hay quốc gia (level), giàu hơn không làm hạnh phúc hơn → F."
+  },
+  "5": {
+   "ev": [
+    "In fact, the degree of individuals' social connections is the best benchmark of their happiness."
+   ],
+   "why": "Mức độ quan hệ xã hội (social interaction) là thước đo tốt nhất của hạnh phúc → B."
+  },
+  "6": {
+   "ev": [
+    "Control of one's life, in general, is also key."
+   ],
+   "why": "Mức độ tự kiểm soát (control) cuộc sống, công việc cũng là yếu tố then chốt → D."
+  },
+  "7": {
+   "ev": [
+    "Choice, and citizens' belief that they can affect the political process"
+   ],
+   "why": "Ảnh hưởng tới đường hướng chính trị (political course) của đất nước → G."
+  },
+  "8": {
+   "ev": [],
+   "why": "Bài nói người ở nước kém phát triển kém hạnh phúc, tuổi thọ giảm, nhưng không nói họ cố đạt mức sống như nước phát triển → NOT GIVEN."
+  },
+  "9": {
+   "ev": [
+    "Just as we acquire a new $25,000 car, our neighbour parks his brand spanking new $40,000 set of wheels in his drive, causing us much consternation, but fuelling us with new aspirations in the process."
+   ],
+   "why": "Thấy hàng xóm có xe đắt hơn khiến ta muốn có theo → TRUE."
+  },
+  "10": {
+   "ev": [
+    "Having a family enhances well-being, and spending more time with one's family helps even more."
+   ],
+   "why": "Bài nói có gia đình và dành thời gian cho gia đình giúp hạnh phúc, không nói gia đình càng đông càng hạnh phúc → NOT GIVEN."
+  },
+  "11": {
+   "ev": [
+    "Nuns expressing the most positive emotions lived on average ten years longer than those expressing the least positive emotions."
+   ],
+   "why": "Nghiên cứu các nữ tu: người tích cực sống lâu hơn 10 năm → thái độ sống có ảnh hưởng tới sức khoẻ → FALSE."
+  },
+  "12": {
+   "ev": [
+    "It seems, apparently, from our cave-dwelling days, when we had to think on a day-to-day basis about how and where to find food and warmth"
+   ],
+   "why": "Thói quen lo lắng là bản năng từ thời ăn lông ở lỗ, và nó làm giảm khả năng tận hưởng cuộc sống → TRUE."
+  },
+  "13": {
+   "ev": [
+    "Try to plan frequent interactions with your family, friends and neighbours (in that order)."
+   ],
+   "why": "Gia đình xếp trước bạn bè ('in that order'), gia đình là nguồn hài lòng lớn nhất → không ngang nhau → FALSE."
+  }
+ }
+}

@@ -1,0 +1,81 @@
+{
+ "id": "p2-controlling-deathwatch-beetles",
+ "q": {
+  "1": {
+   "ev": [
+    "This is an insect that might become more widespread because of climate change."
+   ],
+   "why": "Bọ House Longhorn có thể lan rộng hơn do biến đổi khí hậu ('changes in weather patterns') → F."
+  },
+  "2": {
+   "ev": [
+    "This problem may be overcome by clogging the suspected holes with furniture polish or by covering a group of holes tightly with paper or card."
+   ],
+   "why": "Bít lỗ bằng xi đánh đồ gỗ hoặc dán giấy, bìa: bọ chui ra sẽ để lại lỗ mới, nhờ đó biết có bọ → B."
+  },
+  "3": {
+   "ev": [
+    "Contact insecticides might also kill natural predators."
+   ],
+   "why": "Thuốc diệt côn trùng tiếp xúc có thể giết cả thiên địch (nhện) → D."
+  },
+  "4": {
+   "ev": [
+    "They will speed up the decline of a beetle population in a well-maintained building."
+   ],
+   "why": "Nhện làm số bọ giảm nhanh hơn trong toà nhà được bảo trì tốt → A."
+  },
+  "5": {
+   "ev": [
+    "Infestation deep within modified heartwood is more difficult to detect"
+   ],
+   "why": "Bọ sâu trong lõi gỗ khó phát hiện, vì chúng có thể dùng lại lỗ cũ, nên không nhận ra được nhờ kiểu lỗ → FALSE."
+  },
+  "6": {
+   "ev": [
+    "Any emerging beetles will make a hole that should be visible so that the extent and magnitude of the problem can be assessed."
+   ],
+   "why": "Bít lỗ để bọ chui ra tạo lỗ mới nhìn thấy được (để phát hiện), không phải nhốt bọ vĩnh viễn → FALSE."
+  },
+  "7": {
+   "ev": [
+    "Insecticides formulated as a paste can be effective"
+   ],
+   "why": "Thuốc dạng hồ có thể hiệu quả; chính thuốc phun bề mặt mới bị chê là thường không hiệu quả → FALSE."
+  },
+  "8": {
+   "ev": [],
+   "why": "Bài chỉ nói phun bề mặt nói chung không hiệu quả, với bọ Lyctus có thể cần phun; không nói gì về House Longhorn → NOT GIVEN."
+  },
+  "9": {
+   "ev": [
+    "they may be the only way to eradicate a heavy and widespread infestation without causing considerable structural degradation of the building"
+   ],
+   "why": "Xử lý nhiệt diệt bọ mà không làm hư hại kết cấu đáng kể → ít gây hại hơn → TRUE."
+  },
+  "10": {
+   "ev": [
+    "Beetle damage in oak timbers is a slow process and if we make it slower by good maintenance then the beetle population may eventually decline to extinction."
+   ],
+   "why": "Bảo trì tốt có thể khiến bọ dần biến mất → C. D sai vì tác giả nói có thể loại bỏ chúng."
+  },
+  "11": {
+   "ev": [
+    "The beetles fly to light and some form of the light trap may help to deplete a population. The place in which it is used must be dark"
+   ],
+   "why": "Bọ bay về phía ánh sáng; bẫy đèn đặt nơi tối → D."
+  },
+  "12": {
+   "ev": [
+    "Surface spray treatments are generally ineffective because they barely penetrate the surface of the timber"
+   ],
+   "why": "Thuốc phun hầu như không thấm vào gỗ nên không tới được bọ → B."
+  },
+  "13": {
+   "ev": [
+    "Old damage is, however, frequently found elsewhere, thus indicating a wider distribution in the past, and infested timber is sometimes imported."
+   ],
+   "why": "Dấu vết ở nơi khác có thể do gỗ nhiễm bọ được nhập về (không phải gỗ địa phương) → B."
+  }
+ }
+}

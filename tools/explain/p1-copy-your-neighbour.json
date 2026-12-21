@@ -1,0 +1,79 @@
+{
+ "id": "p1-copy-your-neighbour",
+ "q": {
+  "1": {
+   "ev": [
+    "But the light patterns and wing patterns don't match very well"
+   ],
+   "why": "Đoạn E: DeVries chỉ ra điểm yếu của giả thuyết độ cao bay (hoa văn ánh sáng và cánh không khớp, không giải thích được vì sao loài mẫu bay ở độ cao đó) → E."
+  },
+  "2": {
+   "ev": [
+    "\"It's exceptionally rich, but comparatively well collected, so I pretty much knew what was there, says Beccaloni.\""
+   ],
+   "why": "Đoạn B: Beccaloni chọn Ecuador vì nơi đây cực kỳ đa dạng và đã được thu thập mẫu khá đầy đủ → B."
+  },
+  "3": {
+   "ev": [
+    "Beccaloni found that the mimicry rings were flying at two quite separate altitudes."
+   ],
+   "why": "Đoạn G: mỗi vòng bắt chước bay ở một độ cao riêng → G."
+  },
+  "4": {
+   "ev": [
+    "Like many entomologists before him, Beccaloni used a large bag-like net to capture his prey."
+   ],
+   "why": "Đoạn F: Beccaloni bắt bướm bằng vợt lớn hình túi → F."
+  },
+  "5": {
+   "ev": [
+    "Mimicry rings may also contain insects that are not toxic, but gain protection by looking likes a model species that is"
+   ],
+   "why": "Đoạn D: có loài không độc nhưng bắt chước loài độc (Batesian mimicry) → không phải mọi hoa văn đều là tín hiệu độc thật → D."
+  },
+  "6": {
+   "ev": [
+    "although some of the butterflies' bright colours are there to attract a mate, others are warning signals"
+   ],
+   "why": "Chỉ một số màu là tín hiệu cảnh báo, số khác để thu hút bạn tình → FALSE."
+  },
+  "7": {
+   "ev": [
+    "their patterns are mimicked not just by butterflies, but by other insects as diverse as damselflies and true bugs"
+   ],
+   "why": "Côn trùng khác (chuồn chuồn kim, bọ xít) cũng bắt chước hoa văn của bướm → TRUE."
+  },
+  "8": {
+   "ev": [],
+   "why": "Beccaloni mới bắt đầu ghi lại độ cao cây thức ăn của ấu trùng; bài dừng ở đó, chưa có kết luận độ cao bay do thức ăn quyết định → NOT GIVEN."
+  },
+  "9": {
+   "ev": [
+    "\"When I first went out to Ecuador, I didn't believe the flight height hypothesis and set out to test it,\" says Beccaloni."
+   ],
+   "why": "Ban đầu ông KHÔNG tin giả thuyết độ cao bay, đi kiểm chứng để bác bỏ → FALSE."
+  },
+  "10": {
+   "ev": [],
+   "why": "Bài nói đây là một trong những 'megacentres' đa dạng bướm, không nói Jatun Sacha đa dạng nhất thế giới → NOT GIVEN."
+  },
+  "11": {
+   "ev": [
+    "Unlike many previous workers, he kept very precise notes on exactly where he caught his specimens."
+   ],
+   "why": "Khác nhiều người trước, ông ghi chép rất chính xác nơi bắt từng mẫu → TRUE."
+  },
+  "12": {
+   "ev": [
+    "Species we ren't stacked rigidly like passenger jets waiting to land, but they did appear to have a preferred airspace in the forest."
+   ],
+   "why": "Mỗi loài có vùng bay ưa thích, dù không cố định tuyệt đối → D. B sai: chúng cũng bay ở độ cao khác; C sai: bài nói KHÔNG giống máy bay xếp hàng."
+  },
+  "13": {
+   "ev": [
+    "For each one I'd record the height to which the host plant grew and the height above the ground at which the eggs or larvae were found."
+   ],
+   "why": "Ông ghi độ cao trứng/ấu trùng rồi nuôi tới khi thành bướm để nhận diện → tìm liên hệ giữa độ cao ấu trùng và con trưởng thành → B."
+  }
+ }
+}

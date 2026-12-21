@@ -1,0 +1,81 @@
+{
+ "id": "p2-growing-of-the-aging-society",
+ "q": {
+  "1": {
+   "ev": [
+    "The results show that these conditions are troubling a smaller proportion of people each year and decreasing very quickly."
+   ],
+   "why": "Đoạn B: các bệnh thường gặp ở người già giảm nhanh → vii."
+  },
+  "2": {
+   "ev": [
+    "diseases suffered by many people around the age of 65 in 1982 are now not occurring until people reach the age of 70-75"
+   ],
+   "why": "Đoạn C: bệnh trước kia mắc ở tuổi 65 nay tới 70–75 mới xuất hiện → i."
+  },
+  "3": {
+   "ev": [
+    "improvements in childhood nutrition in the first quarter of the twentieth century gave many people a better start in life"
+   ],
+   "why": "Đoạn D: người già hôm nay được ăn uống tốt hơn khi còn nhỏ → iv."
+  },
+  "4": {
+   "ev": [
+    "The data also shows some negative changes in public health."
+   ],
+   "why": "Đoạn E: mặt trái về sức khoẻ cộng đồng (bệnh hô hấp tăng) → ii."
+  },
+  "5": {
+   "ev": [
+    "Manton also found that better-educated people are likely to live longer."
+   ],
+   "why": "Đoạn F: học vấn cao thì sống lâu hơn → iii."
+  },
+  "6": {
+   "ev": [
+    "almost 80% of them were able to complete activities such as eating and dressing alone"
+   ],
+   "why": "Đoạn G: gần 80% người trên 65 tự làm được các việc hằng ngày → vi."
+  },
+  "7": {
+   "ev": [
+    "The research suggests that the rise of respiratory conditions such as lung cancer and bronchitis may reflect changing smoking habits"
+   ],
+   "why": "Bài chỉ nói bệnh hô hấp tăng 'có thể' phản ánh thói quen hút thuốc, không khẳng định thuốc lá là nguyên nhân chủ yếu gây ung thư → NOT GIVEN. (File đáp án gốc ghi FALSE; web đã sửa.)"
+  },
+  "8": {
+   "ev": [
+    "Manton also found that better-educated people are likely to live longer."
+   ],
+   "why": "Người học vấn cao có xu hướng sống lâu hơn → TRUE."
+  },
+  "9": {
+   "ev": [
+    "almost 80% of them were able to complete activities such as eating and dressing alone as well as handling difficult tasks, like cooking and managing their financial affairs"
+   ],
+   "why": "Người trên 65 tự làm được nhiều việc, cả việc khó như nấu ăn, quản lý tài chính → TRUE."
+  },
+  "10": {
+   "ev": [],
+   "why": "Bài nói dụng cụ y tế tại nhà giúp người già tự lập, không nói họ vượt qua chứng mất trí nhờ đó → NOT GIVEN."
+  },
+  "11": {
+   "ev": [
+    "Retaining a certain level of daily physical activity may also help brain function"
+   ],
+   "why": "Bài chỉ nói vận động giúp chức năng NÃO, không nhắc tiêu hoá → NOT GIVEN. (File đáp án gốc ghi FALSE; web đã sửa.)"
+  },
+  "12": {
+   "ev": [
+    "The elderly who did challenging activities such as driving have more control of their mind and have a lower level of the stress hormone cortisol in their brains. Chronically high levels of this hormone can cause heart disease."
+   ],
+   "why": "Người trên 70 làm việc thử thách như lái xe có ít cortisol hơn, hormone liên quan bệnh tim → TRUE."
+  },
+  "13": {
+   "ev": [
+    "Seeman knew that the elderly people that were living alone were able to retain higher levels of stress hormones even when sleeping."
+   ],
+   "why": "Người già sống một mình (isolation) có mức hormone stress cao hơn, kể cả khi ngủ → TRUE. (File đáp án gốc ghi NOT GIVEN; web đã sửa.)"
+  }
+ }
+}
