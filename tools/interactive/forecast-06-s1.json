@@ -6,51 +6,95 @@
    "from": 1,
    "to": 10,
    "kind": "gap",
-   "instruction": "Questions 1–10: look at the test paper above and type your answer for each question.",
-   "questions": [
+   "instruction": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+   "noteTitle": "Holiday rental",
+   "notes": [
     {
-     "n": 1,
-     "text": "Question 1"
+     "level": 0,
+     "bullet": "",
+     "text": "Example: Owners' names: Carol and Dave Marriott"
     },
     {
-     "n": 2,
-     "text": "Question 2"
+     "level": 0,
+     "bullet": "",
+     "text": "Aster Cottage"
     },
     {
-     "n": 3,
-     "text": "Question 3"
+     "level": 1,
+     "bullet": "•",
+     "text": "available for the week beginning {{1}}"
     },
     {
-     "n": 4,
-     "text": "Question 4"
+     "level": 1,
+     "bullet": "•",
+     "text": "cost for the week: ${{2}}"
     },
     {
-     "n": 5,
-     "text": "Question 5"
+     "level": 0,
+     "bullet": "",
+     "text": "Periwinkle Cottage"
     },
     {
-     "n": 6,
-     "text": "Question 6"
+     "level": 1,
+     "bullet": "•",
+     "text": "the same price as Aster Cottage last year"
     },
     {
-     "n": 7,
-     "text": "Question 7"
+     "level": 1,
+     "bullet": "•",
+     "text": "part of a building that was first used as a {{3}}"
     },
     {
-     "n": 8,
-     "text": "Question 8"
+     "level": 1,
+     "bullet": "•",
+     "text": "the living room leads out to the {{4}}"
     },
     {
-     "n": 9,
-     "text": "Question 9"
+     "level": 1,
+     "bullet": "•",
+     "text": "view of the {{5}} from the bedroom"
     },
     {
-     "n": 10,
-     "text": "Question 10"
+     "level": 1,
+     "bullet": "•",
+     "text": "bring our own {{6}}"
+    },
+    {
+     "level": 1,
+     "bullet": "•",
+     "text": "doesn't have a {{7}}"
+    },
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "The town"
+    },
+    {
+     "level": 1,
+     "bullet": "•",
+     "text": "the owner recommends the {{8}} restaurant"
+    },
+    {
+     "level": 1,
+     "bullet": "•",
+     "text": "the town is well known for its antique shops"
+    },
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "Payment"
+    },
+    {
+     "level": 1,
+     "bullet": "•",
+     "text": "deposit: ${{9}}"
+    },
+    {
+     "level": 1,
+     "bullet": "•",
+     "text": "deadline for final payment: final day of {{10}}"
     }
    ]
   }
- ],
- "paper": true,
- "paperFirst": true
+ ]
 }

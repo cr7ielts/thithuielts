@@ -6,7 +6,7 @@
    "from": 11,
    "to": 14,
    "kind": "letter",
-   "instruction": "Label the map (see the map on the test paper). Write the correct letter, A-I, next to questions 11-14.",
+   "instruction": "Label the map below (The Elmsden Way). Write the correct letter, A-I, next to questions 11-14.",
    "questions": [
     {
      "n": 11,
@@ -24,7 +24,9 @@
      "n": 14,
      "text": "Langton Forest"
     }
-   ]
+   ],
+   "img": "img/maps/forecast-17-s2.png",
+   "imgAlt": "Map of The Elmsden Way"
   },
   {
    "from": 15,
@@ -142,6 +144,5 @@
     }
    ]
   }
- ],
- "paper": true
+ ]
 }

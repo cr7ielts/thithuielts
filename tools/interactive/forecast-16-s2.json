@@ -4,83 +4,153 @@
  "groups": [
   {
    "from": 11,
+   "to": 14,
+   "kind": "letter",
+   "instruction": "Choose the correct letter, A, B or C. Children's club",
+   "questions": [
+    {
+     "n": 11,
+     "text": "The summer programmes are popular with children because",
+     "options": [
+      {
+       "v": "A",
+       "t": "they can use the computer equipment."
+      },
+      {
+       "v": "B",
+       "t": "they get to make new friends."
+      },
+      {
+       "v": "C",
+       "t": "the programme leaders are young."
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "text": "What is the most challenging task for the programme director?",
+     "options": [
+      {
+       "v": "A",
+       "t": "arranging the programmes"
+      },
+      {
+       "v": "B",
+       "t": "hiring the right staff"
+      },
+      {
+       "v": "C",
+       "t": "dealing with finance"
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "text": "New employees are trained in how to",
+     "options": [
+      {
+       "v": "A",
+       "t": "advise young people."
+      },
+      {
+       "v": "B",
+       "t": "organise activities."
+      },
+      {
+       "v": "C",
+       "t": "supervise outings."
+      }
+     ]
+    },
+    {
+     "n": 14,
+     "text": "To make sure of a place on the right programme, parents should",
+     "options": [
+      {
+       "v": "A",
+       "t": "pay before May 1st."
+      },
+      {
+       "v": "B",
+       "t": "register at the office."
+      },
+      {
+       "v": "C",
+       "t": "register at the official website."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "from": 15,
    "to": 20,
    "kind": "letter",
-   "instruction": "Questions 11–20: read the questions and options on the test paper above, then choose the correct letter.",
+   "instruction": "What activity can children do at each of the following summer camps? Choose SIX answers from the box and write the correct letter, A-I, next to questions 15-20.",
    "bank": [
     {
      "v": "A",
-     "t": ""
+     "t": "acting in a play"
     },
     {
      "v": "B",
-     "t": ""
+     "t": "making a short film"
     },
     {
      "v": "C",
-     "t": ""
+     "t": "taking lessons from a writer"
     },
     {
      "v": "D",
-     "t": ""
+     "t": "playing in a musical group"
     },
     {
      "v": "E",
-     "t": ""
+     "t": "taking care of animals"
     },
     {
      "v": "F",
-     "t": ""
+     "t": "learning about plants"
     },
     {
      "v": "G",
-     "t": ""
+     "t": "learning to cook"
+    },
+    {
+     "v": "H",
+     "t": "playing team sports"
+    },
+    {
+     "v": "I",
+     "t": "sailing on the lake"
     }
    ],
    "questions": [
     {
-     "n": 11,
-     "text": "Question 11"
-    },
-    {
-     "n": 12,
-     "text": "Question 12"
-    },
-    {
-     "n": 13,
-     "text": "Question 13"
-    },
-    {
-     "n": 14,
-     "text": "Question 14"
-    },
-    {
      "n": 15,
-     "text": "Question 15"
+     "text": "Elm Camp"
     },
     {
      "n": 16,
-     "text": "Question 16"
+     "text": "Maple Camp"
     },
     {
      "n": 17,
-     "text": "Question 17"
+     "text": "Willow Camp"
     },
     {
      "n": 18,
-     "text": "Question 18"
+     "text": "Cedar Camp"
     },
     {
      "n": 19,
-     "text": "Question 19"
+     "text": "Birch Camp"
     },
     {
      "n": 20,
-     "text": "Question 20"
+     "text": "Pine Camp"
     }
    ]
   }
- ],
- "paper": true,
- "paperFirst": true
+ ]
 }

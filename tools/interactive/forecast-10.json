@@ -6,47 +6,98 @@
    "from": 1,
    "to": 10,
    "kind": "gap",
-   "instruction": "Questions 1–10: look at the test paper above and type your answer for each question.",
-   "questions": [
+   "instruction": "Complete the notes below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+   "noteTitle": "The International School, Dubai",
+   "notes": [
     {
-     "n": 1,
-     "text": "Question 1"
+     "level": 0,
+     "bullet": "",
+     "text": "General information and facilities"
     },
     {
-     "n": 2,
-     "text": "Question 2"
+     "level": 1,
+     "bullet": "•",
+     "text": "Two departments: Lower school, Middle school"
     },
     {
-     "n": 3,
-     "text": "Question 3"
+     "level": 1,
+     "bullet": "•",
+     "text": "Location of school: opposite the {{1}}"
     },
     {
-     "n": 4,
-     "text": "Question 4"
+     "level": 1,
+     "bullet": "•",
+     "text": "School address: Meadows Drive, Dubai"
     },
     {
-     "n": 5,
-     "text": "Question 5"
+     "level": 1,
+     "bullet": "•",
+     "text": "Uniform: a {{2}} shirt, black trousers or shorts"
     },
     {
-     "n": 6,
-     "text": "Question 6"
+     "level": 1,
+     "bullet": "•",
+     "text": "Lessons from 7.20 until {{3}}, Sunday – Thursday"
     },
     {
-     "n": 7,
-     "text": "Question 7"
+     "level": 1,
+     "bullet": "•",
+     "text": "Children on Early Start programme are given {{4}} before school starts"
     },
     {
-     "n": 8,
-     "text": "Question 8"
+     "level": 1,
+     "bullet": "•",
+     "text": "Late Stay activities:"
     },
     {
-     "n": 9,
-     "text": "Question 9"
+     "level": 2,
+     "bullet": "–",
+     "text": "playtime"
     },
     {
-     "n": 10,
-     "text": "Question 10"
+     "level": 2,
+     "bullet": "–",
+     "text": "help with homework"
+    },
+    {
+     "level": 2,
+     "bullet": "–",
+     "text": "current term's sport activity is {{5}}"
+    },
+    {
+     "level": 1,
+     "bullet": "•",
+     "text": "Music: {{6}} lessons held on Tuesdays"
+    },
+    {
+     "level": 1,
+     "bullet": "•",
+     "text": "Languages: {{7}} from age 7"
+    },
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "Meeting with Head Teacher"
+    },
+    {
+     "level": 1,
+     "bullet": "",
+     "text": "Name of Head Teacher: Elizabeth Rose"
+    },
+    {
+     "level": 1,
+     "bullet": "",
+     "text": "Day: {{8}}"
+    },
+    {
+     "level": 1,
+     "bullet": "",
+     "text": "Time: {{9}}"
+    },
+    {
+     "level": 1,
+     "bullet": "",
+     "text": "Can talk to the {{10}} teacher in coffee break"
     }
    ]
   },
@@ -428,7 +479,5 @@
     }
    ]
   }
- ],
- "paper": true,
- "paperFirst": true
+ ]
 }

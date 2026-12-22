@@ -379,95 +379,119 @@
    "from": 31,
    "to": 34,
    "kind": "letter",
-   "instruction": "Questions 31–34: read the questions and options on the test paper above, then choose the correct letter.",
-   "bank": [
-    {
-     "v": "A",
-     "t": ""
-    },
-    {
-     "v": "B",
-     "t": ""
-    },
-    {
-     "v": "C",
-     "t": ""
-    }
-   ],
+   "instruction": "Choose the correct letter, A, B or C. Respecting Otherness",
    "questions": [
     {
      "n": 31,
-     "text": "Question 31"
+     "text": "For the speaker, reports of animals performing humans' mental tasks are",
+     "options": [
+      {
+       "v": "A",
+       "t": "exciting."
+      },
+      {
+       "v": "B",
+       "t": "unconvincing."
+      },
+      {
+       "v": "C",
+       "t": "surprising."
+      }
+     ]
     },
     {
      "n": 32,
-     "text": "Question 32"
+     "text": "Experiments in which apes made requests were questionable, because the apes were",
+     "options": [
+      {
+       "v": "A",
+       "t": "usually very hungry."
+      },
+      {
+       "v": "B",
+       "t": "helped by computers."
+      },
+      {
+       "v": "C",
+       "t": "not really producing language."
+      }
+     ]
     },
     {
      "n": 33,
-     "text": "Question 33"
+     "text": "We tend to equate intelligence with good eyesight because",
+     "options": [
+      {
+       "v": "A",
+       "t": "experiments have linked them."
+      },
+      {
+       "v": "B",
+       "t": "sight is so important to us."
+      },
+      {
+       "v": "C",
+       "t": "eyesight is easily tested."
+      }
+     ]
     },
     {
      "n": 34,
-     "text": "Question 34"
+     "text": "In experiments, rats did well on tests of",
+     "options": [
+      {
+       "v": "A",
+       "t": "smell."
+      },
+      {
+       "v": "B",
+       "t": "colour."
+      },
+      {
+       "v": "C",
+       "t": "sight."
+      }
+     ]
     }
    ]
   },
   {
    "from": 35,
-   "to": 35,
-   "kind": "letter",
-   "instruction": "Questions 35: read the questions and options on the test paper above, then choose the correct letter.",
-   "bank": [
-    {
-     "v": "A",
-     "t": ""
-    },
-    {
-     "v": "B",
-     "t": ""
-    },
-    {
-     "v": "C",
-     "t": ""
-    }
-   ],
-   "questions": [
-    {
-     "n": 35,
-     "text": "Question 35"
-    }
-   ]
-  },
-  {
-   "from": 36,
    "to": 40,
    "kind": "gap",
-   "instruction": "Questions 36–40: look at the test paper above and type your answer for each question.",
-   "questions": [
+   "instruction": "Complete the sentences below. Write NO MORE THAN THREE WORDS for each answer.",
+   "notes": [
     {
-     "n": 36,
-     "text": "Question 36"
+     "level": 0,
+     "bullet": "",
+     "text": "Horses can use {{35}} to find their way home."
     },
     {
-     "n": 37,
-     "text": "Question 37"
+     "level": 0,
+     "bullet": "",
+     "text": "Sheep can recognise the faces of {{36}}."
     },
     {
-     "n": 38,
-     "text": "Question 38"
+     "level": 0,
+     "bullet": "",
+     "text": "One skill which humans share with some birds is good {{37}}."
     },
     {
-     "n": 39,
-     "text": "Question 39"
+     "level": 0,
+     "bullet": "",
+     "text": "Animals don't have thoughts about {{38}}."
     },
     {
-     "n": 40,
-     "text": "Question 40"
+     "level": 0,
+     "bullet": "",
+     "text": "Some people claim that denying animals use of language is to regard them as {{39}}."
+    },
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "If we truly wish to understand animals, we should study what {{40}}."
     }
    ]
   }
- ],
- "paper": true,
- "paperFirst": true
+ ]
 }

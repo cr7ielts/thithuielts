@@ -6,51 +6,85 @@
    "from": 31,
    "to": 40,
    "kind": "gap",
-   "instruction": "Questions 31–40: look at the test paper above and type your answer for each question.",
-   "questions": [
+   "instruction": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+   "noteTitle": "Science in the Future",
+   "notes": [
     {
-     "n": 31,
-     "text": "Question 31"
+     "level": 0,
+     "bullet": "",
+     "text": "Scientists were asked to predict changes in their own field in the next 50 years."
     },
     {
-     "n": 32,
-     "text": "Question 32"
+     "level": 0,
+     "bullet": "",
+     "text": "Computer science"
     },
     {
-     "n": 33,
-     "text": "Question 33"
+     "level": 1,
+     "bullet": "",
+     "text": "The invention of computers is as significant as the discovery of how to create and use {{31}}."
     },
     {
-     "n": 34,
-     "text": "Question 34"
+     "level": 1,
+     "bullet": "",
+     "text": "Computers will be seen as being {{32}}."
     },
     {
-     "n": 35,
-     "text": "Question 35"
+     "level": 0,
+     "bullet": "",
+     "text": "Psychology"
     },
     {
-     "n": 36,
-     "text": "Question 36"
+     "level": 1,
+     "bullet": "",
+     "text": "Research will become much more {{33}}, and also more practical since more {{34}} will be working in the field."
     },
     {
-     "n": 37,
-     "text": "Question 37"
+     "level": 1,
+     "bullet": "",
+     "text": "Imaging devices will give information about the behaviour of the {{35}}."
     },
     {
-     "n": 38,
-     "text": "Question 38"
+     "level": 0,
+     "bullet": "",
+     "text": "Genetics"
     },
     {
-     "n": 39,
-     "text": "Question 39"
+     "level": 1,
+     "bullet": "",
+     "text": "With increased life expectancy, it is important to consider the {{36}} of elderly people's lives."
     },
     {
-     "n": 40,
-     "text": "Question 40"
+     "level": 1,
+     "bullet": "",
+     "text": "Knowledge of a person's genome will indicate whether they are likely to be affected by a {{37}}."
+    },
+    {
+     "level": 1,
+     "bullet": "",
+     "text": "The approach to treatment will be on an increasingly {{38}} basis."
+    },
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "Zoology"
+    },
+    {
+     "level": 1,
+     "bullet": "",
+     "text": "People can explore the world via satellite."
+    },
+    {
+     "level": 1,
+     "bullet": "",
+     "text": "For example, it is possible to see the effects of the destruction of {{39}} in East Africa."
+    },
+    {
+     "level": 1,
+     "bullet": "",
+     "text": "Such increased awareness should enable us to do more to look after the {{40}}."
     }
    ]
   }
- ],
- "paper": true,
- "paperFirst": true
+ ]
 }
