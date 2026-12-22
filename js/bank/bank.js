@@ -543,9 +543,10 @@ async function notOnServer(url) {
 
 /* ----- Trình xem PDF (PDF.js — chạy được cả trên điện thoại) ----- */
 // hai CDN: mạng của học sinh có thể chặn cái thứ nhất
+// bản legacy: có sẵn phần bù cho Safari/iPad/Chrome cũ (bản thường báo "Promise.withResolvers is not a function")
 const PDFJS_CDNS = [
-  "https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/build",
-  "https://unpkg.com/pdfjs-dist@4.10.38/build",
+  "https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/legacy/build",
+  "https://unpkg.com/pdfjs-dist@4.10.38/legacy/build",
 ];
 let _pdfjs = null;
 async function loadPdfJs() {
