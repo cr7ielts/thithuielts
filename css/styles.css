@@ -2074,3 +2074,21 @@ body:not(.hl-on):not(.hl-erasing) .news-para { cursor: help; }
 /* bản đồ / sơ đồ ngay trong nhóm câu (Listening label the map/plan) */
 .cdi-fig { margin: 10px 0 14px; padding: 10px; background: #fff; border: 2px solid var(--line); border-radius: var(--r); text-align: center; }
 .cdi-fig img { display: block; max-width: min(100%, 560px); height: auto; margin: 0 auto; }
+
+/* ---- sửa giao diện 12/2026 ---- */
+/* dòng chữ nhỏ trên khung đầu trang (Ngân hàng đề, Thi thử...) cùng màu sáng như trang chủ, không chìm vào nền */
+.vocab-hero .eyebrow, .games-hero .eyebrow { color: #ffc18a; }
+/* Học viên đã đạt: khung thông báo không đè lên tiêu đề */
+.score-section .section-head { margin-bottom: 14px; }
+@media (max-width: 760px) {
+  /* trang con: bỏ mèo trên khung đầu trang (bóng thoại tràn mép, khung cao chiếm cả màn hình) */
+  .games-hero-cat, .vocab-hero-cat { display: none; }
+  /* trang chủ: mèo nhỏ lại */
+  .home-hero-cat { padding-top: 56px; }
+  .home-hero-cat .cat { --cat-size: 110px !important; }
+  .home-hero-cat .cushion { width: 130px; height: 30px; }
+  /* 4 ô thống kê: 2 x 2 thay vì mỗi ô một hàng */
+  .stat-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .mini-stat { padding: 10px 12px; gap: 8px; }
+  .mini-stat .ms-ico { width: 34px; height: 34px; border-radius: 11px; }
+}

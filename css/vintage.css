@@ -173,7 +173,7 @@ input[type="text"], input[type="search"], input[type="email"], input[type="passw
   -webkit-backdrop-filter: none; backdrop-filter: none; box-shadow: inset 0 0 0 4px rgba(243, 232, 200, .08), var(--shadow);
 }
 .home-hero h1, .vocab-hero h1, .games-hero h1 { color: #f8f0d8; }
-.home-hero .eyebrow { color: #e8d48a; } .home-hero .lead { color: #e3dcb8; }
+.home-hero .eyebrow, .vocab-hero .eyebrow, .games-hero .eyebrow { color: #e8d48a; } .home-hero .lead { color: #e3dcb8; }
 .home-hero .btn:not(.btn-primary):not(.btn-teal):not(.btn-danger):not(.btn-ghost) { --btn-bg: rgba(248, 240, 216, .14); --btn-fg: #f8f0d8; --btn-bd: rgba(248, 240, 216, .35); color: #f8f0d8; }
 .home-hero .btn-primary { background: linear-gradient(135deg, #e0c868, #c4a24a); color: #3a2c08; border-color: #8a6e1f; box-shadow: 0 3px 0 #8a6e1f; }
 .set-card { background: linear-gradient(160deg, color-mix(in srgb, var(--deck, var(--olive)) 14%, transparent), transparent 60%), var(--surface); }

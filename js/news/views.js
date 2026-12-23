@@ -78,7 +78,7 @@ export function renderNews(ctx, tab = "all") {
 
   const read = lsGet(K.read(uid), {});
   let topic = "all", level = "all";
-  const search = el("input", { type: "search", class: "deck-search", placeholder: L("Tìm bài theo tiêu đề, chủ đề…", "Search articles…") });
+  const search = el("input", { type: "search", class: "deck-search", style: "flex:none", placeholder: L("Tìm bài theo tiêu đề, chủ đề…", "Search articles…") });
   const topics = el("div", { class: "row wrap", style: "gap:6px" });
   const levels = el("div", { class: "row wrap", style: "gap:6px" });
   const grid = el("div", { class: "news-grid" }, el("div", { class: "muted" }, L("Đang tải…", "Loading…")));
