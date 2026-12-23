@@ -209,12 +209,16 @@ function bankList(ctx, banks, kind, best) {
     : banks[kind];
   const parts = [...new Set(items.map((i) => partLabel(kind, i)))];
   const hasFc = kind === "reading" && items.some((i) => FORECAST.has(i.id));
-  let part = "all", q = "";
+  let part = "all", q = "", status = "all", shown = PAGE;
   const search = el("input", { type: "search", id: "bank-search", placeholder: L("Tìm theo tên bài…", "Search by title…"), style: "flex:1;min-width:200px",
-    oninput: () => { q = search.value.trim().toLowerCase(); paint(); } });
+    oninput: () => { q = search.value.trim().toLowerCase(); shown = PAGE; paint(); } });
   const chips = el("div", { class: "row wrap", style: "gap:6px" });
   const grid = el("div", { class: "bank-grid" });
   const count = el("span", { class: "chip" });
+  // lọc theo trạng thái: chưa làm / đã làm (theo bài nộp tốt nhất của học sinh)
+  const doneOf = (i) => best.has(testId(kind, i));
+  const statusChips = el("div", { class: "row wrap", style: "gap:6px" });
+  const more = el("div", { class: "row", style: "justify-content:center" });
   // giáo viên: bài trong bảng dự đoán mà ngân hàng chưa có
   const fcMissing = hasFc && isAdmin(ctx.user) && READING_FORECAST.missing.length ? el("details", { class: "notice" },
     el("summary", {}, L(`${READING_FORECAST.missing.length} bài trong bảng dự đoán chưa có trên web (chỉ giáo viên thấy)`,
@@ -229,11 +233,19 @@ function bankList(ctx, banks, kind, best) {
     const setOf = (i) => (i.set ? `${i.set} ${i.testTitle || i.title || ""} ${i.set.replace(/Cambridge IELTS\s*/i, "cam ")} ${i.set.replace(/Cambridge IELTS\s*/i, "cam")}` : "");
     const hay = (i) => `${i.title} ${setOf(i)} ${kind === "section" ? sourceLabel(i) + " " + (i.alsoIn || []).join(" ") : ""}`.toLowerCase();
     const inPart = (i) => part === "all" || (part === FC_CHIP ? FORECAST.has(i.id) : partLabel(kind, i) === part);
-    const list = items.filter((i) => inPart(i) && (!q || hay(i).includes(q)))
+    const inStatus = (i) => status === "all" || (status === "done") === doneOf(i);
+    [...statusChips.children].forEach((c) => c.classList.toggle("on", c.dataset.st === status));
+    // số đếm Chưa làm / Đã làm theo mục đang lọc (Passage, tìm kiếm), không phải cả ngân hàng
+    const base = items.filter((i) => inPart(i) && (!q || hay(i).includes(q)));
+    const nDone = base.filter(doneOf).length;
+    const stLabel = { all: L("Mọi trạng thái", "Any status"), todo: L(`Chưa làm (${base.length - nDone})`, `Not done (${base.length - nDone})`), done: L(`Đã làm (${nDone})`, `Done (${nDone})`) };
+    [...statusChips.children].forEach((c) => { c.textContent = stLabel[c.dataset.st]; });
+    const list = base.filter(inStatus)
       .sort((a, b) => (part === FC_CHIP ? a.part - b.part || a.title.localeCompare(b.title) : 0));
     count.textContent = L(`${list.length} bài`, `${list.length} tests`);
     let lastHead = null;
-    list.forEach((i) => {
+    // mỗi lần hiện PAGE bài, bấm "Xem thêm" để hiện tiếp (544 bài một lúc thì trang quá dài)
+    list.slice(0, shown).forEach((i) => {
       // tab section, xem "Tất cả": chia nhóm theo Section 1–4
       if (kind === "section" && part === "all" && i.section !== lastHead) {
         lastHead = i.section;
@@ -241,13 +253,17 @@ function bankList(ctx, banks, kind, best) {
       }
       grid.append(bankCard(ctx, kind, i, best.get(testId(kind, i))));
     });
-    if (!list.length) grid.append(el("p", { class: "muted" }, items.length ? L("Không có bài nào khớp.", "Nothing matches.") : L("Chưa có đề nào.", "No tests yet.")));
+    if (!list.length) grid.append(el("p", { class: "muted" }, status === "done" && !q ? L("Chưa làm bài nào ở mục này.", "You haven't done any tests here yet.") : items.length ? L("Không có bài nào khớp.", "Nothing matches.") : L("Chưa có đề nào.", "No tests yet.")));
+    const left = list.length - shown;
+    more.replaceChildren(left > 0 ? el("button", { class: "btn", onclick: () => { shown += PAGE; paint(); } },
+      L(`Xem thêm ${Math.min(PAGE, left)} bài (còn ${left})`, `Show ${Math.min(PAGE, left)} more (${left} left)`)) : "");
   };
-  ["all", ...parts].forEach((p) => chips.append(el("button", { class: "chip-btn", dataset: { part: p }, onclick: () => { part = p; paint(); } },
+  ["all", "todo", "done"].forEach((k) => statusChips.append(el("button", { class: "chip-btn", dataset: { st: k }, onclick: () => { status = k; shown = PAGE; paint(); } })));
+  ["all", ...parts].forEach((p) => chips.append(el("button", { class: "chip-btn", dataset: { part: p }, onclick: () => { part = p; shown = PAGE; paint(); } },
     p === "all" ? L("Tất cả", "All") : p)));
-  if (hasFc) chips.append(el("button", { class: "chip-btn", dataset: { part: FC_CHIP }, onclick: () => { part = FC_CHIP; paint(); } },
+  if (hasFc) chips.append(el("button", { class: "chip-btn", dataset: { part: FC_CHIP }, onclick: () => { part = FC_CHIP; shown = PAGE; paint(); } },
     icon("star"), L(` Dự đoán ${READING_FORECAST.period}`, ` Forecast ${READING_FORECAST.period}`)));
-  box.append(tabs, el("div", { class: "row wrap", style: "gap:10px" }, search, count), chips, fcMissing || "", grid);
+  box.append(tabs, el("div", { class: "row wrap", style: "gap:10px" }, search, count), chips, statusChips, fcMissing || "", grid, more);
   paint();
   return box;
 }
@@ -260,9 +276,29 @@ function bankCard(ctx, kind, item, done) {
         kind === "reading" && FORECAST.has(item.id) ? el("span", { class: "chip chip-warn", title: READING_FORECAST.source }, L("Dự đoán", "Forecast")) : null),
       done ? el("span", { class: "chip chip-ok" }, icon("check"), `${done.raw}/${done.total}`) : el("span", { class: "tiny muted" }, L(`${n} câu`, `${n} Qs`))),
     el("div", { class: "bank-title" }, item.title),
-    kind === "reading" && item.set ? el("div", { class: "tiny muted" }, `${item.set}, ${item.testTitle}`) : null,
+    kind === "reading" && item.set && norm(item.testTitle) !== norm(item.title) ? el("div", { class: "tiny muted" }, `${item.set}, ${item.testTitle}`) : null,
+    kind === "reading" ? el("div", { class: "tiny muted bank-types" }, qTypes(item)) : null,
     kind === "section" ? el("div", { class: "tiny muted" }, sourceLabel(item),
       item.alsoIn?.length ? L(`, có trong ${item.alsoIn.length} đề khác`, `, also in ${item.alsoIn.length} other test(s)`) : "") : null);
+}
+
+const PAGE = 40;
+const norm = (x) => String(x || "").toLowerCase().replace(/[^a-z0-9]+/g, "");
+/** dạng câu hỏi của bài Reading: "T/F/NG · Điền từ · Nối thông tin" */
+function qTypes(item) {
+  const name = (g) => {
+    if (g.kind === "tfng") return "T/F/NG";
+    if (g.kind === "ynng") return "Y/N/NG";
+    if (g.kind === "heading") return L("Chọn tiêu đề", "Headings");
+    if (g.kind === "gap") return L("Điền từ", "Gap fill");
+    if (g.kind === "multi") return L("Chọn nhiều đáp án", "Pick several");
+    if (g.kind === "letter") {
+      const n = g.letters ? g.letters.charCodeAt(1) - g.letters.charCodeAt(0) + 1 : 0;
+      return n && n <= 4 ? L("Trắc nghiệm", "Multiple choice") : L("Nối thông tin", "Matching");
+    }
+    return null;
+  };
+  return [...new Set(item.groups.map(name).filter(Boolean))].join(" · ");
 }
 
 const SECTION_HINT = {
