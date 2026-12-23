@@ -32,7 +32,6 @@ export const INTERACTIVE_IDS = new Set([
   "dudoan-01",
   "dudoan-02-s2",
   "dudoan-02-s3",
-  "dudoan-02-s4",
   "dudoan-02",
   "dudoan-03-s1",
   "dudoan-03-s2",

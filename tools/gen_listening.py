@@ -255,6 +255,8 @@ def main():
     def same(a, b):   # cùng section và mọi câu có ít nhất một đáp án chung
         return a['section'] == b['section'] and all({x.lower() for x in a['key'][q]} & {x.lower() for x in b['key'][q]} for q in a['key'])
     seen, uniq = {}, []
+    # section chưa gõ đủ câu hỏi -> không đưa lên danh sách bài lẻ
+    sections = [s for s in sections if s['id'] not in {'dudoan-02-s4'}]
     for s in sections:
         sig = next((k for k, v in seen.items() if same(v, s)), None) or s['id']
         if sig in seen:
