@@ -257,6 +257,8 @@ def main():
     seen, uniq = {}, []
     # section chưa gõ đủ câu hỏi -> không đưa lên danh sách bài lẻ
     sections = [s for s in sections if s['id'] not in {'dudoan-02-s4'}]
+    # đề đủ đã gỡ khỏi web (dữ liệu giữ ở listening_retired.json)
+    tests = [t for t in tests if t['id'] not in {'dudoan-02'}]
     for s in sections:
         sig = next((k for k, v in seen.items() if same(v, s)), None) or s['id']
         if sig in seen:

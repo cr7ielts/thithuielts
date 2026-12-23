@@ -30,6 +30,9 @@ def bank_items():
         rows = lambda name: [json.loads(l.strip().rstrip(',')) for l in s.split(f'{name} = [')[1].split('\n];')[0].splitlines()
                              if l.strip().startswith('{')] if f'{name} = [' in s else []
         tests += rows(a); secs += rows(b)
+    # đề đủ đã gỡ khỏi web nhưng section lẻ còn dùng lời thoại + giải thích của đề
+    p = os.path.join(T, 'listening_retired.json')
+    if os.path.exists(p): tests += json.load(open(p, encoding='utf8'))
     return tests, secs
 
 

@@ -21,7 +21,6 @@ export const LISTEN_EXPLAIN = {
   "forecast-18": [1, 2, 3, 4],
   "forecast-19": [1, 2, 3, 4],
   "dudoan-01": [1, 2, 3, 4],
-  "dudoan-02": [1, 2, 3, 4],
   "dudoan-03": [1, 2, 3, 4],
   "dudoan-04": [1, 2, 3, 4],
   "vol8-01": [1, 2, 3, 4],
@@ -40,4 +39,5 @@ export const LISTEN_EXPLAIN = {
   "vol9-06": [1, 2, 3, 4],
   "vol9-07": [1, 2, 3, 4],
   "vol9-08": [1, 2, 3, 4],
+  "dudoan-02": [1, 2, 3, 4],
 };
