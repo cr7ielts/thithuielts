@@ -1,0 +1,160 @@
+{
+ "id": "p3-sunset-for-the-oil-business",
+ "kind": "reading",
+ "groups": [
+  {
+   "from": 27,
+   "to": 31,
+   "kind": "ynng",
+   "instruction": "Do the following statements agree with the claims of the writer in Reading Passage 3? YES if the statement agrees with the information NO if the statement contradicts the information NOT GIVEN if there is no information on this",
+   "questions": [
+    {
+     "n": 27,
+     "text": "Hubbert has a high-profile reputation amongst ODAC members."
+    },
+    {
+     "n": 28,
+     "text": "Oil is likely to last longer than some other energy sources."
+    },
+    {
+     "n": 29,
+     "text": "The majority of geologists believe that oil with start to run out sometime this decade."
+    },
+    {
+     "n": 30,
+     "text": "Over 50 percent of the oil we know about is currently being recovered."
+    },
+    {
+     "n": 31,
+     "text": "History has shown that some of Hubbert's principles were mistaken."
+    }
+   ]
+  },
+  {
+   "from": 32,
+   "to": 35,
+   "kind": "gap",
+   "instruction": "Complete the notes below Choose ONE WORD ONLY from the passage for each answer.",
+   "notes": [
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "Many people believed Hubbert's theory was {{32}} when it was originally presented."
+    },
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "(1) When an oilfield is {{33}}, it is easy to..."
+    },
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "(2) The recovery of the oil gets more {{34}} as the reservoir gets older (3) The oilfield can't be as {{35}} as other areas."
+    }
+   ]
+  },
+  {
+   "from": 36,
+   "to": 40,
+   "kind": "letter",
+   "instruction": "Look at the following statements (questions 36-40) and the list of people below. Match each statement with the correct person, A-E. NB You may use any letter more than once.",
+   "bank": [
+    {
+     "v": "A",
+     "t": "Colin Campell"
+    },
+    {
+     "v": "B",
+     "t": "M. King Hubbert"
+    },
+    {
+     "v": "C",
+     "t": "Kenneth Deffeyes"
+    },
+    {
+     "v": "D",
+     "t": "Rene Dahan"
+    },
+    {
+     "v": "E",
+     "t": "Michael Lynch"
+    }
+   ],
+   "questions": [
+    {
+     "n": 36,
+     "text": "has found fault in the geological research procedure"
+    },
+    {
+     "n": 37,
+     "text": "has provided the longest-range forecast regarding oil supply"
+    },
+    {
+     "n": 38,
+     "text": "has convinced others that oil production will follow a particular model"
+    },
+    {
+     "n": 39,
+     "text": "has accused fellow scientists of refusing to see the truth"
+    },
+    {
+     "n": 40,
+     "text": "has expressed doubt over whether improved methods of extracting oil are possible."
+    }
+   ]
+  }
+ ],
+ "passage": {
+  "title": "The world is about to run out of oil. Or perhaps not. It depends whom you believe...",
+  "paras": [
+   {
+    "mark": "A",
+    "text": "Members of the Department Analysis Centre (ODAC) recently met in London and presented technical data that support their grim forecast that the world is perilously close to running out of oil. Leading lights of this moment, including the geologists Colin Campbell, rejected rival views presented by American geological survey and the international energy agency that contradicted their findings. Dr Campbell even decried the amazing display of ignorance, denial and obfuscation by government, industry and academics on this topic."
+   },
+   {
+    "mark": "B",
+    "text": "So is the oil really running out? The answer is easy: Yes. Nobody seriously disputes the notion that oil is, for all practical purposes, a non-renewable resource that will run out someday, be that years or decades away. The harder question is determining when precisely oil will begin to get scarce. And answering that question involves scaling Hubbert's peak."
+   },
+   {
+    "mark": "C",
+    "text": "M. King Hubbert, a Shell geologist of legendary status among depletion experts, forecast in 1956 that oil production in the United States would peak in the early 1970s and then slowly decline, in something resembling a bell-shaped curve. At the time, his forecast was controversial, and many rubbished it. After 1970, however, empirical evidence proved him correct: oil production in America did indeed peak and has been in decline ever since."
+   },
+   {
+    "mark": "D",
+    "text": "Dr Hubbert's analysis drew on the observation that oil production in a new area typically rises quickly at first, as the easiest and cheapest reserves are tapped. Over time, reservoirs age and go into decline, and so lifting oil becomes more expensive. Oil from that area then becomes less competitive in relation to other fuels, or to oil from other areas. As a result, production slows down and usually tapers off and declines. That, he argued, made for a bell-shaped curve."
+   },
+   {
+    "mark": "E",
+    "text": "His successful prediction has emboldened a new generation of geologists to apply his methodology on a global scale. Chief among them are the experts at ODAC, who worry that the global peak in production will come in the next decade. Dr Campbell used to argue that the peak should have come already; he now thinks it is just around the corner. A heavyweight has now joined this gloomy chorus. Kenneth Deffeyes of Princeton University argues in a lively new book (\"The View from Hubbert's Peak\") that global oil production could peak as soon as 2004."
+   },
+   {
+    "mark": "F",
+    "text": "That sharply contradicts mainstream thinking. America's Geological Survey prepared an exhaustive study of oil depletion last year (in part to rebut Dr Campbell's arguments) that put the peak of production some decades off. The IEA has just weighed in with its new \"World Energy Outlook\", which foresees enough oil to comfortably meet the demand to 2020 from remaining reserves. Ren• Dahan, one of ExxonMobil's top managers, goes further: with an assurance characteristic of the world's largest energy company, he insists that the world will be awash in oil for another 70 years."
+   },
+   {
+    "mark": "G",
+    "text": "Who is right? In making sense of these wildly opposing views, it is useful to look back at the pitiful history of oil forecasting. Doomsters have been predicting dry wells since the 1970s, but so far the oil is still gushing. Nearly all the predictions for 2000 made after the 1970s oil shocks were far too pessimistic. America's Department of Energy thought that oil would reach $150 a barrel (at 2000 prices); even Exxon predicted a price of $100."
+   },
+   {
+    "mark": "H",
+    "text": "Michael Lynch of DRI-WEFA, an economic consultancy, is one of the few oil forecasters who has got things generally right. In a new paper, Dr Lynch analyses those historical forecasts. He finds evidence of both bias and recurring errors, which suggests that methodological mistakes (rather than just poor data) were the problem. In particular, he faults forecasters who used Hubbert-style analysis for relying on fixed estimates of how much \"ultimately recoverable\" oil there really is below ground, in the industry's jargon: that figure, he insists, is actually a dynamic one, as improvements in infrastructure, knowledge and technology raise the amount of oil which is recoverable."
+   },
+   {
+    "mark": "I",
+    "text": "That points to what will probably determine whether the pessimists or the optimists are right: technological innovation. The first camp tends to be dismissive of claims of forthcoming technological revolutions in such areas as deep-water drilling and enhanced recovery. Dr Deffeyes captures this end-of-technology mindset well. He argues that because the industry has already spent billions on technology development, it makes it difficult to ask today for new technology, as most of the wheels have already been invented."
+   },
+   {
+    "mark": "J",
+    "text": "Yet techno-optimists argue that the technological revolution in oil has only just begun. Average recovery rates (how much of the known oil in a reservoir can actually be brought to the surface) are still only around 30-35%. Industry optimists believe that new techniques on the drawing board today could lift that figure to 50-60% within a decade."
+   },
+   {
+    "mark": "K",
+    "text": "Given the industry's astonishing track record of innovation, it may be foolish to bet against it. That is the result of adversity: the nationalisations of the 1970s forced Big Oil to develop reserves in expensive, inaccessible places such as the North Sea and Alaska, undermining Dr Hubbert's assumption that cheap reserves are developed first. The resulting upstream investments have driven down the cost of finding and developing wells over the last two decades from over $20 a barrel to around $6 a barrel. The cost of producing oil has fallen by half, to under $4 a barrel."
+   },
+   {
+    "mark": "L",
+    "text": "Such miracles will not come cheap, however, since much of the world's oil is now produced in ageing fields that are rapidly declining. The IEA concludes that global oil production need not peak in the next two decades if the necessary investments are made. So how much is necessary? If oil companies are to replace the output lost at those ageing fields and meet the world's ever-rising demand for oil, the agency reckons they must invest $1 trillion in non-OPEC countries over the next decade alone. That's quite a figure."
+   }
+  ]
+ }
+}

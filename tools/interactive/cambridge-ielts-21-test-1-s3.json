@@ -1,0 +1,128 @@
+{
+ "id": "cambridge-ielts-21-test-1-s3",
+ "kind": "section",
+ "groups": [
+  {
+   "from": 21,
+   "to": 22,
+   "kind": "multi",
+   "instruction": "Which TWO features of the lecture on ocean biodiversity had the greatest impact on the students?",
+   "options": [
+    {
+     "v": "A",
+     "t": "the references to local problems"
+    },
+    {
+     "v": "B",
+     "t": "the broad focus of the examples"
+    },
+    {
+     "v": "C",
+     "t": "the practical suggestions for solutions"
+    },
+    {
+     "v": "D",
+     "t": "the type of issues discussed"
+    },
+    {
+     "v": "E",
+     "t": "the implications for government policy"
+    }
+   ]
+  },
+  {
+   "from": 23,
+   "to": 24,
+   "kind": "multi",
+   "instruction": "Which TWO details about the research project particularly impressed the students?",
+   "options": [
+    {
+     "v": "A",
+     "t": "the team's previous successes"
+    },
+    {
+     "v": "B",
+     "t": "its wide geographical scale"
+    },
+    {
+     "v": "C",
+     "t": "the use of new technology"
+    },
+    {
+     "v": "D",
+     "t": "the extensive statistical evidence"
+    },
+    {
+     "v": "E",
+     "t": "the large range of specialists involved"
+    }
+   ]
+  },
+  {
+   "from": 25,
+   "to": 30,
+   "kind": "letter",
+   "instruction": "What is the students' opinion of each of the following resources related to ocean biodiversity? Choose SIX answers from the box and write the correct letter, A-H, next to Questions 25-30. Opinions",
+   "bank": [
+    {
+     "v": "A",
+     "t": "This is aimed at a very specialist audience."
+    },
+    {
+     "v": "B",
+     "t": "This is now rather outdated."
+    },
+    {
+     "v": "C",
+     "t": "This was an effective description of a new danger."
+    },
+    {
+     "v": "D",
+     "t": "This suggests possible ways to improve the situation."
+    },
+    {
+     "v": "E",
+     "t": "This does not give a balanced account."
+    },
+    {
+     "v": "F",
+     "t": "This is too predictable to be useful."
+    },
+    {
+     "v": "G",
+     "t": "This gives insufficient evidence for its claims."
+    },
+    {
+     "v": "H",
+     "t": "This gives a clear explanation of the problems."
+    }
+   ],
+   "questions": [
+    {
+     "n": 25,
+     "text": "Article on invasive lionfish"
+    },
+    {
+     "n": 26,
+     "text": "Documentary on microplastics"
+    },
+    {
+     "n": 27,
+     "text": "Podcast on ocean pollution"
+    },
+    {
+     "n": 28,
+     "text": "Book on coastal ecosystems"
+    },
+    {
+     "n": 29,
+     "text": "Article on metal toxicity"
+    },
+    {
+     "n": 30,
+     "text": "Podcast on floating marine cities"
+    }
+   ]
+  }
+ ]
+}

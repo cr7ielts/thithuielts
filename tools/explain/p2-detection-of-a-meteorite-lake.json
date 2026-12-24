@@ -1,0 +1,89 @@
+{
+ "id": "p2-detection-of-a-meteorite-lake",
+ "q": {
+  "14": {
+   "ev": [
+    "the lake holds an untapped reservoir of information that could help scientists predict future climate changes"
+   ],
+   "why": "Nghiên cứu hồ có thể giúp dự đoán biến đổi khí hậu → TRUE."
+  },
+  "15": {
+   "ev": [
+    "The resulting crater is one of the largest and most well-preserved geologically young craters in the world"
+   ],
+   "why": "Bài chỉ nói là một trong những miệng hố lớn nhất trong số hố trẻ về địa chất, không nói lớn nhất thế giới → NOT GIVEN."
+  },
+  "16": {
+   "ev": [
+    "the water leaves only by evaporation, or by seeping through the lake sediments"
+   ],
+   "why": "Nước thoát đi bằng bay hơi hoặc thấm qua trầm tích, không chỉ thấm → FALSE."
+  },
+  "17": {
+   "ev": [
+    "The record of those changes is hidden in the sediment below the lake bottom."
+   ],
+   "why": "Biến đổi khí hậu xưa được lưu trong trầm tích → TRUE."
+  },
+  "18": {
+   "ev": [
+    "Except for a few relatively minor adjustments, the equipment and the boat worked well. Problems that arose were primarily non-scientific"
+   ],
+   "why": "Trở ngại chính gồm gốc cây, lưới đánh cá…; người dân sau khi hiểu thì rất hợp tác → FALSE."
+  },
+  "19": {
+   "ev": [
+    "In this process, a high-pressure air gun is used to create small, pneumatic explosions in the water."
+   ],
+   "why": "Súng hơi áp suất cao tạo vụ nổ dưới nước → (high-pressure) air gun."
+  },
+  "20": {
+   "ev": [
+    "The sound energy penetrates about 1,000 to 2,000 meters into the lake's subsurface before bouncing back"
+   ],
+   "why": "Năng lượng âm thanh đi sâu xuống rồi dội lại → sound energy."
+  },
+  "21": {
+   "ev": [
+    "embedded in a 50-meter-long cable that is towed behind the boat"
+   ],
+   "why": "Sợi cáp dài 50 mét → cable."
+  },
+  "22": {
+   "ev": [
+    "The reflected sound energy is detected by underwater microphones - called hydrophones"
+   ],
+   "why": "Gắn nhiều micro dưới nước (hydrophones) → hydrophones."
+  },
+  "23": {
+   "ev": [
+    "dismantled, packed inside a shipping container"
+   ],
+   "why": "Thuyền được tháo rời, đóng vào container → shipping container."
+  },
+  "24": {
+   "ev": [
+    "using a technique called seismic reflection profiling"
+   ],
+   "why": "Kỹ thuật gọi là seismic reflection profiling → seismic reflection profiling."
+  },
+  "25": {
+   "ev": [
+    "the resulting data are then processed and analyzed in the laboratory"
+   ],
+   "why": "Dữ liệu được xử lý trong phòng thí nghiệm → laboratory."
+  },
+  "26": {
+   "ev": [
+    "We are now developing a three-dimensional perspective of the lake's subsurface"
+   ],
+   "why": "Đang dựng góc nhìn ba chiều → three-dimensional."
+  },
+  "27": {
+   "ev": [
+    "Problems that arose were primarily non-scientific - tree stumps, fishing nets"
+   ],
+   "why": "Chướng ngại vật: gốc cây, lưới đánh cá → fishing nets."
+  }
+ }
+}

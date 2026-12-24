@@ -1,0 +1,87 @@
+{
+ "id": "p3-movie-of-metropolis",
+ "q": {
+  "27": {
+   "ev": [
+    "his first glimpse of the country was a night-time view of the New York skyline from the deck of an ocean liner. This, he later recalled, was the direct inspiration"
+   ],
+   "why": "Cảm hứng đến từ chuyến thăm Mỹ năm 1924 → YES."
+  },
+  "28": {
+   "ev": [],
+   "why": "Bài không nói Fredersen được xây dựng dựa trên một nhà công nghiệp mà Lang gặp ở Mỹ → NOT GIVEN."
+  },
+  "29": {
+   "ev": [
+    "the workers walk in zombie-like geometric ranks, all dressed in the same dark overalls and all exhibiting the same bowed head and dead-eyed stare"
+   ],
+   "why": "Đầu phim công nhân bước đi như xác sống, cúi đầu, mắt vô hồn, không hề tràn đầy năng lượng → NO."
+  },
+  "30": {
+   "ev": [
+    "In 1933 he fled from the Nazis (and continued a very successful career in Hollywood). She stayed in Germany"
+   ],
+   "why": "Bài chỉ nói vợ ở lại Đức, không nói đó là lý do ly hôn → NOT GIVEN."
+  },
+  "31": {
+   "ev": [
+    "It's also a world of extreme inequality and social division."
+   ],
+   "why": "Thế giới bất bình đẳng và phân hoá xã hội → social division."
+  },
+  "32": {
+   "ev": [
+    "The workers live below ground and exist as machines"
+   ],
+   "why": "Công nhân dưới lòng đất bị đối xử như máy móc → machines."
+  },
+  "33": {
+   "ev": [
+    "Presiding over them all is the Master of Metropolis, John Fredersen"
+   ],
+   "why": "Người cai quản là John Fredersen. (File đáp án gốc ghi 'John Frederse' do lỗi đánh máy; web đã sửa.)"
+  },
+  "34": {
+   "ev": [
+    "Lang's graphic depiction of the future is conceived in almost totally abstract terms."
+   ],
+   "why": "Lang khắc hoạ tương lai bằng ngôn ngữ trừu tượng → abstract."
+  },
+  "35": {
+   "ev": [
+    "The function of the individual machines is never defined."
+   ],
+   "why": "Chức năng từng cỗ máy không được xác định → function."
+  },
+  "36": {
+   "ev": [
+    "these corporations' goals of increased efficiency and profits"
+   ],
+   "why": "Các tập đoàn chạy theo hiệu suất và lợi nhuận → efficiency."
+  },
+  "37": {
+   "ev": [
+    "Metropolis is a bleak vision of the early twenty-first century that is at once both chilling and exhilarating."
+   ],
+   "why": "'Vừa đáng sợ vừa phấn khích' → cảm xúc trái ngược về tương lai → C."
+  },
+  "38": {
+   "ev": [
+    "Instead, this mass of dials, levers and gauges symbolically stands for all machines and all industry"
+   ],
+   "why": "Máy móc mang tính biểu tượng cho toàn bộ ngành công nghiệp → A."
+  },
+  "39": {
+   "ev": [
+    "It is enlightening, I think, to relate the film to the modern global economy"
+   ],
+   "why": "Đoạn 5 so sánh bộ phim với nền kinh tế toàn cầu hiện đại → B."
+  },
+  "40": {
+   "ev": [
+    "The problem with Metropolis is its sentimental story-line"
+   ],
+   "why": "Tác giả khen phần hình ảnh nhưng chê cốt truyện → phim hay nhưng có thể hay hơn → D."
+  }
+ }
+}

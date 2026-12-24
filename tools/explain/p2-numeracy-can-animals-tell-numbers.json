@@ -1,0 +1,79 @@
+{
+ "id": "p2-numeracy-can-animals-tell-numbers",
+ "q": {
+  "15": {
+   "ev": [
+    "It's practically identical, she says."
+   ],
+   "why": "Kết quả của sinh viên và khỉ gần như giống hệt nhau → identical."
+  },
+  "16": {
+   "ev": [
+    "showed it two groups of balls of paper"
+   ],
+   "why": "Gà con chọn giữa hai nhóm viên giấy bị thay đổi số lượng → balls of paper."
+  },
+  "17": {
+   "ev": [
+    "female coots appear to calculate how many eggs they have laid"
+   ],
+   "why": "Chim sâm cầm cái dường như tính được số trứng → calculate eggs / count eggs."
+  },
+  "18": {
+   "ev": [
+    "Psychologist Claudia Uller's team tempted salamanders with two sets of fruit flies held in clear tubes."
+   ],
+   "why": "Kỳ nhông được cho chọn ống chứa số ruồi giấm khác nhau → fruit flies. File đáp án gốc ghi 'fruits flies'; web đã sửa."
+  },
+  "19": {
+   "ev": [
+    "Further support for this theory comes from studies of mosquitofish"
+   ],
+   "why": "Đối tượng được cho xem đàn cá thật rồi hình khối là cá muỗi → mosquitofish."
+  },
+  "20": {
+   "ev": [
+    "The team arranged these shapes so that they had the same overall surface area and luminance"
+   ],
+   "why": "Các hình được sắp để có cùng tổng diện tích bề mặt và độ sáng → surface area."
+  },
+  "21": {
+   "ev": [
+    "one which contained sugar water, which they like"
+   ],
+   "why": "Ong phải học được ngăn nào có nước đường → sugar water."
+  },
+  "22": {
+   "ev": [
+    "monkeys, like humans, make more errors when two sets of objects are close in number"
+   ],
+   "why": "Linh trưởng mắc nhiều lỗi khi hai số gần nhau, tức nhận biết tốt hơn khi một số lớn hơn hẳn → YES."
+  },
+  "23": {
+   "ev": [
+    "To test the bees' numeracy, the team marked each chamber with a different number of geometrical shapes"
+   ],
+   "why": "Tautz dạy ong ghép số lượng hình với ngăn đúng, không phải nhận dạng hình dạng từng con số → NO."
+  },
+  "24": {
+   "ev": [],
+   "why": "Bài nói gà con 3–4 ngày tuổi nhưng không nói thí nghiệm diễn ra trong hai ngày riêng biệt → NOT GIVEN."
+  },
+  "25": {
+   "ev": [
+    "Without any prior coaching, the chicks scuttled to the larger quantity at a rate well above chance."
+   ],
+   "why": "Gà con chưa được huấn luyện vẫn chọn đúng → khả năng tính toán có từ khi mới sinh → YES."
+  },
+  "26": {
+   "ev": [],
+   "why": "Bài chỉ nói động vật phải chọn cây nhiều quả hay hoa nhiều mật, không nói có thí nghiệm thay đổi lượng thức ăn → NOT GIVEN."
+  },
+  "27": {
+   "ev": [
+    "and add any in the nest laid by an intruder"
+   ],
+   "why": "Chim sâm cầm tính cả trứng do chim khác đẻ vào tổ → YES."
+  }
+ }
+}

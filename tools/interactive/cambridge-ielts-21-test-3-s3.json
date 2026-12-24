@@ -1,0 +1,128 @@
+{
+ "id": "cambridge-ielts-21-test-3-s3",
+ "kind": "section",
+ "groups": [
+  {
+   "from": 21,
+   "to": 22,
+   "kind": "multi",
+   "instruction": "Which TWO points do the speakers make about the terms 'ethical' and 'sustainable' fashion?",
+   "options": [
+    {
+     "v": "A",
+     "t": "Their definitions keep changing."
+    },
+    {
+     "v": "B",
+     "t": "People think they mean the same thing."
+    },
+    {
+     "v": "C",
+     "t": "The term 'eco-friendly' is preferable."
+    },
+    {
+     "v": "D",
+     "t": "They are often used imprecisely."
+    },
+    {
+     "v": "E",
+     "t": "Companies should avoid using them on clothing labels."
+    }
+   ]
+  },
+  {
+   "from": 23,
+   "to": 24,
+   "kind": "multi",
+   "instruction": "Which TWO claims about wool production do the speakers disagree with?",
+   "options": [
+    {
+     "v": "A",
+     "t": "Sheep are generally well-treated."
+    },
+    {
+     "v": "B",
+     "t": "Wool is easy to recycle."
+    },
+    {
+     "v": "C",
+     "t": "Wool is a long-lasting fabric."
+    },
+    {
+     "v": "D",
+     "t": "Wool production involves few chemicals."
+    },
+    {
+     "v": "E",
+     "t": "Sheep do less environmental damage than other livestock."
+    }
+   ]
+  },
+  {
+   "from": 25,
+   "to": 30,
+   "kind": "letter",
+   "instruction": "What comment do the speakers make about each of the following semi-synthetic fabrics? Choose SIX answers from the box and write the correct letter, A-H, next to Questions 25-30. Comments",
+   "bank": [
+    {
+     "v": "A",
+     "t": "The production process is fuel efficient."
+    },
+    {
+     "v": "B",
+     "t": "It is the least sustainable of alternative fabrics."
+    },
+    {
+     "v": "C",
+     "t": "Production costs are high."
+    },
+    {
+     "v": "D",
+     "t": "It provides additional health benefits."
+    },
+    {
+     "v": "E",
+     "t": "It is not durable in the long-term."
+    },
+    {
+     "v": "F",
+     "t": "It needs to be produced in a certain way to be sustainable."
+    },
+    {
+     "v": "G",
+     "t": "Chemicals required for production can be reused."
+    },
+    {
+     "v": "H",
+     "t": "This is from a wholly sustainable source."
+    }
+   ],
+   "questions": [
+    {
+     "n": 25,
+     "text": "Lyocell"
+    },
+    {
+     "n": 26,
+     "text": "Cupro"
+    },
+    {
+     "n": 27,
+     "text": "Bamboo"
+    },
+    {
+     "n": 28,
+     "text": "EcoVero"
+    },
+    {
+     "n": 29,
+     "text": "Cork"
+    },
+    {
+     "n": 30,
+     "text": "Hemp"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "id": "cambridge-ielts-21-test-4-s1",
+ "kind": "section",
+ "groups": [
+  {
+   "from": 1,
+   "to": 10,
+   "kind": "gap",
+   "instruction": "Complete the form below. Write ONE WORD ONLY for each answer.",
+   "noteTitle": "Survey about shopping in Broadbeach",
+   "notes": [
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "Name: Martyn {{1}}"
+    },
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "Today's journey to Broadbeach town centre: used his {{2}}"
+    },
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "Purpose of today's trip: has visited the {{3}}; looking for a new {{4}}; collecting {{5}} (after repair)"
+    },
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "Preferred day for shopping: {{6}}"
+    },
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "Opinions about shopping in the town centre"
+    },
+    {
+     "level": 0,
+     "bullet": "•",
+     "text": "Finds the service in shops is excellent"
+    },
+    {
+     "level": 0,
+     "bullet": "•",
+     "text": "Thinks there are too many places selling {{7}}"
+    },
+    {
+     "level": 0,
+     "bullet": "•",
+     "text": "Would like more places to buy {{8}}"
+    },
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "Opinions about new out-of-town Shopping Centre"
+    },
+    {
+     "level": 0,
+     "bullet": "•",
+     "text": "Likes the {{9}} best"
+    },
+    {
+     "level": 0,
+     "bullet": "•",
+     "text": "Believes the {{10}} is unnecessary"
+    }
+   ]
+  }
+ ]
+}

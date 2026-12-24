@@ -1,0 +1,110 @@
+{
+ "id": "forecast-06-s4",
+ "kind": "section",
+ "groups": [
+  {
+   "from": 31,
+   "to": 40,
+   "kind": "gap",
+   "instruction": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+   "noteTitle": "Gamification",
+   "notes": [
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "What is it"
+    },
+    {
+     "level": 1,
+     "bullet": "•",
+     "text": "The use of gaming techniques in non-game situations"
+    },
+    {
+     "level": 1,
+     "bullet": "•",
+     "text": "In business, it is frequently used for {{31}}"
+    },
+    {
+     "level": 1,
+     "bullet": "•",
+     "text": "Uses people's desire to win a reward"
+    },
+    {
+     "level": 1,
+     "bullet": "•",
+     "text": "Not a new idea, e.g. incentive schemes were first used by {{32}}"
+    },
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "Uses"
+    },
+    {
+     "level": 1,
+     "bullet": "•",
+     "text": "To get online {{33}} quickly"
+    },
+    {
+     "level": 1,
+     "bullet": "•",
+     "text": "To persuade people to change their {{34}}"
+    },
+    {
+     "level": 1,
+     "bullet": "•",
+     "text": "For training purposes, e.g. simulators used by {{35}} and town planners"
+    },
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "Successful examples"
+    },
+    {
+     "level": 1,
+     "bullet": "•",
+     "text": "Official campaigns"
+    },
+    {
+     "level": 2,
+     "bullet": "–",
+     "text": "Australian government: to encourage people to {{36}}"
+    },
+    {
+     "level": 2,
+     "bullet": "–",
+     "text": "overseas local authority: to reward drivers for not speeding"
+    },
+    {
+     "level": 1,
+     "bullet": "•",
+     "text": "Health"
+    },
+    {
+     "level": 2,
+     "bullet": "–",
+     "text": "a staircase at a station that worked like a {{37}}"
+    },
+    {
+     "level": 2,
+     "bullet": "–",
+     "text": "a game that helps recovery when old people hurt their {{38}} in a fall"
+    },
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "Things to consider"
+    },
+    {
+     "level": 1,
+     "bullet": "•",
+     "text": "It's important for gamification to be {{39}}"
+    },
+    {
+     "level": 1,
+     "bullet": "•",
+     "text": "Need to think about the laws regarding {{40}}"
+    }
+   ]
+  }
+ ]
+}

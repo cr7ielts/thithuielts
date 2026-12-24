@@ -1,0 +1,253 @@
+{
+ "id": "p3-space-based-solar-power",
+ "kind": "reading",
+ "groups": [
+  {
+   "from": 28,
+   "to": 28,
+   "kind": "letter",
+   "instruction": "Which map below - A, B, or C - best illustrates the most effective zone for Space-based Solar Power (SBSP) receivers?",
+   "questions": [
+    {
+     "n": 28,
+     "text": "Which map best illustrates the most effective zone for SBSP receivers?",
+     "options": [
+      {
+       "v": "A",
+       "t": "Map A"
+      },
+      {
+       "v": "B",
+       "t": "Map B"
+      },
+      {
+       "v": "C",
+       "t": "Map C"
+      }
+     ]
+    }
+   ],
+   "img": "img/reading/p3-space-based-solar-power-28.png",
+   "imgAlt": "Maps A, B and C"
+  },
+  {
+   "from": 29,
+   "to": 32,
+   "kind": "tfng",
+   "instruction": "What are the following statements according to information in the passage? TRUE if the statement agrees with the information FALSE if the statement contradicts the information NOT GIVEN if there is no information on this",
+   "questions": [
+    {
+     "n": 29,
+     "text": "Solar energy would be beamed down to Earth in SBSP."
+    },
+    {
+     "n": 30,
+     "text": "SBSP satellites would orbit 100 kilometres above the Earth."
+    },
+    {
+     "n": 31,
+     "text": "Unlike terrestrial solar power collection, SBSP satellites could collect sunlight 24 hours a day all year round."
+    },
+    {
+     "n": 32,
+     "text": "SBSP may be sent to anyone who has a rectenna."
+    }
+   ]
+  },
+  {
+   "from": 33,
+   "to": 36,
+   "kind": "gap",
+   "instruction": "Label the diagram (a proposed SBSP system: solar arrays, satellite, 1100 kilometre orbit) below. Choose ONE WORD OR A NUMBER from the passage for each answer.",
+   "questions": [
+    {
+     "n": 33,
+     "text": "Frame: ____ metres"
+    },
+    {
+     "n": 34,
+     "text": "solar ____"
+    },
+    {
+     "n": 35,
+     "text": "Sent down to Earth: ____"
+    },
+    {
+     "n": 36,
+     "text": "Receiver on Earth: ____"
+    }
+   ],
+   "img": "img/reading/p3-space-based-solar-power-33.png",
+   "imgAlt": "A proposed SBSP system"
+  },
+  {
+   "from": 37,
+   "to": 39,
+   "kind": "gap",
+   "instruction": "Label the diagram below. Choose TWO WORDS from the passage for each answer.",
+   "notes": [
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "JAXA Degree of Achievement for SBSP (solved / unsolved)"
+    },
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "{{37}}"
+    },
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "Assembly work and operation"
+    },
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "{{38}}"
+    },
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "Transmitting antenna"
+    },
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "Power transmission and reception system"
+    },
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "{{39}}"
+    }
+   ],
+   "noteTitle": "Label the diagram below.",
+   "img": "img/reading/p3-space-based-solar-power-37.png",
+   "imgAlt": "JAXA degree of achievement for SBSP"
+  },
+  {
+   "from": 40,
+   "to": 40,
+   "kind": "letter",
+   "instruction": "Choose the correct letter: A, B, C, or D.",
+   "questions": [
+    {
+     "n": 40,
+     "text": "Which represents the view of most critics of SBSP?",
+     "options": [
+      {
+       "v": "A",
+       "t": "It is a fantasy of physicists, and impossible to build."
+      },
+      {
+       "v": "B",
+       "t": "Dangers in space mean satellites could easily be destroyed."
+      },
+      {
+       "v": "C",
+       "t": "It is better to concentrate on clean energy production on Earth."
+      },
+      {
+       "v": "D",
+       "t": "Oil and nuclear energy are cheaper in the short term."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "passage": {
+  "title": "SPACE-BASED SOLAR POWER",
+  "paras": [
+   {
+    "mark": "",
+    "text": "In an energy-hungry world, new safe ways to generate electricity are constantly being sought."
+   },
+   {
+    "mark": "",
+    "text": "Space-based solar power, or SBSP, is not yet up and running, but several space agencies and commercial companies are keenly pursuing it."
+   },
+   {
+    "mark": "",
+    "text": "SBSP is a system that would harness sunlight in space, convert it into electrical energy, and beam this to receivers in the Earth's equatorial zone. SBSP satellites would be in low orbit 1100 kilometres (684 miles) above the Earth."
+   },
+   {
+    "mark": "",
+    "text": "Advantages"
+   },
+   {
+    "mark": "",
+    "text": "To date, solar energy has been collected on the ground, but it is estimated there is 144% more solar power available in space as the Earth's atmosphere absorbs light. Furthermore, since our planet rotates, energy can only be collected during daylight. It is possible at the poles to collect light almost continuously in summer, but in winter such plants cannot operate due to snow, ice, and darkness. In space, however, solar power collection could occur around the clock. A further benefit may be that the energy produced could be directed to multiple locations whereas terrestrial power plants are limited to sending power one way into a grid."
+   },
+   {
+    "mark": "",
+    "text": "Design"
+   },
+   {
+    "mark": "",
+    "text": "Most prototypes of SBSP structures look like a giant tent hanging in space. It's light, the hollow equilateral triangular frame is 336 metres (1103 feet) long while its depth is 303 metres (994 feet). Down two sides are solar collectors, called arrays; on the floor of the `tent' sit a solar converter and a transmitting antenna. The antenna sends microwaves to Earth. These waves are at a frequency of 2.45-5.8 gigahertz, or somewhere between infrared and radio signals. They pass through Earth's atmosphere easily with only minor energy loss. On Earth, the invisible column of microwave energy - perhaps two to three kilometres (a mile or two) wide - is received by a large oval-shaped `rectenna' - a new word combining `rectifying' + `antenna'. A pilot beam, also on Earth, ensures the satellite stays in position in space."
+   },
+   {
+    "mark": "",
+    "text": "Two major technical obstacles remain before SBSP becomes a reality. The first is launching satellites into orbit. While most scientists favour low orbit, others believe a higher orbit like 36,050 kilometres (22,400 miles), about one-tenth of the distance between Earth and the Moon, would harness more sunlight. However, no agency or company has any experience of launching and controlling a satellite in high orbit, and the cost would be exorbitant. The second problem is the wireless power transmission. While this seemed like a physicist's fantasy a few years ago, in 2009, US and Japanese researchers successfully sent microwave energy between two islands in Hawaii which are 145 km (90 miles) apart - equidistant to Earth's atmosphere - but it is unknown whether this can be reproduced in space."
+   },
+   {
+    "mark": "",
+    "text": "History"
+   },
+   {
+    "mark": "",
+    "text": "SBSP is not a new idea. Dr Peter Glaser designed a system in the late 1960s and was granted a US patent in 1973. The US Department of Energy in conjunction with NASA (the American space agency) conducted feasibility studies in the 1970s, but a conservative administration in the 1980s discontinued investment. Only in 1997 did the US government reconsider the idea."
+   },
+   {
+    "mark": "",
+    "text": "In 2009, an American commercial company Space Energy Incorporated announced it planned to provide SBSP `within a decade'. Subsequently, a company called Solaren stated it was likely to provide 200 megawatts of solar power from an SBSP to Pacific Gas and Electric from 2016. PowerSat Corporation has begun the process of patenting a system of interconnected satellites that will project one extremely powerful microwave beam down to Earth. It has also developed a special thruster to lift a satellite from low orbit into a higher orbit."
+   },
+   {
+    "mark": "",
+    "text": "Small-scale scientific projects connected to SBSP have long been in operation in Europe. In 2010, several private European firms joined the space power race, and scientific conferences were held on electromagnetic wireless transmission in Italy and Germany."
+   },
+   {
+    "mark": "",
+    "text": "Japanese initiatives"
+   },
+   {
+    "mark": "",
+    "text": "It is the Japanese, however, who have come nearest to producing a reliable system. Both Mitsubishi Electric Corporation and IHI Corporation currently fund research. Since 1998, JAXA (the Japanese space agency) has been involved in all aspects of SBSP, and it predicts its first satellite will be in orbit by 2030."
+   },
+   {
+    "mark": "",
+    "text": "There are six broad areas that JAXA is working on. These are (1) general configuration; (2) assembly work and operation; (3) solar array; (4) transmitting antenna; (5) power transmission and reception system; and, (6) testing methods. The first of these is the most developed. The solar array and transmitting antenna are second in terms of development. Testing methods are relatively unsolved. Assembly work and operation, and power transmission and reception system remain far from being solved."
+   },
+   {
+    "mark": "",
+    "text": "Disadvantages"
+   },
+   {
+    "mark": "",
+    "text": "SBSP has numerous detractors. There are those people who imagine the microwave beam to be something like a science-fiction death ray. Physicists reassure the public it is a non-ionising wave, like a radio wave or x-ray. It cannot displace electrons from atoms to charge particles, so it does not damage DNA. The waves may be slightly warm, but they present no danger to wildlife or humans."
+   },
+   {
+    "mark": "",
+    "text": "Other opponents of SBSP say that while there is neither corrosion nor damage from plants or animals in space, background radiation could harm the satellite. There is the very real danger of collision with space junk as recently happened at the International Space Station, or with small meteors' hitting it. The less likely event of an enemy nation firing rockets to destroy the equipment also causes concern. Repairing an unmanned structure so far from Earth would be extremely difficult."
+   },
+   {
+    "mark": "",
+    "text": "Solar power via the Moon is an option which some scientists say can be in operation in ten years at a fraction of the cost."
+   },
+   {
+    "mark": "",
+    "text": "But the majority of those against SBSP consider it expensive and unnecessary given that many other forms of renewable energy on Earth are operating successfully. Terrestrial solar power is relatively underdeveloped; the Arizona Desert in the US, and deserts across North Africa provide easily-accessible locations for new systems that would be five times more cost-effective than SBSP."
+   },
+   {
+    "mark": "",
+    "text": "Viability"
+   },
+   {
+    "mark": "",
+    "text": "Nevertheless, as energy requirements accelerate, as unrest in oil-producing regions and nuclear accidents make alternative energy more attractive, space-based solar power may have the future after all."
+   }
+  ]
+ }
+}

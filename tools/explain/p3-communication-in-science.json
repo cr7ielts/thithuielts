@@ -1,0 +1,85 @@
+{
+ "id": "p3-communication-in-science",
+ "q": {
+  "27": {
+   "ev": [
+    "Science plays an increasingly significant role in people's lives, making the faithful communication of scientific developments more important than ever."
+   ],
+   "why": "Truyền thông khoa học trung thực quan trọng vì khoa học ngày càng có vai trò lớn trong đời sống → A."
+  },
+  "28": {
+   "ev": [
+    "in areas of evolving research, scientists themselves often only partly understand the full implications of any particular advance or development"
+   ],
+   "why": "Thách thức lớn nhất: chính các nhà khoa học chỉ hiểu một phần ý nghĩa của những tiến bộ đang phát triển → C. B sai vì 'evolving' không phải thuyết Tiến hoá."
+  },
+  "29": {
+   "ev": [
+    "The term \"relativity,\" for example, is intrinsically misleading."
+   ],
+   "why": "Ví dụ thuyết tương đối cho thấy người thường dễ hiểu sai vì cách chọn từ không chính xác → B."
+  },
+  "30": {
+   "ev": [
+    "chemists were able to detail the precise chemical processes involved in the destruction of the ozone layer"
+   ],
+   "why": "Quá trình Freon phá huỷ tầng ozon được mô tả chính xác, khiến bằng chứng không thể chối cãi → ví dụ tốt về cách diễn đạt → D."
+  },
+  "31": {
+   "ev": [
+    "those who believed in the differences and those who didn't used the same evidence"
+   ],
+   "why": "Điều đáng ngạc nhiên: cả hai phe dùng cùng một bằng chứng → bằng chứng hai bên không khác nhau → B."
+  },
+  "32": {
+   "ev": [
+    "Climatologists predict more drastic fluctuations in temperature and rainfall - not necessarily that every place will be warmer."
+   ],
+   "why": "Về khoa học, 'nóng lên toàn cầu' là dao động nhiệt độ và lượng mưa mạnh hơn, không phải nơi nào cũng nóng lên → TRUE."
+  },
+  "33": {
+   "ev": [],
+   "why": "Bài nói 'global climate change' là tên phù hợp hơn, không nói việc đưa tin nhiều hơn giúp công chúng hiểu → NOT GIVEN."
+  },
+  "34": {
+   "ev": [],
+   "why": "Bài chỉ kể về cuộc tranh luận ở Harvard về năng lực nam nữ, không nói nó nên tập trung vào điều gì → NOT GIVEN."
+  },
+  "35": {
+   "ev": [
+    "The first would be to inculcate greater understanding and acceptance of indirect scientific evidence."
+   ],
+   "why": "Hiểu và chấp nhận bằng chứng gián tiếp là bước đầu tiên giúp công chúng hiểu khoa học hơn, không gây nhầm lẫn → FALSE."
+  },
+  "36": {
+   "ev": [
+    "Ambiguous word choices are the source of some misunderstandings."
+   ],
+   "why": "Cách chọn từ mơ hồ là nguồn gốc của một số hiểu lầm → word choices."
+  },
+  "37": {
+   "ev": [
+    "Scientists often employ colloquial terminology, which they then assign a specific meaning"
+   ],
+   "why": "Nhà khoa học dùng thuật ngữ thông tục với nghĩa chuyên biệt, người không được đào tạo khó hiểu → colloquial terminology."
+  },
+  "38": {
+   "ev": [
+    "although the measurements any observer makes depend on his coordinates and reference frame"
+   ],
+   "why": "Phép đo của người quan sát phụ thuộc vào hệ toạ độ → observer."
+  },
+  "39": {
+   "ev": [
+    "the physical phenomena he measures have an invariant description"
+   ],
+   "why": "…nhưng hiện tượng vật lý có một mô tả bất biến → invariant description."
+  },
+  "40": {
+   "ev": [
+    "Even Einstein took the better part of a decade to develop the correct version of his theory of general relativity."
+   ],
+   "why": "Einstein mất gần mười năm để hoàn thiện thuyết tương đối rộng → general relativity."
+  }
+ }
+}

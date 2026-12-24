@@ -1,0 +1,81 @@
+{
+ "id": "p3-bright-children",
+ "q": {
+  "28": {
+   "ev": [
+    "America has long held \"talent searches\", using test results and teacher recommendations to select children for advanced school courses"
+   ],
+   "why": "Mỹ từ lâu đã tổ chức tìm kiếm tài năng và phân loại trẻ thành nhiều mức → YES."
+  },
+  "29": {
+   "ev": [
+    "Teachers are often opposed to separate provision for the best- performing children"
+   ],
+   "why": "Giáo viên ở Anh thường phản đối việc dạy riêng cho học sinh giỏi; nhiều trường không đề cử học sinh nào → NO."
+  },
+  "30": {
+   "ev": [
+    "middle-class parents try to live near the best schools"
+   ],
+   "why": "Phụ huynh trung lưu cố sống gần trường tốt → YES."
+  },
+  "31": {
+   "ev": [],
+   "why": "Bài chỉ nói phụ huynh trung lưu chuyển nhà gần trường tốt, không nói họ tham gia vào việc học của con → NOT GIVEN."
+  },
+  "32": {
+   "ev": [
+    "some countries - like Japan and Finland, see table - can eschew selection and still thrive"
+   ],
+   "why": "Nhật và Phần Lan tránh chính sách tuyển chọn học sinh → NO."
+  },
+  "33": {
+   "ev": [
+    "But that does not mean that any country can ditch selection and do as well."
+   ],
+   "why": "Bỏ tuyển chọn không hiệu quả với mọi nước, chỉ hợp với một số môi trường → YES."
+  },
+  "34": {
+   "ev": [
+    "\"Geniuses are made, not born\""
+   ],
+   "why": "Polgar tin thiên tài được đào tạo chứ không phải bẩm sinh → C."
+  },
+  "35": {
+   "ev": [
+    "Some say the key to success is simply hard graft."
+   ],
+   "why": "Zsofia tài năng nhất nhưng lười nên không thành đại kiện tướng → chăm chỉ luyện tập mới tạo ra thiên tài → A."
+  },
+  "36": {
+   "ev": [
+    "Those who learn quickest are expected then to teach their classmates."
+   ],
+   "why": "Ở Nhật, học sinh tiếp thu nhanh dạy lại bạn → B."
+  },
+  "37": {
+   "ev": [
+    "Anyone can sign up; all that is asked is excellent attendance."
+   ],
+   "why": "Ở Trung Quốc, lớp học thêm mở cho tất cả → D."
+  },
+  "38": {
+   "ev": [
+    "In Scandinavia, a belief in virtues like modesty and social solidarity makes people flinch from the idea of treating brainy children differently."
+   ],
+   "why": "Bắc Âu ngại ưu ái trẻ giỏi vì giá trị khiêm tốn, đoàn kết xã hội → A."
+  },
+  "39": {
+   "ev": [
+    "In Britain, there is a broadly similar belief in the existence of innate talent, but also an egalitarian sentiment"
+   ],
+   "why": "Ở Anh, niềm tin vào tài năng bẩm sinh và tư tưởng bình đẳng cùng tồn tại → C."
+  },
+  "40": {
+   "ev": [
+    "\"whale sounds\" on tape which a pregnant mother can strap to her belly"
+   ],
+   "why": "Ở Mỹ có trào lưu dùng băng, video dạy học cho thai phụ → E."
+  }
+ }
+}

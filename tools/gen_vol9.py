@@ -16,7 +16,13 @@ TFNG, YNNG = {'TRUE', 'FALSE', 'NOT GIVEN'}, {'YES', 'NO', 'NOT GIVEN'}
 # Sửa tay vài đáp án sai/thiếu trong file key gốc (đối chiếu với chính bài đọc).
 FIXES = {
     (4, 25): ['brainwaves'],                       # key gõ nhầm "brainswaves"
+    (4, 37): ['F'],                                # key ghi B; tiếng Latin là manh mối về Rome thuở đầu
+    (4, 39): ['A'],                                # key ghi F; nhà ở Fidenae: gỗ + đất nện, cách xây còn dùng tới nay
     (5, 34): ['some 800 km', '800 km', 'some 800km', '800km'],
+    (1, 38): ['taste buds', 'taste bud', 'top'],    # câu hỏi hỏi "Receptors inside the ___ on the tongue" -> taste buds
+    (6, 7): ['alkaloid', 'alkaloids'],              # key ghi "poisons"; bài đọc: "60% less alkaloid in their bloodstreams"
+    (6, 31): ['xi'],                                # key gõ nhầm "ix"; đoạn này nói lợi/hại của tuần làm việc liên tục
+    (6, 38): ['Taylor'],                            # key ghi "Ford"; người có lý thuyết tăng hiệu suất là Taylor
     (6, 40): ['colour coding', 'color coding', 'colour-coding',
               'colour coding system', 'color coding system'],   # bài đọc viết kiểu Anh: "colour- coding"
 }

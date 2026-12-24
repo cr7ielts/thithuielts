@@ -1,0 +1,83 @@
+{
+ "id": "p2-the-problems-of-getting-around-the-city-of-dar-es-salaam",
+ "q": {
+  "14": {
+   "ev": [
+    "United Nations projections anticipate it will become a megacity within seven years as its population passes 10 million"
+   ],
+   "why": "Bài đưa ra số liệu tăng dân số và các dự báo, nhưng không nói dân số đang tăng nhanh hơn so với dự báo trước đây → NOT GIVEN."
+  },
+  "15": {
+   "ev": [
+    "Today, four out of five of its people live in single-storey informal settlements on the spreading edges of the city"
+   ],
+   "why": "Câu hỏi: phần lớn dân sống trong nhà cao tầng ở rìa thành phố. Bài: 4/5 dân sống ở khu nhà tự phát một tầng (single-storey) ở rìa → FALSE."
+  },
+  "16": {
+   "ev": [
+    "A single suburban rail line serves residents in a few areas to the south but is tiny in the context of the wider city."
+   ],
+   "why": "Bài chỉ mô tả tuyến đường sắt ngoại ô nhỏ, phục vụ vài khu phía nam; không nói người dân có được hỏi ý kiến về tuyến này hay không → NOT GIVEN."
+  },
+  "17": {
+   "ev": [
+    "Nearly all the expansion is happening on the periphery, and nearly all takes place informally without any agreed strategy."
+   ],
+   "why": "Câu hỏi: phần lớn khu dân cư hiện nay phát triển không theo quy hoạch. Bài: gần như toàn bộ mở rộng diễn ra tự phát, không có chiến lược thống nhất → TRUE."
+  },
+  "18": {
+   "ev": [
+    "Unlike many cities on the continent, Dar es Salaam isn't trying to build a metro."
+   ],
+   "why": "Câu hỏi: thành phố đi theo kế hoạch giao thông của nhiều thành phố châu Phi. Bài: khác với nhiều thành phố trên lục địa, Dar es Salaam không xây tàu điện ngầm mà chọn xe buýt → FALSE."
+  },
+  "19": {
+   "ev": [
+    "The DART bus rapid transit (BRT) system runs on bus lanes separated from other traffic, mostly in the middle of the road to reduce stoppages."
+   ],
+   "why": "Ghi chú: xe buýt chạy trên ___ riêng để giảm chậm trễ. Bài: chạy trên 'bus lanes' tách khỏi xe khác, giữa đường 'to reduce stoppages' → lanes."
+  },
+  "20": {
+   "ev": [
+    "Ticket purchase and control takes place at stations prior to boarding"
+   ],
+   "why": "Ghi chú: hành khách trả tiền vé trước khi ___. Bài: mua và kiểm vé ở nhà ga 'prior to boarding' (prior to = before) → boarding."
+  },
+  "21": {
+   "ev": [
+    "which means the entire route is accessible to people using wheelchairs or who are travelling with baby buggies"
+   ],
+   "why": "Ghi chú: hành khách đi ___ có thể dùng mọi phần của hệ thống. Bài: toàn tuyến tiếp cận được cho người dùng xe lăn (wheelchairs) → wheelchairs."
+  },
+  "22": {
+   "ev": [
+    "complaining that drivers often refuse to turn on the air conditioning to save fuel"
+   ],
+   "why": "Ghi chú: điều hòa đôi khi không bật để giảm dùng ___. Bài: tài xế không bật điều hòa 'to save fuel' → fuel."
+  },
+  "23": {
+   "ev": [
+    "A shortage of buses after a serious flood at the main depot during the rainy season"
+   ],
+   "why": "Ghi chú: thiếu xe vì ảnh hưởng của một trận ___ lớn. Bài: thiếu xe sau một trận lụt (flood) nghiêm trọng ở bến chính → flood."
+  },
+  "24": {
+   "ev": [
+    "Smartcards can't be used as the mechanical readers aren't working either"
+   ],
+   "why": "Ghi chú: hành khách không dùng được ___ vì một số thiết bị hỏng. Bài: không dùng được thẻ thông minh (smartcards) vì máy đọc không hoạt động → smartcards."
+  },
+  "25": {
+   "ev": [
+    "Staff stand by the gates and tear tickets as people enter."
+   ],
+   "why": "Ghi chú: vé phải kiểm tay ở ___ nhà ga. Bài: nhân viên đứng ở cổng (gates) xé vé → gates."
+  },
+  "26": {
+   "ev": [
+    "As a result, queues are considerable at peak times."
+   ],
+   "why": "Ghi chú: ___ thường dồn ứ giờ cao điểm. Bài: 'queues are considerable at peak times' (peak times = rush hours) → queues."
+  }
+ }
+}

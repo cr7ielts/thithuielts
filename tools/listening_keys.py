@@ -77,8 +77,8 @@ KEYS = {
     + '\n' + words(34, 'cloud', 'danger', 'camera', 'airports', 'reliable', 'alarm', 'computer')),
  'forecast-19': K(words(1, 'work', 'Somerton', '3 years / three years', 'flat', 'north', 'park', 'pool', '600', '15', 'hotel')
     + '\n' + words(11, 'lake', 'picnic', 'flowers', '20 minutes / 20', 'motor', 'art gallery', 'concert hall', '2.30') + '\n' + LETTERS('C B', 19)
-    + '\n' + LETTERS('C B D F A E A C A A', 21) + '\n' + LETTERS('C C B B A', 31)
-    + '\n' + words(36, 'landmarks', 'people', 'good eyesight', 'machines', 'they do well')),
+    + '\n' + LETTERS('C B D F A E A C A A', 21) + '\n' + LETTERS('B C B A', 31)
+    + '\n' + words(35, 'landmarks / landmark', 'people / humans / large numbers of people', 'coordination / co-ordination', 'thoughts / ideas / their thoughts / their own thoughts / thoughts or ideas / thoughts and ideas', 'machines / robots / machines or robots / machines and robots', 'they do well')),
  'dudoan-01': K(words(1, 'theatre / theater / theather', '4.30', 'station', 'cooking', 'plate', 'river', '11.15', 'parking', 'events', 'feedback')
     + '\n' + LETTERS('C B A B', 11) + '\n' + words(15, 'socks', 'total block', 'plastic') + '\n' + LETTERS('A F G', 18)
     + '\n' + LETTERS('A B B A B C C A C B', 21)
@@ -104,7 +104,8 @@ FIXES = {
  'forecast-05': {16: 'C'},
  'forecast-08': {31: 'fire'},
  'forecast-09': {16: 'A', 27: 'C'},
- 'forecast-17': {17: 'A', 26: 'C'},
+ 'forecast-17': {17: 'A', 26: 'C', 10: '44298611 / 044298611'},
+ 'forecast-06': {1: '14 September / 14th September / September 14 / September 14th', 6: 'towel / towels', 32: 'airline / airlines'},
  'forecast-19': {8: '650', 21: 'E', 22: 'G', 23: 'H', 24: 'B', 25: 'C', 26: 'F', 27: 'C', 28: 'A', 29: 'C', 30: 'B'},
  'vol9-07': {15: 'C'},
  'vol9-08': {16: 'B'},

@@ -1,0 +1,79 @@
+{
+ "id": "p1-traditional-farming-in-zambias-luapula-province",
+ "q": {
+  "1": {
+   "ev": [
+    "is allocated by the headman or headwoman of a village to people of either sex according to need."
+   ],
+   "why": "Đất được trưởng làng chia cho người dân theo nhu cầu (according to need) = 'on the basis of need' → need."
+  },
+  "2": {
+   "ev": [
+    "Most of the traditional cropping in Luapula Province is based on citemene, a system whereby crops are grown on the ashes of tree branches."
+   ],
+   "why": "Citemene là trồng cây trên tro (ashes) của cành cây đã đốt → ashes."
+  },
+  "3": {
+   "ev": [
+    "The diverse sequence ends with the vegetable cassava"
+   ],
+   "why": "Chuỗi luân canh kết thúc bằng sắn (cassava) = cây trồng cuối cùng → cassava."
+  },
+  "4": {
+   "ev": [
+    "When forest is not available, a situation which is increasingly the case nowadays, a series of ridges is built"
+   ],
+   "why": "Khi không có rừng (areas without trees), người ta đắp các luống (ridges) để trồng → ridges. Chỉ điền 'ridges' vì trước chỗ trống đã có 'a'."
+  },
+  "5": {
+   "ev": [
+    "Where their roots have year-round access to water, mango, guava, and oil-palm trees are often grown around houses"
+   ],
+   "why": "'If conditions are right' = rễ có nước quanh năm; cây ăn quả trồng quanh nhà → houses."
+  },
+  "6": {
+   "ev": [
+    "Fishing has always been a far more remunerative activity in Luapula than crop husbandry."
+   ],
+   "why": "'Remunerative' = sinh lời. Đánh cá mang lại nhiều tiền hơn trồng trọt, và là nguồn tiền mặt lớn duy nhất → fish (A)."
+  },
+  "7": {
+   "ev": [
+    "However, most people keep freely roaming chickens and goats.",
+    "may also be occasionally slaughtered for ceremonies or for entertaining important visitors."
+   ],
+   "why": "Gà và dê đôi khi được giết thịt vào dịp lễ hoặc đãi khách quý = 'special occasions' → goats (B)."
+  },
+  "8": {
+   "ev": [
+    "only small numbers of cattle or oxen are kept in the province owing to the prevalence of the tsetse fly."
+   ],
+   "why": "Ruồi tsetse (insect pests) khiến người ta chỉ nuôi được rất ít bò → oxen (C)."
+  },
+  "9": {
+   "ev": [
+    "Mueh fish is dried for sale to areas away from the main waterways."
+   ],
+   "why": "Cá được phơi khô (preserved) để bán tới vùng xa sông hồ (outside the local area) → fish (A)."
+  },
+  "10": {
+   "ev": [
+    "The resulting absence of animal power for pulling machinery greatly limits people's ability to plough and cultivate land",
+    "a married couple can rarely manage to prepare an area of more than half a hectare by hand-hoeing."
+   ],
+   "why": "Không có sức kéo của gia súc, đất được làm bằng tay (hand-hoeing), tức là không có bò kéo → TRUE."
+  },
+  "11": {
+   "ev": [
+    "Richards (1969) observed that the practice of cilemene entails a definite division of labour; men and women perform different tasks."
+   ],
+   "why": "Bài chỉ nói việc phân công giữa đàn ông và phụ nữ. Không nhắc tới trẻ em phụ giúp lúc mùa vụ → NOT GIVEN."
+  },
+  "12": {
+   "ev": [
+    "These animals are not a standard part of most people's diet."
+   ],
+   "why": "Gà và dê không phải món thường ngày trong bữa ăn của đa số người dân; chỉ thỉnh thoảng mới giết thịt. Câu hỏi nói ăn gà thường xuyên → FALSE."
+  }
+ }
+}

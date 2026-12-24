@@ -1,0 +1,165 @@
+{
+ "id": "cambridge-ielts-21-test-2-s3",
+ "kind": "section",
+ "groups": [
+  {
+   "from": 21,
+   "to": 22,
+   "kind": "multi",
+   "instruction": "Which TWO facts in the sessions on food safety were new information for Nadia and Fergus?",
+   "options": [
+    {
+     "v": "A",
+     "t": "the amount of plastic in the ocean"
+    },
+    {
+     "v": "B",
+     "t": "the number of diseases caused by contaminated food"
+    },
+    {
+     "v": "C",
+     "t": "the amount of food that is wasted"
+    },
+    {
+     "v": "D",
+     "t": "the number of people who are obese"
+    },
+    {
+     "v": "E",
+     "t": "the result of treating animals with antibiotics"
+    }
+   ]
+  },
+  {
+   "from": 23,
+   "to": 24,
+   "kind": "multi",
+   "instruction": "Which TWO features of a project aiming to prevent food fraud impressed Fergus?",
+   "options": [
+    {
+     "v": "A",
+     "t": "the new technology it used"
+    },
+    {
+     "v": "B",
+     "t": "the publicity it received"
+    },
+    {
+     "v": "C",
+     "t": "the use of multiple tests on food items"
+    },
+    {
+     "v": "D",
+     "t": "the variety of dietary requirements included"
+    },
+    {
+     "v": "E",
+     "t": "the way information was made widely accessible"
+    }
+   ]
+  },
+  {
+   "from": 25,
+   "to": 26,
+   "kind": "multi",
+   "instruction": "Which TWO topics do both students recommend should be included in the course?",
+   "options": [
+    {
+     "v": "A",
+     "t": "sustainable fishing"
+    },
+    {
+     "v": "B",
+     "t": "targeted nutrition"
+    },
+    {
+     "v": "C",
+     "t": "global differences in consumption"
+    },
+    {
+     "v": "D",
+     "t": "sustainable agriculture"
+    },
+    {
+     "v": "E",
+     "t": "digital technology and food"
+    }
+   ]
+  },
+  {
+   "from": 27,
+   "to": 30,
+   "kind": "letter",
+   "instruction": "Complete the flow-chart below. Choose FOUR answers from the box and write the correct letter, A-F, next to Questions 27-30.",
+   "bank": [
+    {
+     "v": "A",
+     "t": "This was challenging but enjoyable."
+    },
+    {
+     "v": "B",
+     "t": "This led to some disagreement."
+    },
+    {
+     "v": "C",
+     "t": "This was easy to decide on."
+    },
+    {
+     "v": "D",
+     "t": "This was helped by the guidelines provided."
+    },
+    {
+     "v": "E",
+     "t": "This seemed like an unnecessary stage."
+    },
+    {
+     "v": "F",
+     "t": "This involved selecting a new ingredient."
+    }
+   ],
+   "notes": [
+    {
+     "level": 2,
+     "bullet": "",
+     "text": "Initial aim"
+    },
+    {
+     "level": 2,
+     "bullet": "",
+     "text": "{{27}}."
+    },
+    {
+     "level": 2,
+     "bullet": "",
+     "text": "Literature review"
+    },
+    {
+     "level": 2,
+     "bullet": "",
+     "text": "{{28}}."
+    },
+    {
+     "level": 2,
+     "bullet": "",
+     "text": "Product development"
+    },
+    {
+     "level": 2,
+     "bullet": "",
+     "text": "{{29}}."
+    },
+    {
+     "level": 2,
+     "bullet": "",
+     "text": "Product production"
+    },
+    {
+     "level": 2,
+     "bullet": "",
+     "text": "{{30}}."
+    }
+   ],
+   "noteTitle": "Student project: developing a new food product"
+  }
+ ]
+}

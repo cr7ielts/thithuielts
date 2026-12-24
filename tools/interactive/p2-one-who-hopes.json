@@ -1,0 +1,207 @@
+{
+ "id": "p2-one-who-hopes",
+ "kind": "reading",
+ "groups": [
+  {
+   "from": 14,
+   "to": 19,
+   "kind": "heading",
+   "instruction": "Reading Passage 2 has seven paragraphs, A-G. Choose the correct heading for paragraphs B-G from the list of headings below.",
+   "bank": [
+    {
+     "v": "i",
+     "t": "A non-exclusive language"
+    },
+    {
+     "v": "ii",
+     "t": "Fewer languages, more results"
+    },
+    {
+     "v": "iii",
+     "t": "Language is personal"
+    },
+    {
+     "v": "iv",
+     "t": "What's fashionable in language"
+    },
+    {
+     "v": "v",
+     "t": "From the written word to the spoken word"
+    },
+    {
+     "v": "vi",
+     "t": "A real language"
+    },
+    {
+     "v": "vii",
+     "t": "Harmony through language"
+    },
+    {
+     "v": "viii",
+     "t": "The mechanics of a language"
+    },
+    {
+     "v": "ix",
+     "t": "Lost in translation"
+    }
+   ],
+   "questions": [
+    {
+     "n": 14,
+     "text": "Paragraph B"
+    },
+    {
+     "n": 15,
+     "text": "Paragraph C"
+    },
+    {
+     "n": 16,
+     "text": "Paragraph D"
+    },
+    {
+     "n": 17,
+     "text": "Paragraph E"
+    },
+    {
+     "n": 18,
+     "text": "Paragraph F"
+    },
+    {
+     "n": 19,
+     "text": "Paragraph G"
+    }
+   ]
+  },
+  {
+   "from": 20,
+   "to": 22,
+   "kind": "letter",
+   "instruction": "Choose the correct letter A, B, C or D.",
+   "questions": [
+    {
+     "n": 20,
+     "text": "What advantage is there to learning Esperanto as one's first foreign language?",
+     "options": [
+      {
+       "v": "A",
+       "t": "Its pronunciation rules follow those of most European languages."
+      },
+      {
+       "v": "B",
+       "t": "There are no grammar rules to learn."
+      },
+      {
+       "v": "C",
+       "t": "It can make the learning of other foreign languages less complicated."
+      },
+      {
+       "v": "D",
+       "t": "Its verbs are not conjugated."
+      }
+     ]
+    },
+    {
+     "n": 21,
+     "text": "What do its critics say of Esperanto?",
+     "options": [
+      {
+       "v": "A",
+       "t": "It is only used in artificial situations."
+      },
+      {
+       "v": "B",
+       "t": "It requires emotional involvement."
+      },
+      {
+       "v": "C",
+       "t": "It cannot translate works of literature."
+      },
+      {
+       "v": "D",
+       "t": "It lacks the depth of expression."
+      }
+     ]
+    },
+    {
+     "n": 22,
+     "text": "How could Esperanto help on a global level?",
+     "options": [
+      {
+       "v": "A",
+       "t": "It would eliminate the need for conferences."
+      },
+      {
+       "v": "B",
+       "t": "More aid money would reach those who need it."
+      },
+      {
+       "v": "C",
+       "t": "The world population would be speaking only one language."
+      },
+      {
+       "v": "D",
+       "t": "More funds could be made available for learning foreign languages."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "from": 23,
+   "to": 26,
+   "kind": "ynng",
+   "instruction": "Do the following statements agree with the information given in Reading Passage 2? YES if the statement agrees with the information NO if the statement contradicts the information NOT GIVEN if there is no information on this",
+   "questions": [
+    {
+     "n": 23,
+     "text": "Supporters of Esperanto say it gives everyone an equal voice."
+    },
+    {
+     "n": 24,
+     "text": "Esperanto is the only artificially-constructed language."
+    },
+    {
+     "n": 25,
+     "text": "Esperanto can be learned as part of a self-study course."
+    },
+    {
+     "n": 26,
+     "text": "Esperanto can be used equally in formal and casual situations."
+    }
+   ]
+  }
+ ],
+ "passage": {
+  "title": "One Who Hopes",
+  "paras": [
+   {
+    "mark": "A",
+    "text": "Language lovers, just like music lovers, enjoy a variety. For the latter, there's Mozart, The Rolling Stones and Beyonce. For the former, there's English, French, Swahili, Urdu... the list is endless. But what about those poor overworked students who find learning difficult, confusing languages a drudge? Wouldn't it put a smile on their faces if there were just one simple, the easy-to-learn tongue that would cut their study time by years? Well, of course, it exists. It's called Esperanto, and it's been around for more than 120 years. Esperanto is the most widely spoken artificially constructed international language. The name derives from Doktoro Esperanto, the pseudonym under which L. L. Zamenhof first published his Unua Libro in 1887. The phrase itself means `one who hopes'. Zamenhof's goal was to create an easy and flexible language as a universal second language to promote peace and international understanding."
+   },
+   {
+    "mark": "B",
+    "text": "Zamenhof, after ten years of developing his brain-child from the late 1870s to the early 1880s, had the first Esperanto grammar published in Warsaw in July 1887. The number of speakers grew rapidly over the next few decades, at first primarily in the Russian Empire and Eastern Europe, then in Western Europe and the Americas, China, and Japan. In the early years, speakers of Esperanto kept in contact primarily through correspondence and periodicals, but since 1905 world congresses have been held on five continents every year except during the two World Wars. Latest estimates for the numbers of Esperanto speakers are around 2 million. Put in percentage terms, that's about 0.03% of the world's population - no staggering figure, comparatively speaking. One reason is that Esperanto has no official status in any country, but it is an optional subject on the curriculum of several state education systems. It is widely estimated that it can be learned in anywhere between a quarter to a twentieth of the time required for other languages."
+   },
+   {
+    "mark": "C",
+    "text": "As a constructed language, Esperanto is not genealogically related to any ethnic language. Whilst it is described as `a language lexically predominantly Romanic', the phonology, grammar, vocabulary, and semantics are based on the western Indo- European languages. For those of us who are not naturally predisposed to tucking languages under our belts, it is an easy language to learn. It has 5 vowels and 23 consonants. It has one simple way of conjugating all of its verbs. Words are often made from many other roots, making the number of words which one must memorise much smaller. The language is phonetic, and the rules of pronunciation are very simple so that everyone knows how to pronounce a written word and vice-versa, and word order follows a standard, logical pattern. Through prefixing and suffixing, Esperanto makes it easy to identify words as nouns, verbs, adjectives, adverbs, direct objects and so on, by means of easy-to-spot endings. All this makes for easy language learning. What's more, several research studies demonstrate that studying Esperanto before another foreign language speeds up and improves the learning of the other language. This is presumably because learning subsequent foreign languages is easier than learning one's first, while the use of a grammatically simple and culturally flexible language like Esperanto softens the blow of learning one's first foreign language. In one study, a group of European high school students studied Esperanto for one year, then French for three years, and ended up with a significantly better command of French than a control group who had studied French for all four years."
+   },
+   {
+    "mark": "D",
+    "text": "Needless to say, the language has its critics. Some point to the Eastern European features of the language as being harsh and difficult to pronounce and argue that Esperanto has an artificial feel to it, without the flow of a natural tongue, and that by nature of its artificiality, it is impossible to become emotionally involved with the language. Others cite its lack of cultural history, indigenous literature - \"no one has ever written a novel straight into Esperanto\" - together with its minimal vocabulary and its inability to express all the necessary philosophical, emotional and psychological concepts."
+   },
+   {
+    "mark": "E",
+    "text": "The champions of Esperanto - Esperantists - disagree. They claim that it is a language in which a great body of world literature has appeared in translation: in poetry, novels, literary journals, and, to rebut the accusation that it is not a `real' language, point out that it is frequently used at international meetings which draw hundreds and thousands of participants. Moreover, on an international scale, it is most useful - and fair - for neutral communication. That means that communication through Esperanto does not give advantages to the members of any particular people or culture, but provides an ethos of equality of rights, tolerance and true internationalism."
+   },
+   {
+    "mark": "F",
+    "text": "Esperantists further claim that Esperanto has the potential - was it universally taught for a year or two throughout the world - to empower ordinary people to communicate effectively worldwide on a scale that far exceeds that which is attainable today by only the most linguistically brilliant among us. It offers the opportunity to improve communication in business, diplomacy, scholarship and other fields so that those who speak many different native languages will be able to participate fluently in international conferences and chat comfortably with each other after the formal presentations are made. Nowadays that privilege is often restricted to native speakers of English and those who have special talents and opportunities for learning English as a foreign language."
+   },
+   {
+    "mark": "G",
+    "text": "What Esperanto does offer in concrete terms is the potential of saving billions of dollars which are now being spent on translators and interpreters, billions which would be freed up to serve the purposes of governments and organisations that spend so much of their resources to change words from one language into the words of others. Take, for example, the enormously costly conferences, meetings and documentation involved in the European Union parliamentary and administrative procedures - all funded, essentially, by taxpayers. And instead of the World Health Organisation, and all NGOs for that matter, devoting enormous sums to provide interpreters and translations, they would be able to devote those huge amounts of money to improve the health of stricken populations throughout the world."
+   }
+  ]
+ }
+}

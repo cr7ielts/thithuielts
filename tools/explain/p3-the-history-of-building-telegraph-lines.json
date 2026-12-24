@@ -1,0 +1,83 @@
+{
+ "id": "p3-the-history-of-building-telegraph-lines",
+ "q": {
+  "27": {
+   "ev": [
+    "each holding ends of 25 ft iron wires"
+   ],
+   "why": "Các tu sĩ cầm dây sắt để truyền tín hiệu điện → TRUE."
+  },
+  "28": {
+   "ev": [
+    "they all said `ow' at the same time, and that meant that you were sending the signal very quickly"
+   ],
+   "why": "Các tu sĩ bị điện giật cùng lúc, chứng tỏ có thể truyền tín hiệu đi xa → TRUE."
+  },
+  "29": {
+   "ev": [],
+   "why": "Bài không nói phải rút gọn tin nhắn trước khi gửi bằng mã Morse → NOT GIVEN."
+  },
+  "30": {
+   "ev": [],
+   "why": "Bài không nói Morse có nổi tiếng trước khi phát minh ra mã → NOT GIVEN."
+  },
+  "31": {
+   "ev": [
+    "There had to be telegraph repeater stations every few hundred miles to boost the signal and the staff obviously had to have a supply of water."
+   ],
+   "why": "Trạm tiếp sóng cần nguồn nước cho nhân viên → TRUE."
+  },
+  "32": {
+   "ev": [],
+   "why": "Đường dây xuyên lục địa ở Úc; bài không nhắc chính phủ Mỹ tài trợ → NOT GIVEN."
+  },
+  "33": {
+   "ev": [
+    "but that involved five wires and would have been expensive to construct"
+   ],
+   "why": "Hệ thống của Cooke và Wheatstone cần năm dây nên tốn kém → expensive (to construct)."
+  },
+  "34": {
+   "ev": [
+    "a rubber-like latex from a tropical tree on the Malay peninsula could do the trick"
+   ],
+   "why": "Dùng mủ giống cao su (gutta-percha) để cách điện → (rubber-like) latex."
+  },
+  "35": {
+   "ev": [
+    "it floated and had to be weighed down with a lead pipe"
+   ],
+   "why": "Cáp nổi nên phải buộc ống chì cho nặng → lead pipe."
+  },
+  "36": {
+   "ev": [
+    "took it home as a strange new form of seaweed"
+   ],
+   "why": "Ngư dân tưởng cáp là một loại rong biển → seaweed."
+  },
+  "37": {
+   "ev": [
+    "this enabled Queen Victoria to send a telegraph message to President Buchanan"
+   ],
+   "why": "Nữ hoàng Victoria gửi điện cho Tổng thống Buchanan → President Buchanan."
+  },
+  "38": {
+   "ev": [
+    "They needed horses and bullock carts and, for the parched interior, camels."
+   ],
+   "why": "Vùng nội địa khô cằn phải dùng lạc đà → camels."
+  },
+  "39": {
+   "ev": [
+    "In the north, tropical rains left the teams flooded."
+   ],
+   "why": "Ở phía bắc, mưa nhiệt đới làm ngập đội thi công → tropical rains."
+  },
+  "40": {
+   "ev": [
+    "it might take several hours for it to reach its destination on the other side of the globe"
+   ],
+   "why": "Tin nhắn mất vài giờ mới đến nơi → several hours."
+  }
+ }
+}

@@ -1,0 +1,225 @@
+{
+ "id": "p2-what-makes-us-happy",
+ "kind": "reading",
+ "groups": [
+  {
+   "from": 1,
+   "to": 3,
+   "kind": "letter",
+   "instruction": "Choose the correct letter A, B, C or D.",
+   "questions": [
+    {
+     "n": 1,
+     "text": "The main topic discussed in the text is:",
+     "options": [
+      {
+       "v": "A",
+       "t": "the danger of worrying about things beyond our control"
+      },
+      {
+       "v": "B",
+       "t": "the difficult task of identifying what makes us happy"
+      },
+      {
+       "v": "C",
+       "t": "key indicators of depression"
+      },
+      {
+       "v": "D",
+       "t": "activities which can make us happy"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "text": "A study of different types of twins suggests",
+     "options": [
+      {
+       "v": "A",
+       "t": "happiness is mostly a genetic trait."
+      },
+      {
+       "v": "B",
+       "t": "'happiness' and 'personality' are not related."
+      },
+      {
+       "v": "C",
+       "t": "identical twins are more emotional than non-identical twins."
+      },
+      {
+       "v": "D",
+       "t": "scientists are not happy people."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "text": "According to the text, a steady rise in income",
+     "options": [
+      {
+       "v": "A",
+       "t": "increases anyone's level of happiness."
+      },
+      {
+       "v": "B",
+       "t": "creates a steady decline in happiness."
+      },
+      {
+       "v": "C",
+       "t": "happens frequently in Western cultures."
+      },
+      {
+       "v": "D",
+       "t": "does not necessarily lead to greater happiness."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "from": 4,
+   "to": 6,
+   "kind": "gap",
+   "instruction": "Complete the sentences below. Choose NO MORE THAN TO WORDS from the passage for each answer",
+   "questions": [
+    {
+     "n": 4,
+     "text": "Observation of lottery winners suggests that there is no relationship between happiness and ____"
+    },
+    {
+     "n": 5,
+     "text": "When we compare ourselves to others we discover that the concept of 'wealth' is ____"
+    },
+    {
+     "n": 6,
+     "text": "The types of purchases which are most likely to provide us with happiness are those purchased for ____"
+    }
+   ]
+  },
+  {
+   "from": 7,
+   "to": 9,
+   "kind": "ynng",
+   "instruction": "Do the following statements agree with the information given in Reading Passage 1? YES if the statement agrees with the claims of the writer NO if the statement contradicts the claims of the writer NOT GIVEN if it is impossible to say what the writer thinks about this",
+   "questions": [
+    {
+     "n": 7,
+     "text": "We are all unwilling participants in events beyond our control."
+    },
+    {
+     "n": 8,
+     "text": "A crucial determiner of happiness is starting each day by writing a 'to-do' list."
+    },
+    {
+     "n": 9,
+     "text": "'Happiness' has a strong relationship with our actions and attitudes."
+    }
+   ]
+  },
+  {
+   "from": 10,
+   "to": 13,
+   "kind": "letter",
+   "instruction": "Complete the summary using the list of words, A-I, below.",
+   "bank": [
+    {
+     "v": "A",
+     "t": "lifestyle"
+    },
+    {
+     "v": "B",
+     "t": "important"
+    },
+    {
+     "v": "C",
+     "t": "by-product"
+    },
+    {
+     "v": "D",
+     "t": "related"
+    },
+    {
+     "v": "E",
+     "t": "independent"
+    },
+    {
+     "v": "F",
+     "t": "relevant"
+    },
+    {
+     "v": "G",
+     "t": "scientific"
+    },
+    {
+     "v": "H",
+     "t": "selfish"
+    },
+    {
+     "v": "I",
+     "t": "exclusive"
+    }
+   ],
+   "notes": [
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "In this article, the author gives usa discussion of 'happiness' from a {{10}}"
+    },
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "perspective. The investigation into the influence of money on happiness suggests that the two are not {{11}} We should be able to say 'no' to other people, but this doesn't require us to be {{12}} The author concludes that happiness is the {{13}} of activity focused on making others happy."
+    }
+   ]
+  }
+ ],
+ "passage": {
+  "title": "What Makes Us Happy?",
+  "paras": [
+   {
+    "mark": "",
+    "text": "Do you seriously want to be happy? Of course, you do! But what does it take to be happy? Many psychologists are now using scientific methods to try to understand the nature and origins of happiness. Their results may surprise you."
+   },
+   {
+    "mark": "",
+    "text": "Surprisingly, happiness has been shown to be a constitutional trait. The study of different types of twins; identical and non-identical, has enabled scientists to calculate that 50-60% of self-identified happiness - and what other sort is there? - is down to genes. Of course, there is no one specific gene that determines happiness, but a great many and they tend to overlap with the genes that determine personality. People who are emotionally stable, sociable and conscientious, tend to be happier according to the research."
+   },
+   {
+    "mark": "",
+    "text": "Now, many people believe that money makes us happy. However, there is no clear relationship between wealth and happiness. Once out of poverty, increases in wealth do not automatically turn into relative increases in happiness. For example, winning the lottery may give a rush of joy and excitement but does not ensure long-term contentment. In fact, studies have shown that lottery winners take less pleasure in everyday events following their win. It seems that they soon get habituated to their money, while at the same time they have distanced themselves from their former lives and identities by leaving jobs, friends and lifestyle."
+   },
+   {
+    "mark": "",
+    "text": "Nor does a steady increase in income make for greater happiness. The more we have, the more we seem to want, so we are always stuck at the same level of satisfaction/dissatisfaction. The perception of wealth is a relative thing: we are discontented when those who we compare ourselves with are better off than ourselves. This goes some way to explain why, in most Western countries, average incomes have increased considerably but without any increase in the average levels of happiness."
+   },
+   {
+    "mark": "",
+    "text": "If wealth does not bring happiness, what about spending it? There is no doubt that shopping gives us a short-lived burst of pleasure - but very little more than that. The only type of shopping that might provide longer-term happiness is when we buy things for other people."
+   },
+   {
+    "mark": "",
+    "text": "Nor does happiness does not come in liquid or tablet form. A couple of drinks at a party may lighten our mood and be good for us medically and mentally, but alcohol abuse destroys our body, mind and relationships. Similarly, drugs like cocaine and ecstasy give brief bursts of joy but there is a massive price to be paid when the high is over."
+   },
+   {
+    "mark": "",
+    "text": "So, what can we do to improve our sense of well-being? First, we need to realise that we are not passive victims of external events. We can and should take control of our life to make it rewarding and satisfying. We should adopt a positive attitude, and overcome feelings of worthlessness and build our own self-confidence and self-esteem."
+   },
+   {
+    "mark": "",
+    "text": "We should try to reduce the burden of unnecessary worry. If there is something that can be done about a problem we are worrying about then we should do it, and stop worrying. And of course, there is no point in worrying about things we can't change. A sense of humour is good protection against adversity and a strong antidote to depression. One of the key symptoms of depression is the loss of the ability to laugh."
+   },
+   {
+    "mark": "",
+    "text": "A key feature of happy and contented people is that they have a sense of meaning and purpose in life. Rather than just drifting through life, they have a clear set of values and goals that they are trying to achieve. This could be associated with faith, humanitarianism and family values, artistic or scientific aspirations and career ambitions. All these things provide a sense of identity as well as something to work towards or look forward to."
+   },
+   {
+    "mark": "",
+    "text": "Happiness is a positive by-product of keeping active. But not just being busy, we need to be doing things that raise self-esteem and bring us satisfaction; controlling our own schedule and prioritising activities that satisfy our own needs. And saying 'no' to other people if necessary. Of course, this doesn't mean we have to be selfish. Being active members of the community or volunteering for a charity or helping your family can all create happiness - particularly for older people."
+   },
+   {
+    "mark": "",
+    "text": "So, should we actively pursue happiness? Curiously, the happiest people seem to be those who do not actively see it - indeed the `pursuit of happiness' may be counterproductive. To a large extent, happiness emerges as a by-product of who we are and what we do. Conversely, people who focus on making others happy usually make themselves happy in the process."
+   }
+  ]
+ }
+}

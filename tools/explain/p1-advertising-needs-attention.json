@@ -1,0 +1,79 @@
+{
+ "id": "p1-advertising-needs-attention",
+ "q": {
+  "1": {
+   "ev": [
+    "This simple feature means shoppers are drawn to this bottle over the others on the shelf and cannot resist picking it up"
+   ],
+   "why": "Raymond nói chai Chillz trông như tạc từ băng nên người mua bị thu hút, không cưỡng lại được → hấp dẫn chứ không phải 'unattractive' → FALSE."
+  },
+  "2": {
+   "ev": [],
+   "why": "Bài có nhắc TV và Internet nhưng không so sánh lượng quảng cáo người tiêu dùng tiếp xúc qua hai kênh này → NOT GIVEN."
+  },
+  "3": {
+   "ev": [
+    "conventional advertising has ceased to work"
+   ],
+   "why": "Jamie Rayner: quảng cáo truyền thống đã hết tác dụng → người ta không còn bị ảnh hưởng bởi quảng cáo truyền thống → TRUE."
+  },
+  "4": {
+   "ev": [
+    "Nine out of ten new products meet an early death, says Jamie Rayner"
+   ],
+   "why": "Rayner nói 9/10 sản phẩm mới 'chết sớm' và lý do đơn giản là quảng cáo truyền thống không còn hiệu quả → TRUE."
+  },
+  "5": {
+   "ev": [
+    "deliver your message in a straightforward manner and do so slowly, gently and concisely"
+   ],
+   "why": "Raymond phản đối việc nhồi thông tin phức tạp, khuyên truyền tải thông điệp thẳng thắn, ngắn gọn → quảng cáo nên đơn giản hơn → TRUE."
+  },
+  "6": {
+   "ev": [],
+   "why": "Bài nói hình ảnh/thương hiệu gây xao nhãng khi làm việc trí óc khiến người ta ghét thương hiệu, nhưng không so sánh thương hiệu lạ và quen → NOT GIVEN."
+  },
+  "7": {
+   "ev": [
+    "This contradicts the more-exposure-the-better rule most of the industry follows"
+   ],
+   "why": "Raymond phát hiện việc quảng cáo càng nhiều kênh càng tốt không có lợi, thậm chí phản tác dụng → FALSE."
+  },
+  "8": {
+   "ev": [
+    "Rayner and his colleagues have measured how consumers--particularly regular commuters--react to advertising"
+   ],
+   "why": "Nghiên cứu của Rayner tập trung vào những người đi làm hằng ngày → (regular) commuters."
+  },
+  "9": {
+   "ev": [
+    "Her move from research in visual processing into consumer psychology began in the early 1990s"
+   ],
+   "why": "Trước khi chuyển sang tâm lý tiêu dùng, Raymond nghiên cứu xử lý thị giác → visual processing."
+  },
+  "10": {
+   "ev": [
+    "viewers often register the main image but fail to pick up on the secondary images"
+   ],
+   "why": "Với quảng cáo trên tạp chí, người xem nhận ra hình chính nhưng bỏ lỡ các hình phụ → secondary images."
+  },
+  "11": {
+   "ev": [
+    "companies are hugely interested in the emotional value of their brands as they want their products to make us feel good"
+   ],
+   "why": "Các công ty muốn thương hiệu có giá trị cảm xúc để sản phẩm khiến ta thấy dễ chịu → emotional value."
+  },
+  "12": {
+   "ev": [
+    "are watching a film with intrusive product placement, it is probable you will come to dislike the brand"
+   ],
+   "why": "Khi xem phim có quảng cáo sản phẩm chen ngang lộ liễu, người xem có thể ghét thương hiệu → intrusive product placement."
+  },
+  "13": {
+   "ev": [
+    "the holiday season when advertisers are madly competing to grab people's attention"
+   ],
+   "why": "Mùa lễ hội là lúc các nhà quảng cáo cạnh tranh điên cuồng nhất → (the) holiday season."
+  }
+ }
+}

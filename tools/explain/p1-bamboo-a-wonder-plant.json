@@ -1,0 +1,83 @@
+{
+ "id": "p1-bamboo-a-wonder-plant",
+ "q": {
+  "1": {
+   "ev": [
+    "Of these, only 38 `priority species' identified for their commercial value have been the subject of any real scientific research"
+   ],
+   "why": "Section B: trong ~1.200 loài tre thân gỗ chỉ 38 loài được nghiên cứu thật sự → nghiên cứu hiện có còn rất hạn chế → B."
+  },
+  "2": {
+   "ev": [
+    "\"Some plants are threatened because they can't survive in the habitat - they aren't strong enough or there aren't enough of them, perhaps. But bamboo can take care of itself"
+   ],
+   "why": "Section E: Ray Townsend so sánh tre với những loài cây khác (cây khác yếu, tre tự sống được) → E."
+  },
+  "3": {
+   "ev": [
+    "Modern processing techniques mean that it can be used in a variety of ways, for example, as flooring and laminates."
+   ],
+   "why": "Section D nói về giá trị kinh tế: sàn, ván ép, giấy, buôn bán 4,5 tỉ USD/năm → ứng dụng thương mại → D."
+  },
+  "4": {
+   "ev": [
+    "For the 650 or so that remain in the wild, it's a vital food source."
+   ],
+   "why": "Section A: khỉ đột núi ở Trung Phi ăn tre (tới 90% khẩu phần), thiếu tre thì khó sống → A. (File đáp án gốc ghi D là nhầm; web đã sửa thành A.)"
+  },
+  "5": {
+   "ev": [
+    "large areas of bamboo forest have been cleared to make way for farms and commercial plantations"
+   ],
+   "why": "Section A: con người phá nhiều diện tích rừng tre để làm trang trại, đồn điền → A."
+  },
+  "6": {
+   "ev": [
+    "only now are they getting a handle on how to go about it systematically"
+   ],
+   "why": "Section B: Kapos nói giới khoa học chỉ mới tìm ra cách nghiên cứu (đánh giá bảo tồn) tre một cách có hệ thống → B."
+  },
+  "7": {
+   "ev": [
+    "Patchiness helps to preserve diversity because certain plant species do better during the early stages of regeneration when there are gaps in the canopy."
+   ],
+   "why": "Section C: tre ra hoa, chết hàng loạt, cháy tạo khoảng trống trong rừng, giúp nhiều loài cây khác phát triển → C."
+  },
+  "8": {
+   "ev": [
+    "Without it, says Ian Redmond, chairman of the Ape Alliance, their chances of survival would be reduced significantly."
+   ],
+   "why": "Ian Redmond: thiếu tre, khỉ đột khó sống sót → phá tre gây nguy hiểm cho động vật hoang dã → A."
+  },
+  "9": {
+   "ev": [
+    "\"People have only started looking hard at this during the past 10-15 years"
+   ],
+   "why": "Valerie Kapos: con người mới bắt đầu nghiên cứu nghiêm túc 10–15 năm nay, hiểu biết về tre còn rất hạn chế → B."
+  },
+  "10": {
+   "ev": [
+    "\"In a lot of places, the people who live with bamboo don't perceive it as being endangered in any way,\" says Kapos."
+   ],
+   "why": "Kapos nói người sống cạnh tre không cho rằng tre đang bị đe doạ → B."
+  },
+  "11": {
+   "ev": [
+    "\"In this way, it contributes substantially to poverty alleviation and wealth creation.\""
+   ],
+   "why": "Chris Stapleton: tre dễ trồng, chế biến không cần máy đắt tiền, giúp xoá nghèo và tạo của cải → tiềm năng kinh tế lớn → D."
+  },
+  "12": {
+   "ev": [
+    "Its extensive rhizome systems, which tie in the top layers of the soil, are crucial in preventing soil erosion."
+   ],
+   "why": "Hệ rễ (rhizome) giữ lớp đất mặt, ngăn xói mòn đất → soil erosion."
+  },
+  "13": {
+   "ev": [
+    "One of the fastest growing bamboo products is paper"
+   ],
+   "why": "'fastest growing bamboo products' = sản phẩm đang mở rộng thị trường nhanh nhất → paper."
+  }
+ }
+}

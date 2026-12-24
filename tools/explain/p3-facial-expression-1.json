@@ -1,0 +1,83 @@
+{
+ "id": "p3-facial-expression-1",
+ "q": {
+  "28": {
+   "ev": [
+    "both fear and surprise were constantly misidentified"
+   ],
+   "why": "Sợ hãi và ngạc nhiên liên tục bị nhận nhầm → misidentified."
+  },
+  "29": {
+   "ev": [
+    "certain facial expressions correspond to particular emotions"
+   ],
+   "why": "Một số biểu cảm tương ứng với cảm xúc nhất định → emotions."
+  },
+  "30": {
+   "ev": [
+    "regardless of cultural background"
+   ],
+   "why": "Bất kể nền tảng văn hoá → cultural background."
+  },
+  "31": {
+   "ev": [
+    "regardless of whether or not the culture has been isolated or exposed to the mainstream"
+   ],
+   "why": "Dù nền văn hoá biệt lập → isolated."
+  },
+  "32": {
+   "ev": [
+    "regardless of whether or not the culture has been isolated or exposed to the mainstream"
+   ],
+   "why": "Hay tiếp xúc với dòng chính → exposed."
+  },
+  "33": {
+   "ev": [
+    "Others, however, are difficult to interpret even in familiar individuals."
+   ],
+   "why": "Đoạn C: khó đọc đúng ý nghĩa của biểu cảm (ghê tởm và sợ hãi dễ nhầm) → C."
+  },
+  "34": {
+   "ev": [
+    "Facial expressions and their significance in the perceiver can, to some extent, vary between cultures"
+   ],
+   "why": "Đoạn A lần đầu nhắc vai trò của văn hoá với biểu cảm → A."
+  },
+  "35": {
+   "ev": [
+    "He supports his data with statistics on the relation between the blink rates of presidential candidates and their success in their races."
+   ],
+   "why": "Đoạn D: số liệu về tốc độ chớp mắt và kết quả bầu cử → D."
+  },
+  "36": {
+   "ev": [
+    "(not that none of these emotions has a definitive social component, such as shame, pride, or schadenfreude)"
+   ],
+   "why": "Đoạn H bàn về yếu tố xã hội của một số biểu cảm (khinh miệt) → H."
+  },
+  "37": {
+   "ev": [
+    "Blink rate can reveal how nervous or at ease a person maybe."
+   ],
+   "why": "Đoạn D: tốc độ chớp mắt phản ánh mức độ lo lắng → D."
+  },
+  "38": {
+   "ev": [
+    "However, because expressions are closely tied to emotion, they are more often involuntary."
+   ],
+   "why": "Đoạn B: mối liên hệ chặt giữa cảm xúc và biểu cảm → B."
+  },
+  "39": {
+   "ev": [
+    "The study concluded that certain facial expressions correspond to particular emotions"
+   ],
+   "why": "Theo Ekman, biểu cảm và trạng thái tinh thần có liên hệ → B."
+  },
+  "40": {
+   "ev": [
+    "This may suggest that the facial expressions are largely related to the mind and each parts on the face can express specific emotion."
+   ],
+   "why": "Mỗi vùng trên mặt thể hiện một cảm xúc nhất định → D. C sai vì Ekman cho rằng biểu cảm phổ quát, không phụ thuộc văn hoá."
+  }
+ }
+}

@@ -1,0 +1,160 @@
+{
+ "id": "cambridge-ielts-21-test-1-s2",
+ "kind": "section",
+ "groups": [
+  {
+   "from": 11,
+   "to": 16,
+   "kind": "letter",
+   "instruction": "Working as a makeup trainee",
+   "questions": [
+    {
+     "n": 11,
+     "text": "What should trainees always expect to get when working on low budget short films?",
+     "options": [
+      {
+       "v": "A",
+       "t": "travel expenses"
+      },
+      {
+       "v": "B",
+       "t": "a minimum wage"
+      },
+      {
+       "v": "C",
+       "t": "meals"
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "text": "According to the speaker, on big budget films trainees may get experience of",
+     "options": [
+      {
+       "v": "A",
+       "t": "makeup for special effects."
+      },
+      {
+       "v": "B",
+       "t": "working with different ethnicities."
+      },
+      {
+       "v": "C",
+       "t": "creating a variety of hair styles."
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "text": "The speaker says a problem for makeup artists is",
+     "options": [
+      {
+       "v": "A",
+       "t": "dealing with difficult directors."
+      },
+      {
+       "v": "B",
+       "t": "being shouted at by their supervisor."
+      },
+      {
+       "v": "C",
+       "t": "waiting around for hours doing nothing."
+      }
+     ]
+    },
+    {
+     "n": 14,
+     "text": "How did the speaker feel when she met famous actors for the first time?",
+     "options": [
+      {
+       "v": "A",
+       "t": "very shy"
+      },
+      {
+       "v": "B",
+       "t": "very proud"
+      },
+      {
+       "v": "C",
+       "t": "very disappointed"
+      }
+     ]
+    },
+    {
+     "n": 15,
+     "text": "What advice does the speaker give about makeup kits?",
+     "options": [
+      {
+       "v": "A",
+       "t": "Always carry a basic kit with you."
+      },
+      {
+       "v": "B",
+       "t": "Only buy the best products for a makeup kit."
+      },
+      {
+       "v": "C",
+       "t": "Ask other makeup artists to check your kit."
+      }
+     ]
+    },
+    {
+     "n": 16,
+     "text": "What advice does the speaker give about creating a portfolio?",
+     "options": [
+      {
+       "v": "A",
+       "t": "Keep print and digital photos."
+      },
+      {
+       "v": "B",
+       "t": "Only include a small selection of photos."
+      },
+      {
+       "v": "C",
+       "t": "Get permission to use photos."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "from": 17,
+   "to": 20,
+   "kind": "letter",
+   "instruction": "What ability is required for each of the following duties? Write the correct letter, A, B, or C, next to Questions 17-20.",
+   "bank": [
+    {
+     "v": "A",
+     "t": "being well-organised"
+    },
+    {
+     "v": "B",
+     "t": "being flexible"
+    },
+    {
+     "v": "C",
+     "t": "working quickly"
+    }
+   ],
+   "questions": [
+    {
+     "n": 17,
+     "text": "Prepping an actor"
+    },
+    {
+     "n": 18,
+     "text": "Continuity"
+    },
+    {
+     "n": 19,
+     "text": "General"
+    },
+    {
+     "n": 20,
+     "text": "Applying makeup"
+    }
+   ]
+  }
+ ]
+}

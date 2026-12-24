@@ -1,0 +1,83 @@
+{
+ "id": "p1-the-extraordinary-watkin-tench",
+ "q": {
+  "1": {
+   "ev": [
+    "Apart from his years in Australia, people knew little about his life back in Britain."
+   ],
+   "why": "Người ta biết rất ít về cuộc sống của Tench ở Anh → FALSE."
+  },
+  "2": {
+   "ev": [
+    "Tench described landscape of different places"
+   ],
+   "why": "Tench mô tả (bằng nhật ký) phong cảnh, bài không nói ông vẽ tranh → NOT GIVEN."
+  },
+  "3": {
+   "ev": [
+    "He showed humanity towards the convicted workers. He didn't want to treat them as common criminals"
+   ],
+   "why": "Tench đối xử nhân đạo với tù nhân, khác những người cai quản khác → TRUE."
+  },
+  "4": {
+   "ev": [
+    "When they first arrived, Tench was fearful and contemptuous towards the Aboriginals"
+   ],
+   "why": "Lúc đầu ông sợ và khinh thổ dân, về sau thành bạn thân → quan điểm có thay đổi → FALSE."
+  },
+  "5": {
+   "ev": [
+    "In these new lands, he met an old Aboriginal."
+   ],
+   "why": "Bài chỉ nói ông gặp một cụ già thổ dân, không nói được tặng thức ăn → NOT GIVEN."
+  },
+  "6": {
+   "ev": [
+    "The convicts were notoriously ill-informed about"
+   ],
+   "why": "Tù nhân nổi tiếng là hiểu biết rất kém về địa lý Úc (tưởng đi bộ tới Trung Quốc được) → FALSE."
+  },
+  "7": {
+   "ev": [
+    "His diaries from his travels to Australia are written in excellent English"
+   ],
+   "why": "Nhật ký (his diaries) viết bằng tiếng Anh xuất sắc chứng tỏ ông được học hành tốt."
+  },
+  "8": {
+   "ev": [
+    "he signed a three years' service to the First Fleet"
+   ],
+   "why": "Ông ký hợp đồng ba năm (three years)."
+  },
+  "9": {
+   "ev": [
+    "he released the convicts' chains which were used to control them during the voyage"
+   ],
+   "why": "Xiềng xích (chains) được dùng để khống chế tù nhân."
+  },
+  "10": {
+   "ev": [
+    "he was unable to follow the order given by the Governor Philip to punish the ten Aboriginals"
+   ],
+   "why": "Thống đốc Philip ra lệnh trừng phạt thổ dân."
+  },
+  "11": {
+   "ev": [
+    "The Hawkesbury River was named by Governor Philip in June 1789."
+   ],
+   "why": "Sông Hawkesbury được đặt tên vào tháng 6/1789."
+  },
+  "12": {
+   "ev": [
+    "the attempt by twenty absconders to walk from Sydney to China in 1791"
+   ],
+   "why": "Tù vượt ngục định đi bộ tới Trung Quốc (China)."
+  },
+  "13": {
+   "ev": [
+    "This second location was strange and unfamiliar"
+   ],
+   "why": "Nơi thứ hai là Port Jackson (Sydney Cove) xa lạ, khác với Botany Bay nơi ông đã kết bạn với thổ dân → Port Jackson. (File đáp án gốc ghi Botany Bay; web đã sửa.)"
+  }
+ }
+}

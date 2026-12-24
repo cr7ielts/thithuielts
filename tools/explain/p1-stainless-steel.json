@@ -1,0 +1,85 @@
+{
+ "id": "p1-stainless-steel",
+ "q": {
+  "1": {
+   "ev": [
+    "18 refers to the percentage of chromium in the stainless steel, and 10 to its nickel content"
+   ],
+   "why": "'18/10' nghĩa là 18% crôm và 10% niken → C."
+  },
+  "2": {
+   "ev": [
+    "because it can easily be sterilised, and it remains relatively bacteria-free"
+   ],
+   "why": "Bệnh viện dùng thép không gỉ vì dễ khử trùng, tức dễ làm sạch → A."
+  },
+  "3": {
+   "ev": [
+    "As a decorative element, stainless steel has been incorporated into skyscrapers"
+   ],
+   "why": "Thép không gỉ được dùng làm yếu tố trang trí cho các toà nhà nổi tiếng → vì vẻ đẹp → B."
+  },
+  "4": {
+   "ev": [
+    "Austenitic stainless steel was patented by German engineers in 1912"
+   ],
+   "why": "Loại đầu tiên được cấp bằng sáng chế ở Đức năm 1912 → B."
+  },
+  "5": {
+   "ev": [
+    "where there is very little oxygen or a great amount of salt, the alloy will, indeed, stain"
+   ],
+   "why": "Thép không gỉ vẫn có thể bị ố khi thiếu oxy hoặc nhiều muối → FALSE."
+  },
+  "6": {
+   "ev": [
+    "Because iron oxide molecules are larger than those of iron alone, they wear down the steel"
+   ],
+   "why": "Phân tử oxit sắt lớn hơn phân tử sắt nên làm thép bong tróc → TRUE."
+  },
+  "7": {
+   "ev": [
+    "a process known as passivation, which also occurs with aluminium, titanium, and zinc"
+   ],
+   "why": "Quá trình thụ động hoá cũng xảy ra với nhôm, titan, kẽm → không chỉ có ở thép không gỉ → FALSE."
+  },
+  "8": {
+   "ev": [
+    "Austenitic stainless steel, comprising 70% of global production"
+   ],
+   "why": "Thép Austenitic chiếm 70% sản lượng toàn cầu → TRUE."
+  },
+  "9": {
+   "ev": [],
+   "why": "Bài không nói thép Martensitic chủ yếu được sản xuất ở Trung Quốc → NOT GIVEN."
+  },
+  "10": {
+   "ev": [],
+   "why": "Bài nói thép không gỉ tái chế được hoàn toàn, nhưng không nói việc tái chế diễn ra ở nhiều nước → NOT GIVEN."
+  },
+  "11": {
+   "ev": [
+    "the average stainless steel object comprises around 60% of recycled material"
+   ],
+   "why": "Khoảng 60% là vật liệu tái chế, gần bằng hai phần ba → TRUE."
+  },
+  "12": {
+   "ev": [
+    "the object is heated to just below the melting point, so the binder evaporates"
+   ],
+   "why": "Vật được nung tới ngay dưới điểm nóng chảy → melting point."
+  },
+  "13": {
+   "ev": [
+    "Next, the porous object is placed in a furnace so that molten bronze can replace the binder."
+   ],
+   "why": "Vật được đặt vào lò nung để đồng nóng chảy thay thế chất kết dính → furnace."
+  },
+  "14": {
+   "ev": [
+    "To finish, the object is blasted with tiny beads that smooth the surface."
+   ],
+   "why": "Cuối cùng phun những hạt nhỏ để làm nhẵn bề mặt → tiny beads."
+  }
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "id": "p3-the-globemakers-the-curious-story-of-an-ancient-craft",
+ "q": {
+  "27": {
+   "ev": [
+    "What seemed simple enough to start with triggered an almost obsessive, decade-long journey, marked by a series of obstacles that would have deterred anyone less determined."
+   ],
+   "why": "Tóm tắt: kế hoạch tặng bố quả địa cầu hóa ra là một ___ bất ngờ. Bài: việc tưởng đơn giản lại thành hành trình mười năm đầy trở ngại → G (challenging task)."
+  },
+  "28": {
+   "ev": [
+    "marked by a series of obstacles that would have deterred anyone less determined"
+   ],
+   "why": "Tóm tắt: anh phải vượt qua ___. Bài: 'a series of obstacles' (hàng loạt trở ngại) → J (numerous problems)."
+  },
+  "29": {
+   "ev": [
+    "obtaining such a globe was not simply a matter of a quick online order"
+   ],
+   "why": "Tóm tắt: anh sớm nhận ra không thể chỉ ___ đơn giản. Bài: không phải cứ đặt hàng trên mạng (online order) là xong → I (internet purchase)."
+  },
+  "30": {
+   "ev": [
+    "Bellerby came across shoddy commercial versions designed for school classrooms"
+   ],
+   "why": "Tóm tắt: có một số ___ vốn dành cho ___ (câu 31). Bài: những bản thương mại kém chất lượng (shoddy) → C (inferior makes)."
+  },
+  "31": {
+   "ev": [
+    "Bellerby came across shoddy commercial versions designed for school classrooms"
+   ],
+   "why": "Tóm tắt: những bản đó vốn dành cho ___. Bài: thiết kế cho lớp học ở trường (school classrooms) → dùng cho giáo dục → A (educational use)."
+  },
+  "32": {
+   "ev": [
+    "Even his trips to Morocco and India, where surely the knowledge of artisan cartographers* had been preserved, drew a blank."
+   ],
+   "why": "Tóm tắt: anh tới những nơi người ta có thể còn giữ ___. Bài: tới Morocco và Ấn Độ, nơi kiến thức của thợ làm bản đồ thủ công có lẽ còn được giữ, nhưng không có kết quả → E (necessary skills)."
+  },
+  "33": {
+   "ev": [
+    "After all, contrary to stubbornly held popular views of our ancestors' geographical ignorance, we have known that the world is spherical since at least the 6th century BCE."
+   ],
+   "why": "Câu hỏi: quan niệm ngày nay rằng người xưa biết rất ít về địa lý là đúng. Bài: trái với quan niệm phổ biến đó, ta đã biết Trái Đất hình cầu từ ít nhất thế kỷ 6 TCN → NO."
+  },
+  "34": {
+   "ev": [
+    "The ancient Greek philosopher Plato in his work Phaedo likened it to a leather ball"
+   ],
+   "why": "Bài chỉ nói Plato ví Trái Đất như quả bóng da; không nói ông bị chỉ trích vì điều đó → NOT GIVEN."
+  },
+  "35": {
+   "ev": [
+    "the accolade of producing the first recorded globe goes to the ancient Greek philosopher Crates of Mallus, who is said to have made one in around 150 BCE"
+   ],
+   "why": "Bài chỉ nói Crates of Mallus làm quả địa cầu đầu tiên được ghi nhận; không nói nó thể hiện chính xác thế giới thời đó hay không → NOT GIVEN."
+  },
+  "36": {
+   "ev": [
+    "Surely, Bellerby reasoned, a good-quality globe wouldn't be difficult to find."
+   ],
+   "why": "Câu hỏi: Bellerby nghĩ sẽ dễ tìm được quả địa cầu tốt. Bài: anh nghĩ 'a good-quality globe wouldn't be difficult to find' → YES."
+  },
+  "37": {
+   "ev": [
+    "Right at the end of the process, he learnt that the paper had stretched slightly and so the final one overlapped the first by a centimetre"
+   ],
+   "why": "Khi dán các múi bản đồ, tới cuối anh mới phát hiện giấy bị giãn nên múi cuối chồng lên múi đầu 1 cm → anh nhận ra một vấn đề không lường trước → B."
+  },
+  "38": {
+   "ev": [
+    "Bellerby clearly found a kindred spirit in Martin Behaim",
+    "Something of Bellerby's unflinching ambition is reflected in the even more heroic efforts of the Italian cartographer Vincenzo Coronelli"
+   ],
+   "why": "Người viết nhắc Behaim là người 'cùng chí hướng' (kindred spirit) với Bellerby, và tham vọng của Bellerby phản chiếu trong nỗ lực của Coronelli → Bellerby có điểm chung với từng người → C."
+  },
+  "39": {
+   "ev": [
+    "Although a celebration of the revival of an ancient craft, Bellerby's book is also a lament for the fading away of centuries-old traditions."
+   ],
+   "why": "Đoạn này: cuốn sách cũng là lời tiếc nuối (lament) cho những truyền thống hàng trăm năm đang mai một; nhiều thợ thủ công anh tìm được nay đã nghỉ hưu hoặc qua đời → anh tiếc vì nhiều kỹ năng làm địa cầu bị mất → D."
+  },
+  "40": {
+   "ev": [
+    "is hardly a blueprint for commercial success"
+   ],
+   "why": "Đoạn cuối: cuốn sách 'hardly a blueprint for commercial success' – không phải bản hướng dẫn để kinh doanh thành công → không chỉ cách lập công ty sinh lời → A."
+  }
+ }
+}

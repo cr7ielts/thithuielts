@@ -56,6 +56,7 @@ FIXES = {
     'p3-who-looks-after-the-children-in-todays-britain': ({}, {38: 'empathetic / empathic'}),
     'p2-what-is-an-unfair-advantage-in-sport': ({}, {23: 'spirit', 24: 'drag'}),  # key ghi chữ cái cho câu điền từ
     'p1-the-history-of-colours-and-the-meanings-people-have-given-th': ({}, {7: 'caves'}),  # key ghi nhầm tiêu đề
+    'p1-the-importance-of-business-cards': ({}, {1: 'TRUE'}),  # bài đọc: thẻ của trẻ mẫu giáo "is now prohibited by some of these institutions"
 }
 
 

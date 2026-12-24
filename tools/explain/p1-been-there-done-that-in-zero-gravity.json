@@ -1,0 +1,81 @@
+{
+ "id": "p1-been-there-done-that-in-zero-gravity",
+ "q": {
+  "1": {
+   "ev": [
+    "Currently, there are at least four big American and two British companies involved in the new space race"
+   ],
+   "why": "Đoạn B giới thiệu 4 công ty Mỹ + 2 công ty Anh = sáu công ty lớn → ii (The big six)."
+  },
+  "2": {
+   "ev": [
+    "He believes the future of humanity lies in its ability to colonise other planets."
+   ],
+   "why": "Đoạn C: Musk theo đuổi lý tưởng đưa loài người lên hành tinh khác, đồng thời làm được việc rất nhanh và rẻ → vii (An idealist and a realist)."
+  },
+  "3": {
+   "ev": [
+    "All of this means spacecraft can be produced at a fraction of the cost of competitors while maintaining the same high safety standards."
+   ],
+   "why": "Đoạn D: Musk thấy chi phí tên lửa của các cơ quan nhà nước là phí phạm, cách làm của ông 'đơn giản' (động cơ rẻ, linh kiện tái dùng) → iv (It's not rocket science = không có gì phức tạp)."
+  },
+  "4": {
+   "ev": [
+    "For him, the new space race is not only about selling tickets for a mind-blowing ride, but also about securing the future of our species."
+   ],
+   "why": "Đoạn E so sánh Musk (định cư hành tinh khác) với các công ty khác (chỉ muốn kiếm lời) → i (To colonise or generate revenue?)."
+  },
+  "5": {
+   "ev": [
+    "Fares for suborbital trips will start at around $100,000."
+   ],
+   "why": "Giá vé của Armadillo khởi điểm khoảng 100.000 USD."
+  },
+  "6": {
+   "ev": [
+    "It may be able to make four daily suborbital flights but will carry only one passenger each time."
+   ],
+   "why": "Tàu Lynx chỉ chở một hành khách mỗi chuyến → Lynx."
+  },
+  "7": {
+   "ev": [
+    "The whole journey will last just a few minutes."
+   ],
+   "why": "Chuyến bay Virgin Galactic chỉ kéo dài 'a few' phút."
+  },
+  "8": {
+   "ev": [
+    "a 20-minute flight, several minutes of which will be spent in zero gravity"
+   ],
+   "why": "Trên Starchaser có 'several' phút ở trạng thái không trọng lực (weightlessness = zero gravity)."
+  },
+  "9": {
+   "ev": [
+    "Musk made his fortune creating PayPal, which eBay bought from him for $1.5 bn."
+   ],
+   "why": "Musk bán PayPal cho eBay rồi lập SpaceX → PayPal."
+  },
+  "10": {
+   "ev": [
+    "He believes the future of humanity lies in its ability to colonise other planets."
+   ],
+   "why": "Musk tin tương lai loài người là định cư hành tinh khác → ủng hộ nhiệt tình → TRUE."
+  },
+  "11": {
+   "ev": [],
+   "why": "Bài so sánh chi phí và thời gian phát triển, không so sánh tốc độ tên lửa → NOT GIVEN."
+  },
+  "12": {
+   "ev": [
+    "He believes this technological advance will occur within 20 years"
+   ],
+   "why": "Musk tin Falcon 9 chở người có thể tới sao Hoả trong vòng 20 năm → TRUE."
+  },
+  "13": {
+   "ev": [
+    "For other private companies, however, there is no urge to invest heavily in missions to distant planets."
+   ],
+   "why": "Các công ty tư nhân khác không muốn đầu tư vào chuyến đi tới hành tinh xa, chỉ muốn lợi nhuận → FALSE."
+  }
+ }
+}

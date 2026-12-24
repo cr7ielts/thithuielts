@@ -1,0 +1,81 @@
+{
+ "id": "p2-tv-addiction-1",
+ "q": {
+  "14": {
+   "ev": [],
+   "why": "Bài không so sánh mức độ nghiện TV giữa nam và nữ → NOT GIVEN."
+  },
+  "15": {
+   "ev": [
+    "After playing sports or engaging in hobbies, people report improvements in mood. After watching TV, people's moods are about the same or worse than before."
+   ],
+   "why": "Chơi thể thao làm tâm trạng tốt hơn, xem TV thì như cũ hoặc tệ hơn → FALSE."
+  },
+  "16": {
+   "ev": [
+    "Viewing begets more viewing which is the same as the experience of habit-forming drugs."
+   ],
+   "why": "Xem TV càng nhiều càng muốn xem, giống thuốc gây nghiện → TRUE."
+  },
+  "17": {
+   "ev": [
+    "the longer people sat in front of the set, the less satisfaction they said they derived from it"
+   ],
+   "why": "Xem càng lâu càng ít hài lòng → không tỉ lệ thuận → FALSE."
+  },
+  "18": {
+   "ev": [
+    "this guilt occurs much more among middle-class viewers than among less affluent ones"
+   ],
+   "why": "Cảm giác tội lỗi xuất hiện ở tầng lớp trung lưu nhiều hơn người nghèo → TRUE."
+  },
+  "19": {
+   "ev": [
+    "these stylistic tricks can indeed trigger involuntary responses"
+   ],
+   "why": "Reeves và Thorson: các đặc điểm hình thức (cắt cảnh, zoom, âm thanh đột ngột) kích thích phản ứng của người xem → F."
+  },
+  "20": {
+   "ev": [
+    "Dafna Lemish of Tel Aviv University has described babies at six to eight weeks attending to television."
+   ],
+   "why": "Lemish: trẻ 6–8 tuần tuổi đã chú ý đến TV → nhạy cảm với TV từ nhỏ → B."
+  },
+  "21": {
+   "ev": [
+    "The addicts said they used TV to distract themselves from unpleasant thoughts and to fill time."
+   ],
+   "why": "McIlwraith nghiên cứu những người tự nhận nghiện TV và các đặc điểm của họ, gồm việc ít tham gia hoạt động tập thể → G."
+  },
+  "22": {
+   "ev": [
+    "both adults and children in the town became less creative in problem solving, less able to persevere at tasks"
+   ],
+   "why": "Williams: khi có TV, người dân kém kiên trì với công việc → C."
+  },
+  "23": {
+   "ev": [
+    "The first three or four days for most persons were the worst"
+   ],
+   "why": "Charles Winick: những ngày đầu không có TV là khó khăn nhất → H."
+  },
+  "24": {
+   "ev": [
+    "fully half of their leisure time, and more than on any single activity save work and sleep"
+   ],
+   "why": "Người ở nước công nghiệp dành cho TV nhiều thời gian hơn mọi hoạt động giải trí khác → B."
+  },
+  "25": {
+   "ev": [
+    "heavy viewers report feeling significantly more anxious and less happy than light viewers do in unstructured situations, such as doing nothing, daydreaming or waiting in line"
+   ],
+   "why": "Người xem nhiều thấy bứt rứt, kém vui khi xếp hàng chờ đợi → dễ chán → D."
+  },
+  "26": {
+   "ev": [
+    "In experiments, families have volunteered or been paid to stop viewing"
+   ],
+   "why": "Có gia đình tình nguyện, có gia đình được trả tiền → không phải ai cũng tham gia miễn phí → A."
+  }
+ }
+}

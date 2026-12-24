@@ -49,6 +49,8 @@ export const READING_FORECAST = {
     "p3-the-voynich-manuscript",
     "p3-what-makes-a-musical-expert",
     "p3-when-people-are-deaf-to-music",
+    // Focus Reading 21–28/12 (IELTS Advanced Test, Vol 7): "Our Sense of Smell" = bài này
+    "p2-the-power-of-smell",
   ],
   missing: [
     { part: 1, title: "The Dunedin study", note: "Actual Test Vol 8 — có trong file đáp án Key.pdf của VOL 8, nhưng bản OCR đáp án hỏng nên chưa đưa lên được. Cần bản đáp án dạng chữ (xuất Google Docs gốc ra .docx)." },
@@ -56,5 +58,13 @@ export const READING_FORECAST = {
     { part: 2, title: "IQ Scores", note: "Đề thật thí sinh chép lại (chủ đề hiệu ứng Flynn), không rõ sách gốc. Tìm trong VOL 1-9." },
     { part: 3, title: "Lawrence Johnston and Hidcote Garden", note: "Đề thật năm 2021 thí sinh chép lại, không có trong sách Cambridge. Tìm trong VOL 1-9." },
     { part: 3, title: "Neanderthal Technology", note: "Đề thật thí sinh chép lại, không rõ sách gốc. Tìm trong VOL 1-9." },
+    { part: 1, title: "A much-travelled vegetable", note: "Focus Reading 21–28/12 (IELTS Advanced Test, Vol 7) — giáo viên mới có ảnh trang đầu, cần file đề đủ câu hỏi + đáp án (bỏ vào DE MOI\\READING). Khác bài “The Impact of the Potato” đã có." },
+    { part: 1, title: "Ice Skating Through History", note: "Focus Reading 21–28/12 (IELTS Advanced Test, Vol 7) — giáo viên mới có ảnh trang đầu, cần file đề đủ câu hỏi + đáp án (bỏ vào DE MOI\\READING)." },
+    { part: 1, title: "Are dreams really meaningful?", note: "Focus Reading 21–28/12 (IELTS Advanced Test, Vol 7) — giáo viên mới có ảnh trang đầu, cần file đề đủ câu hỏi + đáp án (bỏ vào DE MOI\\READING)." },
+    { part: 2, title: "Ecotherapy: Using nature to treat health", note: "Focus Reading 21–28/12 (IELTS Advanced Test, Vol 7) — giáo viên mới có ảnh trang đầu, cần file đề đủ câu hỏi + đáp án (bỏ vào DE MOI\\READING)." },
+    { part: 3, title: "Book Review: Architecture in the United States", note: "Focus Reading 21–28/12 (IELTS Advanced Test, Vol 7) — giáo viên mới có ảnh trang đầu, cần file đề đủ câu hỏi + đáp án (bỏ vào DE MOI\\READING)." },
+    { part: 1, title: "Glass", note: "Focus Reading 21–28/12 (IELTS Advanced Test, Vol 7) — giáo viên mới có ảnh trang đầu, cần file đề đủ câu hỏi + đáp án (bỏ vào DE MOI\\READING)." },
+    { part: 3, title: "Facial Expressions", note: "Focus Reading 21–28/12 (IELTS Advanced Test, Vol 7) — giáo viên mới có ảnh trang đầu, cần file đề đủ câu hỏi + đáp án (bỏ vào DE MOI\\READING). Bản có Darwin chia 6 loại cảm xúc; khác “Facial expression 1” và “The purpose of facial expressions”." },
+    { part: 1, title: "Marketing and Mind Control", note: "Focus Reading 21–28/12 (IELTS Advanced Test, Vol 7) — giáo viên mới có ảnh trang đầu, cần file đề đủ câu hỏi + đáp án (bỏ vào DE MOI\\READING)." },
   ],
 };

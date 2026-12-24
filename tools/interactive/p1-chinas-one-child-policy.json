@@ -1,0 +1,243 @@
+{
+ "id": "p1-chinas-one-child-policy",
+ "kind": "reading",
+ "groups": [
+  {
+   "from": 1,
+   "to": 7,
+   "kind": "tfng",
+   "instruction": "Do the following statements agree with the information given in Reading Passage 1? TRUE if the statement agrees with the information FALSE if the statement contradicts the information NOT GIVEN if there is no information on this",
+   "questions": [
+    {
+     "n": 1,
+     "text": "China's one-child policy is believed to have kept population growth in the country at sustainable levels."
+    },
+    {
+     "n": 2,
+     "text": "The negative environmental impact of population growth in China is less because of the one-child policy."
+    },
+    {
+     "n": 3,
+     "text": "The number of cases of infanticide of female babies decreased in China during the 1980s."
+    },
+    {
+     "n": 4,
+     "text": "In India effective population control is becoming an increasingly important concern for the government."
+    },
+    {
+     "n": 5,
+     "text": "Estimates suggest that there are 60 million more men than women living in China."
+    },
+    {
+     "n": 6,
+     "text": "Long-term pollution output of a child born in the U.S. is roughly the same as for a child born in Bangladesh."
+    },
+    {
+     "n": 7,
+     "text": "The original one-child legislation in China was designed to apply to one generation only."
+    }
+   ]
+  },
+  {
+   "from": 8,
+   "to": 12,
+   "kind": "letter",
+   "instruction": "Choose the correct letter A, B, C or D.",
+   "questions": [
+    {
+     "n": 8,
+     "text": "According to the passage, there is a criticism of the one-child policy, particularly from",
+     "options": [
+      {
+       "v": "A",
+       "t": "other countries."
+      },
+      {
+       "v": "B",
+       "t": "family planning organisations."
+      },
+      {
+       "v": "C",
+       "t": "Chinese citizens."
+      },
+      {
+       "v": "D",
+       "t": "human rights activists."
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "text": "One other important concern raised by infanticide of female babies is",
+     "options": [
+      {
+       "v": "A",
+       "t": "housing prices."
+      },
+      {
+       "v": "B",
+       "t": "gender inequality."
+      },
+      {
+       "v": "C",
+       "t": "the wellbeing of mothers."
+      },
+      {
+       "v": "D",
+       "t": "the loneliness of children in China."
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "text": "Laws passed in 2005 banned",
+     "options": [
+      {
+       "v": "A",
+       "t": "parents having three children."
+      },
+      {
+       "v": "B",
+       "t": "sex-selective abortions."
+      },
+      {
+       "v": "C",
+       "t": "all abortion in China."
+      },
+      {
+       "v": "D",
+       "t": "same-sex marriage."
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "text": "The author suggests that increasing numbers of westerners are choosing not to have children",
+     "options": [
+      {
+       "v": "A",
+       "t": "before the age of 30."
+      },
+      {
+       "v": "B",
+       "t": "before marriage."
+      },
+      {
+       "v": "C",
+       "t": "for environmental reasons."
+      },
+      {
+       "v": "D",
+       "t": "because it is too expensive."
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "text": "The passage suggests that there is a link between a rapidly developing economy and a higher",
+     "options": [
+      {
+       "v": "A",
+       "t": "average carbon output per person."
+      },
+      {
+       "v": "B",
+       "t": "demand for electronic goods."
+      },
+      {
+       "v": "C",
+       "t": "desire for couples to have more children."
+      },
+      {
+       "v": "D",
+       "t": "level of crime in urban areas."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "from": 13,
+   "to": 13,
+   "kind": "letter",
+   "instruction": "Choose the correct letter: A, B, C, D or E.",
+   "questions": [
+    {
+     "n": 13,
+     "text": "Which of the following is the most likely title for the passage?",
+     "options": [
+      {
+       "v": "A",
+       "t": "The Environmental Impact of Big Families"
+      },
+      {
+       "v": "B",
+       "t": "China Reinstates the One-Child Policy"
+      },
+      {
+       "v": "C",
+       "t": "A Brief History of Family Management"
+      },
+      {
+       "v": "D",
+       "t": "The End of"
+      },
+      {
+       "v": "E",
+       "t": "The Story of the Chinese Power"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "passage": {
+  "title": "China's One-Child Policy",
+  "paras": [
+   {
+    "mark": "",
+    "text": "In 1979 the Chinese government introduced a policy that no other country had ever introduced before. Each couple was restricted by law to having to only one child. This one-child policy, although highly controversial, is believed to have helped prevent the rapidly growing Chinese population from becoming unsustainable."
+   },
+   {
+    "mark": "",
+    "text": "In 2015 the one-child policy was finally relaxed, allowing couples to now have two children. According to the Communist Party of China, 400 million births have been prevented since the policy was introduced, and the Chinese population has become sustainable. Meanwhile, other developing countries like India and Nigeria, where such a policy has never been nationally enforced, continue to struggle with population explosions."
+   },
+   {
+    "mark": "",
+    "text": "On a statistical level, it is easy to suggest that the one-child policy has been rather successful in China. It has lessened the negative environmental impact that rapid industrialisation and population growth have had on China since being implemented. However, there are plenty of grounds for criticism, especially from human rights activists, as well as advocates for freedom of choice. The main question raised by such a move is should a government be allowed to control family size, or is that too much control over individual liberty?"
+   },
+   {
+    "mark": "",
+    "text": "In the poorer rural areas of China, where life has changed very little for hundreds of years, farmers often used to rely on their children to help out on the farm. It was common for couples to have many children because infant mortality was high and the burden of work could not be handled by just a few people. It was generally considered that a girl was bad luck in this case because she would not be able to do as much manual labour. However backwards this way of thinking may seem to many people, the sad reality was that the instances of infanticide of female babies began to rise rapidly in the 1980s in China, as a result of the one-child policy."
+   },
+   {
+    "mark": "",
+    "text": "Despite this raising other important concerns such as gender inequality in China, the growing problem of infanticide did lead to change; the government relaxed the one- child policy so that a couple could have a second child, but only if their first child was a girl. On the other hand, the government has also faced heavy criticism of its methods of trying to enforce the one-child policy in the past. In rural areas, it was very difficult for the government to enforce the policy, and so only really applied in urban areas of the country."
+   },
+   {
+    "mark": "",
+    "text": "In extreme cases, the government in China would force pregnant women who already had one child to have an abortion. However, they were also forced to introduce laws in 2005 outlawing sex-selective abortions, which were increasingly common choices being made by couples who knew the sex of their baby to be female before birth."
+   },
+   {
+    "mark": "",
+    "text": "Whilst true statistics are difficult to obtain from China, it is thought that there are now 60 million more men than women in China. This gender imbalance is almost certainly an indirect result of the one-child policy. Another theory suggests that there are unofficially millions of more women in China who were never registered with local authorities by their parents through fear of being fined or losing their child."
+   },
+   {
+    "mark": "",
+    "text": "The necessity of having children in some parts of China is something many in the West have trouble understanding. After all, increasing numbers of adults in the West now choose not to have children purely for environmental reasons."
+   },
+   {
+    "mark": "",
+    "text": "Research by statisticians at Oregon State University in America fund that because of the average American's huge carbon footprint, having a child in America increased a person's long-term carbon output by up to 20 times. T put this into greater context, the long-term pollution output of a child born in the U.S. can be up to 160 times higher than that of a child born in Bangladesh."
+   },
+   {
+    "mark": "",
+    "text": "One of the reasons in China for changing the one-child policy to a two-child policy in 2015 was that the original policy was almost redundant anyway. The original legislation was only aimed at a single generation. Under the ruling, any couple in China who were both sole children to their respective parents were allowed to have two children. Therefore the two-child policy was already in effect for most couples already by 2015."
+   },
+   {
+    "mark": "",
+    "text": "China has a rapidly developing economy, and with such development comes a higher average carbon output per person. This leads some authorities to worry that the already-strained environment in China will suffer even more in decades to come. Having said that, as China continues to experience such rapid economic development, Chinese people are enjoying increased personal wealth and financial stability. With that may also come the philosophy of choice, such as having the luxury to choose not to have children purely for environmental reasons, just like in the U.S."
+   }
+  ]
+ }
+}

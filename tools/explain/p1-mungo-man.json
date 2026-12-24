@@ -1,0 +1,87 @@
+{
+ "id": "p1-mungo-man",
+ "q": {
+  "1": {
+   "ev": [
+    "He was searching for ancient lakes and came across the charred remains of Mungo Lady, who had been cremated."
+   ],
+   "why": "Người tìm hồ cổ và phát hiện hài cốt Mungo Lady là Jim Bowler → A."
+  },
+  "2": {
+   "ev": [
+    "said that the research community would want to see the work repeated in other labs before major conclusions were drawn from the Australian research"
+   ],
+   "why": "Chris Stringer muốn nghiên cứu ADN được lặp lại ở phòng thí nghiệm khác trước khi kết luận → hoài nghi về độ tin cậy → E."
+  },
+  "3": {
+   "ev": [
+    "The comprehensive study of 25 different sediment layers at Mungo concludes that both graves are 40,000 years old."
+   ],
+   "why": "Nhóm Bowler xác định Mungo Man 40.000 tuổi, trẻ hơn nhiều so với con số 62.000 năm trước đó → A."
+  },
+  "4": {
+   "ev": [
+    "Now, however, Thorne says the age of Mungo Man is irrelevant to this origins debate."
+   ],
+   "why": "Thorne nói tuổi của Mungo Man không liên quan tới tranh cãi về nguồn gốc → B."
+  },
+  "5": {
+   "ev": [
+    "In 1997, Pddbo's research group recovered an mtDNA fingerprint from the Feldholer Neanderthal skeleton uncovered in Germany in 1865 - the first Neanderthal remains ever found."
+   ],
+   "why": "Nhóm của Pddbo lấy được dấu vết ADN ty thể từ bộ xương Neanderthal đầu tiên (ở Đức) → C."
+  },
+  "6": {
+   "ev": [
+    "Dr Tim Flannery, a proponent of the controversial theory that Australia's megafauna were wiped out 46,000 years ago in a \"blitzkrieg\" of hunting by the arriving people"
+   ],
+   "why": "Flannery ủng hộ thuyết động vật khổng lồ bị con người săn đến tuyệt chủng → D."
+  },
+  "7": {
+   "ev": [
+    "\"Dr Alan Thorne supports the multi-regional explanation"
+   ],
+   "why": "Thorne phản đối thuyết 'Out of Africa' (một nguồn gốc) và ủng hộ thuyết đa vùng → B."
+  },
+  "8": {
+   "ev": [
+    "He argues that climate change at 40,000 years ago was more intense than had been previously realized and could have played a role in the megafauna's demise."
+   ],
+   "why": "Bowler cho rằng biến đổi khí hậu, không phải con người, góp phần làm động vật khổng lồ tuyệt chủng → A."
+  },
+  "9": {
+   "ev": [
+    "The Lake Mungo remains are three prominent sets of fossils which tell the archeologists the story"
+   ],
+   "why": "Di tích hồ Mungo 'kể câu chuyện' về cuộc sống của Mungo Man quanh hồ → TRUE."
+  },
+  "10": {
+   "ev": [
+    "Such wear and tear are typical of people who have used a woomera to throw spears over many years."
+   ],
+   "why": "Bài chỉ suy ra ông từng dùng woomera ném giáo (qua dấu hiệu ở xương), không nói tìm thấy vũ khí → NOT GIVEN."
+  },
+  "11": {
+   "ev": [
+    "Mungo Man and Mungo Lady remain Australian's oldest human burials and the earliest evidence on Earth of cultural sophistication"
+   ],
+   "why": "Mungo là bằng chứng sớm nhất thế giới về văn hoá phức tạp như nghi lễ mai táng → TRUE."
+  },
+  "12": {
+   "ev": [
+    "This treasure-trove of history was found by the University of Melbourne geologist Professor Jim Bowler in 1969."
+   ],
+   "why": "Mungo Lady tìm thấy năm 1969, Mungo Man năm 1974, không cùng năm → FALSE."
+  },
+  "13": {
+   "ev": [
+    "Because Thorne is the country's leading opponent of the Out of Africa theory - that Homo sapiens had a single place of origin."
+   ],
+   "why": "Các nhà khoa học tranh cãi giữa thuyết 'Out of Africa' và thuyết đa vùng về nguồn gốc người hiện đại → TRUE."
+  },
+  "14": {
+   "ev": [],
+   "why": "Những người ủng hộ 'Out of Africa' muốn nghiên cứu được lặp lại, nhưng không chê phương pháp của các giáo sư Úc là lỗi thời → NOT GIVEN."
+  }
+ }
+}

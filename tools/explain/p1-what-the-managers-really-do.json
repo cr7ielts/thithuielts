@@ -1,0 +1,81 @@
+{
+ "id": "p1-what-the-managers-really-do",
+ "q": {
+  "1": {
+   "ev": [
+    "The entrepreneur role requires the manager to assign resources to develop innovative goods and services, or to expand a business."
+   ],
+   "why": "Phát triển/mở rộng kinh doanh là vai trò entrepreneur thuộc nhóm Decisional → C."
+  },
+  "2": {
+   "ev": [
+    "They also attend ribbon-cutting ceremonies, host receptions, presentations and other activities associated with the figurehead role."
+   ],
+   "why": "Chủ trì các sự kiện trang trọng (cắt băng, tiếp tân) là vai trò figurehead thuộc nhóm Interpersonal → A."
+  },
+  "3": {
+   "ev": [
+    "Decisional roles require managers to plan strategy and utilise resources."
+   ],
+   "why": "'using employees and funds' = 'utilise resources' → Decisional → C."
+  },
+  "4": {
+   "ev": [
+    "Informational roles are those in which managers obtain and transmit information."
+   ],
+   "why": "'getting and passing message on' = 'obtain and transmit information' → Informational → B."
+  },
+  "5": {
+   "ev": [
+    "The role of disseminator requires that managers inform employees of changes that affect them and the organisation."
+   ],
+   "why": "Thông báo cho nhân viên và tổ chức là vai trò disseminator thuộc nhóm Informational → B."
+  },
+  "6": {
+   "ev": [
+    "They are also responsible for the selection and training of employees."
+   ],
+   "why": "'recruiting the staff' = 'selection ... of employees', thuộc vai trò leader trong nhóm Interpersonal → A."
+  },
+  "7": {
+   "ev": [
+    "Mintzberg's research has helped other researchers clearly define what a \"manager\" is"
+   ],
+   "why": "Chức năng tích cực thứ nhất: giúp định nghĩa rõ vai trò của nhà quản lý → B."
+  },
+  "8": {
+   "ev": [
+    "Mintzberg's research could be regarded as a good beginning to give a new insight to further research on this field in the future."
+   ],
+   "why": "Chức năng tích cực thứ hai: mở ra hướng mới cho nghiên cứu sau này → E."
+  },
+  "9": {
+   "ev": [
+    "However, these promotions can be few and far between, leaving many young professionals unfamiliar with management experience."
+   ],
+   "why": "Nhiều người trẻ không quen với kinh nghiệm quản lý vì ít cơ hội thăng tiến, trái với 'easily know' → FALSE."
+  },
+  "10": {
+   "ev": [
+    "In the 1960s, researcher Henry Mintzberg created a seminal organisational model using three categories."
+   ],
+   "why": "'seminal' = có tính đột phá, mở đường: mô hình của Mintzberg tạo cách tiếp cận mới, khoa học hơn so với các quan niệm cũ về phong cách quản lý → TRUE."
+  },
+  "11": {
+   "ev": [],
+   "why": "Bài không nhắc tới việc Mintzberg nhận được kinh phí nghiên cứu → NOT GIVEN."
+  },
+  "12": {
+   "ev": [
+    "Managers at different levels of the organisation engage in different amounts of time on the four managerial functions"
+   ],
+   "why": "Nhà quản lý ở các cấp khác nhau dành thời gian khác nhau cho các chức năng; quản lý cấp cao và trung làm việc khác nhau → FALSE."
+  },
+  "13": {
+   "ev": [
+    "Mintzberg's research could be regarded as a good beginning to give a new insight to further research on this field in the future."
+   ],
+   "why": "Nghiên cứu của Mintzberg là khởi đầu tốt cho các nghiên cứu sau → có giá trị cho tương lai → TRUE. (File đáp án gốc ghi FALSE; web đã sửa.)"
+  }
+ }
+}

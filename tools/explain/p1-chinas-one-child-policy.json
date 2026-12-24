@@ -1,0 +1,81 @@
+{
+ "id": "p1-chinas-one-child-policy",
+ "q": {
+  "1": {
+   "ev": [
+    "is believed to have helped prevent the rapidly growing Chinese population from becoming unsustainable"
+   ],
+   "why": "Chính sách một con được cho là giúp dân số Trung Quốc không tăng tới mức không bền vững → TRUE."
+  },
+  "2": {
+   "ev": [
+    "It has lessened the negative environmental impact that rapid industrialisation and population growth have had on China"
+   ],
+   "why": "Chính sách đã giảm tác động tiêu cực đến môi trường của tăng dân số → TRUE."
+  },
+  "3": {
+   "ev": [
+    "the instances of infanticide of female babies began to rise rapidly in the 1980s in China"
+   ],
+   "why": "Các vụ giết trẻ sơ sinh gái TĂNG nhanh vào thập niên 1980, không giảm → FALSE."
+  },
+  "4": {
+   "ev": [],
+   "why": "Bài chỉ nói Ấn Độ đang vật lộn với bùng nổ dân số, không nói kiểm soát dân số ngày càng là mối quan tâm của chính phủ Ấn Độ → NOT GIVEN."
+  },
+  "5": {
+   "ev": [
+    "it is thought that there are now 60 million more men than women in China"
+   ],
+   "why": "Ước tính Trung Quốc có nhiều hơn 60 triệu nam so với nữ → TRUE."
+  },
+  "6": {
+   "ev": [
+    "the long-term pollution output of a child born in the U.S. can be up to 160 times higher than that of a child born in Bangladesh"
+   ],
+   "why": "Lượng ô nhiễm của trẻ sinh ở Mỹ có thể cao gấp 160 lần trẻ ở Bangladesh, không phải tương đương → FALSE."
+  },
+  "7": {
+   "ev": [
+    "The original legislation was only aimed at a single generation."
+   ],
+   "why": "Luật ban đầu chỉ nhắm đến một thế hệ → TRUE."
+  },
+  "8": {
+   "ev": [
+    "especially from human rights activists"
+   ],
+   "why": "Bài nói có nhiều lý do để chỉ trích, đặc biệt từ các nhà hoạt động nhân quyền → D."
+  },
+  "9": {
+   "ev": [
+    "Despite this raising other important concerns such as gender inequality in China"
+   ],
+   "why": "Nạn giết trẻ gái làm nảy sinh mối lo khác như bất bình đẳng giới → B."
+  },
+  "10": {
+   "ev": [
+    "they were also forced to introduce laws in 2005 outlawing sex-selective abortions"
+   ],
+   "why": "Luật năm 2005 cấm phá thai chọn giới tính → B."
+  },
+  "11": {
+   "ev": [
+    "increasing numbers of adults in the West now choose not to have children purely for environmental reasons"
+   ],
+   "why": "Ngày càng nhiều người phương Tây chọn không sinh con chỉ vì lý do môi trường → C."
+  },
+  "12": {
+   "ev": [
+    "China has a rapidly developing economy, and with such development comes a higher average carbon output per person."
+   ],
+   "why": "Kinh tế phát triển nhanh đi kèm lượng carbon trung bình mỗi người cao hơn → A."
+  },
+  "13": {
+   "ev": [
+    "In 2015 the one-child policy was finally relaxed, allowing couples to now have two children."
+   ],
+   "why": "Bài kể lịch sử chính sách một con và việc nó kết thúc năm 2015 → D 'The End of …' (sự kết thúc chính sách). B sai vì chính sách không được khôi phục."
+  }
+ }
+}

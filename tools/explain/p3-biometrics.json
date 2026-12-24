@@ -1,0 +1,89 @@
+{
+ "id": "p3-biometrics",
+ "q": {
+  "27": {
+   "ev": [
+    "Some believe this technology can cause physical harm to an individual using it, or that instruments used are unsanitary."
+   ],
+   "why": "Đoạn H: lo ngại công nghệ gây hại sức khoẻ, thiết bị mất vệ sinh → H."
+  },
+  "28": {
+   "ev": [
+    "Chinese merchants stamped children's palm prints and footprints on paper with ink to distinguish the young children from one another."
+   ],
+   "why": "Đoạn A: người Trung Quốc dùng sinh trắc học để phân biệt trẻ em từ thế kỷ 14, trước khi dùng cho tội phạm → A."
+  },
+  "29": {
+   "ev": [
+    "The match points are processed using an algorithm into a value"
+   ],
+   "why": "Đoạn F: dùng thuật toán xử lý dữ liệu sinh trắc → ứng dụng toán học → F."
+  },
+  "30": {
+   "ev": [
+    "Hundreds of companies are involved with this development"
+   ],
+   "why": "Đoạn C: dù còn lo ngại về quyền riêng tư, hàng trăm công ty tham gia phát triển → lĩnh vực thương mại → C."
+  },
+  "31": {
+   "ev": [
+    "Signature comparison is not as reliable, all be itself, as other biometric verification methods but offers an extra layer of verification when used in conjunction with one or more other methods"
+   ],
+   "why": "Đoạn G: so sánh chữ ký chỉ hữu ích khi kết hợp với phương pháp khác → G."
+  },
+  "32": {
+   "ev": [
+    "As the industry grows, however, so does the public concern over privacy issues."
+   ],
+   "why": "Công chúng ngày càng lo ngại về quyền riêng tư → privacy issues."
+  },
+  "33": {
+   "ev": [
+    "Additionally, it is used for personal comfort by identifying a person and changing personal settings accordingly, as in setting car seats by facial recognition."
+   ],
+   "why": "Sinh trắc học dùng để tăng sự thoải mái cá nhân, như chỉnh ghế xe → personal comfort."
+  },
+  "34": {
+   "ev": [
+    "A record of a person's unique characteristic is captured and kept in a database."
+   ],
+   "why": "Mục đích chung: ghi lại đặc điểm riêng của một người và lưu vào cơ sở dữ liệu → unique characteristic."
+  },
+  "35": {
+   "ev": [
+    "sought to fix the problem of identifying convicted criminals"
+   ],
+   "why": "Những năm 1890, sinh trắc học dùng để nhận dạng tội phạm → identification → A."
+  },
+  "36": {
+   "ev": [
+    "The prison switched to fingerprinting the following day and the rest of the world soon followed"
+   ],
+   "why": "Sau thất bại của Bertillonage, cảnh sát chuyển sang dùng vân tay → fingerprinting → E."
+  },
+  "37": {
+   "ev": [
+    "Earlobe geometry has been used to disprove the identity of individuals who claim to be someone they are not"
+   ],
+   "why": "Ngăn người khác mạo danh danh tính → identity → F."
+  },
+  "38": {
+   "ev": [
+    "In addition to security, the driving force behind biometric verification has been convenience."
+   ],
+   "why": "'driving force' = động lực, yếu tố thúc đẩy → factor → K."
+  },
+  "39": {
+   "ev": [
+    "In addition to security, the driving force behind biometric verification has been convenience."
+   ],
+   "why": "Ngoài an ninh, động lực khác là sự tiện lợi → convenience → C."
+  },
+  "40": {
+   "ev": [
+    "Also, the data obtained using biometrics can be used in unauthorised ways without the individual's consent."
+   ],
+   "why": "Dữ liệu có thể bị dùng mà không có sự đồng ý ('consent') → approval → J."
+  }
+ }
+}

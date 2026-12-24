@@ -1,0 +1,217 @@
+{
+ "id": "p2-colour-blindness",
+ "kind": "reading",
+ "groups": [
+  {
+   "from": 14,
+   "to": 20,
+   "kind": "letter",
+   "instruction": "Complete each sentence with the correct ending A-K from the box below.",
+   "bank": [
+    {
+     "v": "A",
+     "t": "can see better at night than during the day."
+    },
+    {
+     "v": "B",
+     "t": "cannot be treated by surgery."
+    },
+    {
+     "v": "C",
+     "t": "can affect men much more easily than women."
+    },
+    {
+     "v": "D",
+     "t": "can affect their sensitivity to bright lights."
+    },
+    {
+     "v": "E",
+     "t": "can see no colour at all, other than shades of black, grey and white."
+    },
+    {
+     "v": "F",
+     "t": "can see things that people with normal vision cannot."
+    },
+    {
+     "v": "G",
+     "t": "can have very dangerous consequences for colour-blind people."
+    },
+    {
+     "v": "H",
+     "t": "can be acquired or inherited."
+    },
+    {
+     "v": "I",
+     "t": "can mean having to wear contact lenses."
+    },
+    {
+     "v": "J",
+     "t": "cannot distinguish certain colours if they stand alone."
+    },
+    {
+     "v": "K",
+     "t": "can match all colours of the spectrum."
+    }
+   ],
+   "questions": [
+    {
+     "n": 14,
+     "text": "Colour blindness can be caused by a birth defect, or ____"
+    },
+    {
+     "n": 15,
+     "text": "Surprisingly, some people who are colour blind ____"
+    },
+    {
+     "n": 16,
+     "text": "People with hereditary colour blindness ____"
+    },
+    {
+     "n": 17,
+     "text": "Because of our genetic make-up, colour blindness ____"
+    },
+    {
+     "n": 18,
+     "text": "Red-green genetic photoreceptor disorders mean that people ____"
+    },
+    {
+     "n": 19,
+     "text": "People with monochromacy ____"
+    },
+    {
+     "n": 20,
+     "text": "The inability to see certain lights ____"
+    }
+   ]
+  },
+  {
+   "from": 21,
+   "to": 23,
+   "kind": "letter",
+   "instruction": "Choose the correct letter A, B, C or D.",
+   "questions": [
+    {
+     "n": 21,
+     "text": "What causes colour blindness?",
+     "options": [
+      {
+       "v": "A",
+       "t": "the absence of rod cells"
+      },
+      {
+       "v": "B",
+       "t": "the malfunction of rod cells"
+      },
+      {
+       "v": "C",
+       "t": "the malfunction of cone cells"
+      },
+      {
+       "v": "D",
+       "t": "the retina's inability to detect light"
+      }
+     ]
+    },
+    {
+     "n": 22,
+     "text": "Which group of people are the least common?",
+     "options": [
+      {
+       "v": "A",
+       "t": "people who cannot detect blues from yellows"
+      },
+      {
+       "v": "B",
+       "t": "anomalous trichromats"
+      },
+      {
+       "v": "C",
+       "t": "people with dichromacy"
+      },
+      {
+       "v": "D",
+       "t": "people with achromatopsia"
+      }
+     ]
+    },
+    {
+     "n": 23,
+     "text": "What would colour-blind people consider an everyday nuisance?",
+     "options": [
+      {
+       "v": "A",
+       "t": "not being able to identify the colour of warning lights"
+      },
+      {
+       "v": "B",
+       "t": "not being able to tell an apple from a tomato"
+      },
+      {
+       "v": "C",
+       "t": "not being able to cook"
+      },
+      {
+       "v": "D",
+       "t": "not being able to buy matching clothes"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "from": 24,
+   "to": 26,
+   "kind": "gap",
+   "instruction": "Complete the diagram below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+   "notes": [
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "Label 24: {{24}}"
+    },
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "Label 25: {{25}}"
+    },
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "Label 26: {{26}}"
+    }
+   ],
+   "noteTitle": "Diagram of the Human Eye (labelled: cornea, iris, lens)",
+   "img": "img/reading/p2-colour-blindness-24.png",
+   "imgAlt": "Diagram of the human eye"
+  }
+ ],
+ "passage": {
+  "title": "Colour Blindness",
+  "paras": [
+   {
+    "mark": "",
+    "text": "Colour blindness results from an absence or malfunction of certain colour-sensitive cells in the retina. The retina is a neuro-membrane lining the inside back of the eye, behind the lens. The retina contains both rod cells (active in low light or night vision but which cannot distinguish colour) and cone cells (active in normal daylight, sensitive to colour). Cone cells, also called photoreceptors, are concentrated mostly in the central part of the retina, in an area called the macula. Cone cells provide clear, sharp colour vision. The cones contain light-sensitive pigments that are sensitive to the range of wavelengths. There are three different types of cones with one sensitive to short wavelengths, or the colour blue, one sensitive to medium wavelengths, or the colour green, and the other sensitive to higher wavelengths, or the colour red. All of these cells send information about colour to the brain via the optic nerve which connects to the retina at a point very close to the macula. Normal persons, referred to as trichromats, are able to match all colours of the spectrum by using a combination of these three fundamental colour sensitivities. Hence, the huge variety of colours we perceive stems from the cone cells' response to different compositions of wavelengths of light."
+   },
+   {
+    "mark": "",
+    "text": "There are many types of colour blindness. When there are deficiencies in the cones, either at birth or acquired in other ways, the cones are not able to distinguish the particular wavelengths and thus, that colour range is seen differently. Those with defective colour vision have a deficiency or absence in one or more of the pigments. People with a deficiency in one of the pigments (the most common type of colour vision problem) are called anomalous trichromats. When one of the cone pigments is absent and the colour is reduced to two dimensions, dichromacy occurs. These individuals normally know they have a colour vision problem and it can affect their lives on a daily basis. They see no perceptible difference between red, orange, yellow, and green. All these colours that seem so different to the normal viewer appear to them to be the same colour. Missing the cones responsible for green and red hues can also affect the sensitivity to brightness."
+   },
+   {
+    "mark": "",
+    "text": "Most cases of colour blindness, about 99%, are inherited, resulting from partial or complete loss of function in one or more of the different cone systems and affect both eyes without worsening overtime. The most common are red-green hereditary (genetic) photoreceptor disorders collectively referred to as \"red-green colour blindness\". It affects 8% of all males of European origin and 0.4% of all females. The gene for this is carried in the X chromosome. Since males have an X-Y pairing and females have X-X, colour blindness can occur much more easily in males and is typically passed to them by their mothers. In other words, females may be carriers of colour blindness, but males are more commonly affected. People with this disorder cannot identify red or green by itself but can if among a coloured group. Other forms of colour blindness are much rarer. They include problems in discriminating blues from yellows. Both colours are seen as white other physical disorders, such as liver disease or diabetes."
+   },
+   {
+    "mark": "",
+    "text": "The rarest form of all is total colour blindness, monochromacy, where one can only see grey or shades of black, grey and white as in a black-and-white film or photograph. Monochromacy occurs when two or all three of the cone pigments are missing and colour and lightness vision is reduced to one dimension. Another term for total colour blindness is achromatopsia, the inability to see colour."
+   },
+   {
+    "mark": "",
+    "text": "Inherited colour vision problems cannot be treated or corrected. Some acquired colour vision problems can be treated with surgery, such as the removal of a cataract, depending on the cause. Certain types of tinted filters and contact lenses may also help an individual to distinguish different colours better. Additionally, computer software has been developed to assist those with visual colour difficulties and those with mild colour deficiencies to learn to associate colours with certain objects and are usually able to identify colour in the same way as everyone else. One frequent problem encountered is with traffic lights, and worst of all, warning lights: colour-blind people always know the position of the colours on the traffic light - in most situations; red on top, yellow in the centre, green on the bottom. But warning lights present an entirely different problem. In this situation there is only one light; no top or bottom, no right or left, just one light that is either red or yellow."
+   },
+   {
+    "mark": "",
+    "text": "Colour vision problems can have a significant impact on a person's life, learning abilities and career choices. On an everyday basis, there are some annoyances and frustrations: not being able to differentiate between green or ripe tomatoes when preparing food, for example, or buying clothes that to the `normal' eye seem positively garish. However, people with colour vision problems usually learn to compensate for their inability to see colours. Although there is little or no treatment for colour blindness, most colour deficient persons compensate well for their defect and may even discover instances in which they can discern details and images that would escape normal-sighted persons. At one time the US Army found the colour-blind persons can spot camouflage colours in cases where those with normal colour vision are typically fooled."
+   }
+  ]
+ }
+}

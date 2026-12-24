@@ -1,0 +1,89 @@
+{
+ "id": "p3-sand-dunes",
+ "q": {
+  "27": {
+   "ev": [
+    "Sand dunes threaten buildings and crops in Africa, the Middle East, and China."
+   ],
+   "why": "Đoạn A: cồn cát đe doạ nhà cửa, mùa màng dù cũng có lợi cho sinh vật → i."
+  },
+  "28": {
+   "ev": [
+    "Sand is usually composed of hard minerals such as quartz"
+   ],
+   "why": "Đoạn B: thành phần của cát → v."
+  },
+  "29": {
+   "ev": [
+    "The most common dune form on Earth and on Mars is crescentic."
+   ],
+   "why": "Đoạn C: dạng cồn cát phổ biến nhất (lưỡi liềm) → x."
+  },
+  "30": {
+   "ev": [
+    "Radially symmetrical, star dunes are pyramidal sand mounds"
+   ],
+   "why": "Đoạn D: các dạng khác (hình sao, dạng tuyến) → vii."
+  },
+  "31": {
+   "ev": [
+    "Once sand begins to pile up, ripples and dunes can form."
+   ],
+   "why": "Đoạn E: cơ chế hình thành cồn cát → ix."
+  },
+  "32": {
+   "ev": [
+    "The repeating cycle of sand inching up the windward side to the dune crest, then slipping down the dune's slip face allows the dune to inch forward"
+   ],
+   "why": "Đoạn F: chu kỳ cát di chuyển theo gió → ii."
+  },
+  "33": {
+   "ev": [
+    "Sand dunes can \"sing\" at a level up to 115 decibels"
+   ],
+   "why": "Đoạn G: cồn cát 'hát' → vi."
+  },
+  "34": {
+   "ev": [
+    "Scientists performed a computer simulation on patterns and dynamics of desert dunes in laboratory."
+   ],
+   "why": "Đoạn H: mô phỏng trong phòng thí nghiệm → iv."
+  },
+  "35": {
+   "ev": [
+    "White sands are nearly pure gypsum."
+   ],
+   "why": "Cát trắng gần như toàn thạch cao → B."
+  },
+  "36": {
+   "ev": [
+    "Straight or slightly sinuous sand ridges typically much longer than they are wide are known as linear dunes."
+   ],
+   "why": "Bài nhắc tới cồn cát lưỡi liềm, hình sao, dạng tuyến, không có 'overlap' → C."
+  },
+  "37": {
+   "ev": [
+    "The most common dune form on Earth and on Mars is crescentic."
+   ],
+   "why": "Lưỡi liềm là một hình dạng (form) phổ biến → shape → B."
+  },
+  "38": {
+   "ev": [
+    "Sand is usually composed of hard minerals such as quartz that cannot be broken down into silt or clay."
+   ],
+   "why": "Khoáng chất cứng không vỡ thành đất sét → minerals → G."
+  },
+  "39": {
+   "ev": [
+    "Sand dunes can \"sing\" at a level up to 115 decibels"
+   ],
+   "why": "Cồn cát có thể 'hát' → sing → H."
+  },
+  "40": {
+   "ev": [
+    "The tone of the sounds depended primarily on the size of the grains."
+   ],
+   "why": "Kích thước hạt quyết định âm điệu → tone → D."
+  }
+ }
+}

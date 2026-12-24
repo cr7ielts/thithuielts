@@ -1,0 +1,83 @@
+{
+ "id": "p1-magnetic-therapy",
+ "q": {
+  "1": {
+   "ev": [
+    "Magnetic devices that are claimed to be therapeutic include magnetic bracelets, insoles, wrist and knee bands"
+   ],
+   "why": "Đoạn A liệt kê các sản phẩm nam châm thương mại và doanh số → ii."
+  },
+  "2": {
+   "ev": [
+    "The therapy works on the principle of balancing electrical energy in the body by pulsating magnetic waves through different parts of the body."
+   ],
+   "why": "Đoạn B giới thiệu cách liệu pháp hoạt động → v."
+  },
+  "3": {
+   "ev": [
+    "The therapeutic power of magnets was known to physicians in ancient Greece, Egypt and China over 4000 years ago"
+   ],
+   "why": "Đoạn C: nam châm được dùng chữa bệnh từ thời cổ đại → iv."
+  },
+  "4": {
+   "ev": [
+    "Today, Germany, Japan, Israel, Russia and at least 45 other countries consider magnetic therapy to be an official medical procedure"
+   ],
+   "why": "Đoạn D: tình hình sử dụng liệu pháp nam châm ngày nay → ix."
+  },
+  "5": {
+   "ev": [
+    "there is a strong resentment from the medical establishment and critics claim that most magnets don't have the strength to affect the various organs"
+   ],
+   "why": "Đoạn E: người theo liệu pháp tin tưởng, còn giới y học phản đối → vii."
+  },
+  "6": {
+   "ev": [
+    "Researchers at Baylor University Medical Center recently conducted a double-blind study on the use of concentric-circle magnets to relieve chronic pain in 50 post-polio patients."
+   ],
+   "why": "Đoạn F: thí nghiệm trên bệnh nhân hậu bại liệt → viii."
+  },
+  "7": {
+   "ev": [
+    "Ancient Romans also used magnet therapy to treat eye disease."
+   ],
+   "why": "Người La Mã dùng nam châm chữa bệnh mắt → cải thiện thị lực → C."
+  },
+  "8": {
+   "ev": [
+    "she slept on a Lodestone to keep her skin youthful"
+   ],
+   "why": "Cleopatra ngủ trên đá nam châm để giữ da trẻ → D."
+  },
+  "9": {
+   "ev": [
+    "there were just one brief exposure and no systematic follow-up of patients"
+   ],
+   "why": "Chỉ một lần tiếp xúc ngắn, không theo dõi bệnh nhân về sau → thiếu bằng chứng thêm → B."
+  },
+  "10": {
+   "ev": [
+    "the ratio of women to men in the experimental group was twice that of the control group"
+   ],
+   "why": "Tỉ lệ nữ/nam ở nhóm thí nghiệm gấp đôi nhóm đối chứng → không cân đối → E."
+  },
+  "11": {
+   "ev": [
+    "NASA concluded that their illness resulted from the lack of a planetary magnetic field in outer space"
+   ],
+   "why": "Phi hành gia bị ốm do thiếu từ trường hành tinh → F."
+  },
+  "12": {
+   "ev": [
+    "the World Health Organization says a low level of magnetic energy is not harmful"
+   ],
+   "why": "WHO: năng lượng từ ở mức thấp không có hại → A."
+  },
+  "13": {
+   "ev": [
+    "More scientifically sound studies are needed in order to fully understand the effects that magnets can have on the body"
+   ],
+   "why": "Tác giả cho rằng cần thêm nghiên cứu khoa học chặt chẽ → C."
+  }
+ }
+}

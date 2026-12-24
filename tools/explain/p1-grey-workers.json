@@ -1,0 +1,81 @@
+{
+ "id": "p1-grey-workers",
+ "q": {
+  "1": {
+   "ev": [],
+   "why": "Bài chỉ nói Sun Life of Canada cho tất cả nhân viên người Anh từ 50 tuổi trở lên nghỉ việc để 'thay máu'; không nói họ sẽ tuyển thêm nhân viên Canada thay thế → NOT GIVEN."
+  },
+  "2": {
+   "ev": [
+    "More than perhaps anywhere else, pay in Japan is linked to seniority."
+   ],
+   "why": "Ở Nhật, hơn hẳn nơi khác, lương gắn với thâm niên → được trả theo số năm làm việc → TRUE."
+  },
+  "3": {
+   "ev": [
+    "Perhaps the main reason for replacing older workers is that it makes it easier to `defrost' the corporate culture."
+   ],
+   "why": "Hoechst (Đức) thay nhân viên lớn tuổi để dễ 'làm tan băng' văn hoá công ty → TRUE."
+  },
+  "4": {
+   "ev": [
+    "plenty of research suggests older people are paid more because they are worth more"
+   ],
+   "why": "Peter Hicks: người lớn tuổi được trả nhiều hơn VÌ họ đóng góp nhiều hơn, không phải bất kể đóng góp → FALSE."
+  },
+  "5": {
+   "ev": [
+    "such as an ability to handle people diplomatically"
+   ],
+   "why": "Người lớn tuổi biết đối xử khéo léo với người khác → quan hệ con người tốt hơn → D. (Đáp án 5–6: D, E.)"
+  },
+  "6": {
+   "ev": [
+    "or to spot a problem before it blows up"
+   ],
+   "why": "Họ phát hiện vấn đề trước khi nó bùng nổ → nhận ra vấn đề sớm → E. C sai: bài nói 'run a meeting' (điều hành cuộc họp), không phải 'chạy nhanh'."
+  },
+  "7": {
+   "ev": [
+    "young people tend to switch jobs so frequently that offer the worst returns on training"
+   ],
+   "why": "Người trẻ đổi việc thường xuyên nên đào tạo họ kém hiệu quả nhất → C. (Đáp án 7–8: C, D.)"
+  },
+  "8": {
+   "ev": [
+    "Besides, their education standards are much better than those of today's young high-school graduates."
+   ],
+   "why": "Theo Peterson, trình độ học vấn của người lớn tuổi tốt hơn nhiều so với học sinh tốt nghiệp trung học ngày nay → người trẻ kém hơn về học vấn → D."
+  },
+  "9": {
+   "ev": [
+    "But most companies (and many workers) are uncomfortable with the idea of reducing someone's pay in later life"
+   ],
+   "why": "Đa số công ty và người lao động không thoải mái với việc giảm lương khi về già → B."
+  },
+  "10": {
+   "ev": [
+    "re-employed any of the early retired who wanted to go on working up to the age of 60"
+   ],
+   "why": "SkillTeam tuyển lại người nghỉ hưu sớm, làm 58% thời gian với 88% mức lương cũ → tuyển lại và giữ lương thấp hơn một chút → D."
+  },
+  "11": {
+   "ev": [
+    "those who continue working because they have to and those who continue working because they want to, even though they could afford to retire"
+   ],
+   "why": "Quinn: có người vẫn làm việc vì muốn, dù đủ tiền nghỉ hưu → làm vì động lực chứ không vì tiền → D. A sai: gần một nửa người làm toàn thời gian lúc trung niên, không phải 50% mọi nhân viên."
+  },
+  "12": {
+   "ev": [
+    "70% of businesses started by people over 55 survived, compared with an average of only 19%"
+   ],
+   "why": "Doanh nghiệp do người trên 55 tuổi lập có tỉ lệ tồn tại 70%, so với trung bình 19% → C."
+  },
+  "13": {
+   "ev": [
+    "Peter Hicks, who co-ordinates OECD work on the policy implications of ageing, says that plenty of research suggests older people are paid more because they are worth more."
+   ],
+   "why": "Cả bài lập luận rằng giá trị của người lao động lớn tuổi bị đánh giá thấp và cần được nhìn nhận đúng → B."
+  }
+ }
+}

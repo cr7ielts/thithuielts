@@ -1,0 +1,87 @@
+{
+ "id": "p2-synaesthesia",
+ "q": {
+  "1": {
+   "ev": [
+    "Very few drawbacks have been described, usually minimal"
+   ],
+   "why": "Đoạn D nêu vài bất lợi nhỏ (từ có vị khó chịu, tên không hợp tính cách) → D."
+  },
+  "2": {
+   "ev": [
+    "teaching people to create grapheme-colour associations the same way as a synaesthete may have the possibility to improve cognitive function and memory"
+   ],
+   "why": "Đoạn F: các nhà khoa học nói về lợi ích thực tế (cải thiện trí nhớ, nhận thức) → F."
+  },
+  "3": {
+   "ev": [
+    "it might not be too long before we find out how to teach non-synaesthetes how to imitate its symptoms"
+   ],
+   "why": "Đoạn G dự đoán tương lai: có thể dạy người thường mô phỏng hiện tượng này → G."
+  },
+  "4": {
+   "ev": [
+    "With all the 5s painted in one colour and the rogue S painted in another, a grapheme - colour synaesthete will usually only need a split second to identify the latter."
+   ],
+   "why": "Đoạn A: ví dụ người cảm giác kết hợp chữ–màu tìm ra chữ S giữa các số 5 → A."
+  },
+  "5": {
+   "ev": [
+    "Synaesthesia was first documented in the early 19th century by German physician Georg Sachs"
+   ],
+   "why": "Đoạn C: lịch sử ngắn gọn, từ Georg Sachs tới nghiên cứu của Baron-Cohen → C."
+  },
+  "6": {
+   "ev": [
+    "This might mean that words have a particular taste"
+   ],
+   "why": "Đoạn B liệt kê nhiều kiểu cảm giác kết hợp (từ có vị, mùi có màu, chữ có tính cách) → B."
+  },
+  "7": {
+   "ev": [
+    "grapheme- colour synaesthetes who had never met each other before experienced strikingly similar pairings between graphemes and colours"
+   ],
+   "why": "Đoạn E: nghiên cứu cho thấy cặp chữ–màu giống nhau, bắt nguồn từ bộ nam châm đồ chơi, tức không ngẫu nhiên → E."
+  },
+  "8": {
+   "ev": [
+    "at least 60 different combinations of senses have been reported so far"
+   ],
+   "why": "'At least 60' = ít nhất 60 kiểu, không phải đúng 60 → FALSE."
+  },
+  "9": {
+   "ev": [],
+   "why": "Bài chỉ nói nghiên cứu của Baron-Cohen chứng minh bằng thực nghiệm, không nói trước đó người ta coi là chuyện hoang đường → NOT GIVEN."
+  },
+  "10": {
+   "ev": [
+    "with celebrities such as Lady Gaga and Pharrell Williams claiming to have it"
+   ],
+   "why": "Bài chỉ nêu hai người nổi tiếng tự nhận có, không nói 'nhiều' người nổi tiếng mắc → NOT GIVEN."
+  },
+  "11": {
+   "ev": [
+    "synaesthesia is predominantly considered to be a hereditary condition"
+   ],
+   "why": "Phần lớn coi đây là tình trạng di truyền (runs in families) → TRUE."
+  },
+  "12": {
+   "ev": [
+    "may have the possibility to improve cognitive function and memory"
+   ],
+   "why": "Dạy cảm giác kết hợp có thể cải thiện trí nhớ (memory)…"
+  },
+  "13": {
+   "ev": [
+    "may have the possibility to improve cognitive function and memory"
+   ],
+   "why": "…và chống suy giảm chức năng (function) nhận thức."
+  },
+  "14": {
+   "ev": [
+    "it might not be too long before we find out how to teach non-synaesthetes"
+   ],
+   "why": "Còn lâu mới tìm ra cách dạy (teach) cho số đông."
+  }
+ }
+}

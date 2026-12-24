@@ -1,0 +1,245 @@
+{
+ "id": "p1-grey-workers",
+ "kind": "reading",
+ "groups": [
+  {
+   "from": 1,
+   "to": 4,
+   "kind": "tfng",
+   "instruction": "Do the following statements agree with the information given in Reading Passage 3? TRUE if the statement is true FALSE if the statement is false NOT GIVEN if the information is not given in the passage",
+   "questions": [
+    {
+     "n": 1,
+     "text": "Insurance company Sun Life of Canada made decision that it would hire more Canadian employees rather than British ones in order to get fresh staffs."
+    },
+    {
+     "n": 2,
+     "text": "Unlike other places, employees in Japan get paid according to the years they are employed"
+    },
+    {
+     "n": 3,
+     "text": "Elder workers are laid off by some German companies which are refreshing corporate culture"
+    },
+    {
+     "n": 4,
+     "text": "according to Peter Hicks, companies pay older people more regardless of the contribution of they make."
+    }
+   ]
+  },
+  {
+   "from": 5,
+   "to": 6,
+   "kind": "multi",
+   "instruction": "Choose the correct letter, A, B, C, D, E. According to the passage there are several advantages to hire elder people, please choose TWO from below:",
+   "options": [
+    {
+     "v": "A",
+     "t": "their productivity are more superior than the young."
+    },
+    {
+     "v": "B",
+     "t": "paid less compared with younger ones."
+    },
+    {
+     "v": "C",
+     "t": "run fast when there is a meeting"
+    },
+    {
+     "v": "D",
+     "t": "have better inter-person relationship"
+    },
+    {
+     "v": "E",
+     "t": "identify problems in an advanced time"
+    }
+   ]
+  },
+  {
+   "from": 7,
+   "to": 8,
+   "kind": "multi",
+   "instruction": "Choose the correct letter, A, B, C, D, E. According to Mr. Peterson, Compared with elder employee, young graduates have several weaknesses in workplace, please choose TWO of them below:",
+   "options": [
+    {
+     "v": "A",
+     "t": "they are not worth training."
+    },
+    {
+     "v": "B",
+     "t": "their productivity is lower than counterparts."
+    },
+    {
+     "v": "C",
+     "t": "they change work more often"
+    },
+    {
+     "v": "D",
+     "t": "their academic criteria is someway behind elders'."
+    },
+    {
+     "v": "E",
+     "t": "they are normally high school graduates."
+    }
+   ]
+  },
+  {
+   "from": 9,
+   "to": 13,
+   "kind": "letter",
+   "instruction": "Choose the correct letter, A, B, C or D.",
+   "questions": [
+    {
+     "n": 9,
+     "text": "According to paragraph F, the firms and workers still hold the opinion that:",
+     "options": [
+      {
+       "v": "A",
+       "t": "Older workers are more likely to attract other staff"
+      },
+      {
+       "v": "B",
+       "t": "people are not happy if pay gets lower in retiring age."
+      },
+      {
+       "v": "C",
+       "t": "Older people have more retaining motivation than young people"
+      },
+      {
+       "v": "D",
+       "t": "young people often earn less for their piece-rates salary."
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "text": "SkillTeam that has been founded by IBM conducted which of following movement:",
+     "options": [
+      {
+       "v": "A",
+       "t": "Ask all the old worker to continue their job on former working hours basis"
+      },
+      {
+       "v": "B",
+       "t": "Carry on the action of cutting off the elder's proportion of employment"
+      },
+      {
+       "v": "C",
+       "t": "Ask employees to work more hours in order to get extra pay"
+      },
+      {
+       "v": "D",
+       "t": "Re-hire old employees and kept the salary a bit lower"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "text": "Which of the followings is correct according to research of Mr Quinn:",
+     "options": [
+      {
+       "v": "A",
+       "t": "About 50% of all employees in America switched into `bridge' jobs."
+      },
+      {
+       "v": "B",
+       "t": "Only the worst-paid continue to work."
+      },
+      {
+       "v": "C",
+       "t": "More men than women fell into the category of `bridge' work."
+      },
+      {
+       "v": "D",
+       "t": "Some old people keep working for their motive rather than economic incentive."
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "text": "Which of the followings is correct according to David Storey:",
+     "options": [
+      {
+       "v": "A",
+       "t": "70% business are successful if hire more older people."
+      },
+      {
+       "v": "B",
+       "t": "Average success of self-employed business is getting lower."
+      },
+      {
+       "v": "C",
+       "t": "Self-employed elder people are more likely to survive."
+      },
+      {
+       "v": "D",
+       "t": "Older people's working hours are more flexible."
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "text": "What is the main purpose of the author in writing this passage?",
+     "options": [
+      {
+       "v": "A",
+       "t": "there must be a successful retiring program for the old"
+      },
+      {
+       "v": "B",
+       "t": "order people should be correctly valued in employment"
+      },
+      {
+       "v": "C",
+       "t": "old people should offer more helping young employees grow."
+      },
+      {
+       "v": "D",
+       "t": "There are more jobs in the world that only employ older people"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "passage": {
+  "title": "Grey Workers",
+  "paras": [
+   {
+    "mark": "A",
+    "text": "Given the speed at which their workers are growing greyer, employers know surprisingly little about how productive they are. The general assumption is that the old are paid more in spite of, rather than because of, their extra productivity. That might partly explain why, when employers are under pressure to cut costs, they persuade the 55- year-olds to take early retirement. Earlier this year, Sun Life of Canada, an insurance company, announced that it was offering redundancy to all its British employees aged 50 or over \"to bring in new blood\"."
+   },
+   {
+    "mark": "B",
+    "text": "In Japan, says Mariko Fujiwara, an industrial anthropologist who runs a think-tank for Hakuhodo, Japan's second-largest advertising agency, most companies are bringing down the retirement age from the traditional 57 to 50 or thereabouts - and in some cases, such as Nissan, to 45. More than perhaps anywhere else, pay in Japan is linked to seniority. Given that the percentage of workers who have spent more than 32 years with the same employer rose from 11% in 1980 to 42% by 1994, it is hardly surprising that seniority-based wage costs have become the most intractable item on corporate profit-and-loss accounts."
+   },
+   {
+    "mark": "C",
+    "text": "In Germany, Patrick Pohl, spokesman for Hoechst, expresses a widely held view: \"The company is trying to lower the average age of the workforce. Perhaps the main reason for replacing older workers is that it makes it easier to `defrost' the corporate culture. Older workers are less willing to try a new way of thinking. Younger workers are cheaper and more flexible.\" Some German firms are hampered from getting rid of older workers as quickly as they would like. At SGL Carbon, a graphite producer, the average age of workers has been going up not down. The reason, says the company's Ivo Lingnau, is not that SGL values older workers more. It is collective bargaining: the union agreement puts strict limits on the proportion of workers that may retire early."
+   },
+   {
+    "mark": "D",
+    "text": "Clearly, when older people do heavy physical work, their age may affect their productivity. But other skills may increase with age, including many that are crucial for good management, such as an ability to handle people diplomatically, to run a meeting or to spot a problem before it blows up. Peter Hicks, who co-ordinates OECD work on the policy implications of ageing, says that plenty of research suggests older people are paid more because they are worth more."
+   },
+   {
+    "mark": "E",
+    "text": "And the virtues of the young may be exaggerated. \"The few companies that have kept on older workers find they have good judgment and their productivity is good,\" says Mr Peterson. \"Besides, their education standards are much better than those of today's young high-school graduates.\" Companies may say that older workers are not worth training, because they are reaching the end of their working lives: in fact, young people tend to switch jobs so frequently that offer the worst returns on training. \"The median age for employer-driven training is the late 40s and early 50s,\" says Mr Hicks. \"It goes mainly to managers.\""
+   },
+   {
+    "mark": "F",
+    "text": "Take away those seniority-based pay scales, and older workers may become a much more attractive employment proposition. But most companies (and many workers) are uncomfortable with the idea of reducing someone's pay in later life - although workers on piece-fates often earn less over time. So retaining the services of older workers may mean employing them in new ways."
+   },
+   {
+    "mark": "G",
+    "text": "One innovation, described in Mr Walker's report on combating age barriers, was devised by IBM Belgium. Faced with the need to cut staff costs, and having decided to concentrate cuts on 55-60-year-olds, IBM set up a separate company called SkillTeam, which re-employed any of the early retired who wanted to go on working up to the age of 60. An employee who joined SkillTeam at the age of 55 on a five-year contract would work for 58% of his time, over the full period, for 88% of his last IBM salary. The company offered services to IBM, thus allowing it to retain access to some of the intellectual capital it would otherwise have lost."
+   },
+   {
+    "mark": "H",
+    "text": "The best way to tempt the old to go on working may be to build on such \"bridge\" jobs: part-time or temporary employment that creates a more gradual transition from full- time work to retirement. Mr Quinn, who has studied the phenomenon, finds that, in the United States, nearly half of all men and women who had been in full-time jobs in middle age moved into such \"bridge\" jobs at the end of their working lives. In general, it is the best-paid and worst-paid who carry on working: \"There are\", he says, \"two very different types of bridge jog-holders - those who continue working because they have to and those who continue working because they want to, even though they could afford to retire.\""
+   },
+   {
+    "mark": "I",
+    "text": "If the job market grows more flexible, the old may find more jobs that suit them. Often, they will be self-employed. Sometimes, they may start their own businesses: a study by David Storey of Warwick University found that, in Britain, 70% of businesses started by people over 55 survived, compared with an average of only 19%. To coax the old back into the job market, work will not only have to pay. It will need to be more fun than touring the country in an Airstream trailer, or seeing the grandchildren, or playing golf. Only then will there be many more Joe Clarks."
+   }
+  ]
+ }
+}

@@ -1,0 +1,175 @@
+{
+ "id": "p3-doctors-rights-and-drinks",
+ "kind": "reading",
+ "groups": [
+  {
+   "from": 27,
+   "to": 33,
+   "kind": "ynng",
+   "instruction": "Do the following statements reflect the claims of the writer in Reading Passage 3? YES if the statement reflects the opinion of the writer NO if the statement contradicts the opinion of the writer NOT GIVEN if it is impossible to say what the writer thinks about this",
+   "questions": [
+    {
+     "n": 27,
+     "text": "John Davin has been ready for the election to Congress."
+    },
+    {
+     "n": 28,
+     "text": "The Medical Rights League was made to support the right to prescribe beer by Davin and like-minded doctors."
+    },
+    {
+     "n": 29,
+     "text": "It was illegal to sell or buy a beverage that contained over 0.5 per cent alcohol."
+    },
+    {
+     "n": 30,
+     "text": "Congress only granted beer as medical alcohol."
+    },
+    {
+     "n": 31,
+     "text": "As beer might have some benefit for medicinal use, it was in a pharmacy."
+    },
+    {
+     "n": 32,
+     "text": "The American Medical Association (AMA) has funded a scientific basis."
+    },
+    {
+     "n": 33,
+     "text": "If children have diphtheria, alcohol may cure them."
+    }
+   ]
+  },
+  {
+   "from": 34,
+   "to": 35,
+   "kind": "letter",
+   "instruction": "Choose the appropriate letters A-D and write them in boxes 34-35 on your answer sheet.",
+   "questions": [
+    {
+     "n": 34,
+     "text": "In 1922, the reason John Davin began a campaign",
+     "options": [
+      {
+       "v": "A",
+       "t": "was against beer and other malt liquors."
+      },
+      {
+       "v": "B",
+       "t": "was to assert a doctor's right to prescribe beer."
+      },
+      {
+       "v": "C",
+       "t": "was for the Medical Rights League's duty."
+      },
+      {
+       "v": "D",
+       "t": "was to oppose strong-minded politicians."
+      }
+     ]
+    },
+    {
+     "n": 35,
+     "text": "In 1917, the American Medical Association (AMA)",
+     "options": [
+      {
+       "v": "A",
+       "t": "decided beer is a worthless remedy."
+      },
+      {
+       "v": "B",
+       "t": "declared beer has an effect as a tonic."
+      },
+      {
+       "v": "C",
+       "t": "decided beer won't be any evidence of a medical basis."
+      },
+      {
+       "v": "D",
+       "t": "assisted a patient with cancer."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "from": 36,
+   "to": 39,
+   "kind": "gap",
+   "instruction": "Complete the summary below. Choose ONE word from Reading Passage 3 for each answer.",
+   "notes": [
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "Once prohibition affected homes, doctors stimulated interests in {{36}}"
+    },
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "Besides, as doctors affirmed the effects of alcohol, beer was guaranteed to cure {{37}} When children with {{38}} transferred dual-infections, alcohol could save them. According to {{39}}, most physicians believed the effects of therapeutic usage of whisky in the treatment of a limited number of diseases to be remarkably impressive."
+    }
+   ]
+  },
+  {
+   "from": 40,
+   "to": 40,
+   "kind": "letter",
+   "instruction": "",
+   "questions": [
+    {
+     "n": 40,
+     "text": "This text is taken from",
+     "options": [
+      {
+       "v": "A",
+       "t": "a medical textbook for a beginner."
+      },
+      {
+       "v": "B",
+       "t": "a critical research of the scientific basis of a beverage."
+      },
+      {
+       "v": "C",
+       "t": "a magazine article about alcohol issues."
+      },
+      {
+       "v": "D",
+       "t": "a document against government prohibition."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "passage": {
+  "title": "Doctor's Rights and Drinks",
+  "paras": [
+   {
+    "mark": "",
+    "text": "New Yorker John Davin started his campaign for election to Congress on 26th of September 1922. Actually, he was not a politician, but a doctor who practiced in a local city for 40 years at the top of his profession. Davin and other doctors with the same opinions were faced with the task of arguing their cases in front of the people. Also, they made a new political party, the Medical Rights League, and decided that Davin should run as a candidate for the coming election. What did they want? Beer, or more precisely, a doctor who had the right to prescribe it."
+   },
+   {
+    "mark": "",
+    "text": "The Congress had legislated the law prohibiting the sale of alcohol in January 1920. The aim was to transform a nation of drinkers and gamblers into one of hard-working, law- abiding, teetotal citizens. It was now illegal to sell or buy a drink that included more than 0.5 per cent alcohol \"for beverage purpose.\" Only medical alcohol was allowed, but the conditions were so strict. Doctors could prescribe \"liquor\" when there was a \"need to afford relief from a known ailment\". Patients could not have more than a pint of liquor \"within 10 days at any time\". Doctors who needed to prescribe alcohol were approved for a permit. But the current law said nothing about beer, traditional alcohol for ailments from anaemia to anthrax. So, could they prescribe beer or not?"
+   },
+   {
+    "mark": "",
+    "text": "As doctors were requesting permission to prescribe beer, someone had to make a decision. That person was Attorney General Mitchell Palmer, a staunch supporter of Prohibition. To the delight of doctors and dismay of prohibitionists, he urged \"it was not the purpose of Congress to prohibit the use of liquor for non-beverage usages.\" The Congress accepted medicinal alcohol for non-beverage usages. It was for \"beer and other malt liquors.\""
+   },
+   {
+    "mark": "",
+    "text": "The Prohibitionists were very enraged. They had suspicions that doctors were in league with the brewers and that their intentions were more to disrupt Prohibition than for medicinal purposes. Although brandy and whisky might have some medicinal advantages, in their view, beer was not needed at pharmacies. Congressman Andrew Volstead, who drafted the National Prohibition Act, criticized the decision saying \"It is not a worthy argument that beer is medicine,\" \"Everything in beer except the alcohol is similar to the bears that can be bought without any prescription.\" He immediately set up a supplementary bill that would further restrict medicinal alcohol and ban \"medical beer\" altogether."
+   },
+   {
+    "mark": "",
+    "text": "Now, it was the doctors' turn to be infuriated. How dare politicians presume to tell doctors what sort of things they could prescribe or how much. The merits of medicinal alcohol were suddenly a topic of national debate. For a couple of decades, doctors had been divided on the issue. Many insisted it was a treatment for all manners of disease. Others removed a worthless remedy left from the past. The American Medical Association (AMA), in 1917, denied the medicinal usage of alcohol, \"Its value in therapeutics as a tonic, stimulant or food has no scientific basis.\""
+   },
+   {
+    "mark": "",
+    "text": "However, as Prohibition hit home, doctors' enthusiasm for alcohol improved. Articles admiring beer, wine and whisky spread among medical journals. One doctor suggested champagne worked wonders in cases of scarlet fever. Beer was warranted to treat sleeplessness. One of the US's top doctors even insisted that when children with diphtheria developed secondary infections, alcohol could save them."
+   },
+   {
+    "mark": "",
+    "text": "According to JAMA, the report said, \"Impressive particularly was the sincerity of the belief of a lot of physicians in the therapeutic effect of whisky within a limited number of diseases.\" \"But equally impressive was the expressed belief of a limited number of physicians of necessity within a lot of diseases.\" The contents ran from anaemia to uraemia, including influenza and indigestion, cancer, colds and heart disease."
+   }
+  ]
+ }
+}

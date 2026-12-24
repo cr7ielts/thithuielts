@@ -64,7 +64,7 @@
    "from": 16,
    "to": 20,
    "kind": "letter",
-   "instruction": "Label the plan (see the plan on the test paper). Write the correct letter, A-H, next to questions 16-20.",
+   "instruction": "Label the plan (see the plan below). Write the correct letter, A-H, next to questions 16-20.",
    "questions": [
     {
      "n": 16,
@@ -86,7 +86,9 @@
      "n": 20,
      "text": "Lift"
     }
-   ]
+   ],
+   "img": "img/maps/forecast-10-s2.png",
+   "imgAlt": "Plan of Richlands Station"
   }
  ],
  "paper": true

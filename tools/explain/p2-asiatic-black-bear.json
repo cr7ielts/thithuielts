@@ -1,0 +1,93 @@
+{
+ "id": "p2-asiatic-black-bear",
+ "q": {
+  "14": {
+   "ev": [
+    "Jasper is an Asiatic black bear with a yellow crescent on his chest"
+   ],
+   "why": "Gấu ngựa có hình trăng lưỡi liềm màu vàng trên ngực → (a) yellow crescent."
+  },
+  "15": {
+   "ev": [
+    "Bear farming is also practiced in Vietnam where it is illegal but remains common due to a lack of enforcement"
+   ],
+   "why": "Ở Việt Nam, nuôi gấu là phạm pháp nhưng vẫn phổ biến vì thực thi pháp luật lỏng lẻo → enforcement."
+  },
+  "16": {
+   "ev": [
+    "Sometimes bears arrive at the rescue centre with missing ribs after being caught in the wild"
+   ],
+   "why": "Đôi khi gấu đến trung tâm bị mất xương sườn do bị bẫy ngoài tự nhiên → ribs."
+  },
+  "17": {
+   "ev": [
+    "Those bears that arrived at the centre have suffered from severe physical and psychological trauma."
+   ],
+   "why": "Gấu đến trung tâm bị chấn thương nặng cả về thể chất lẫn tâm lý → trauma."
+  },
+  "18": {
+   "ev": [
+    "many have liver cancer as a result of being continually milked for bile"
+   ],
+   "why": "Việc rút mật liên tục khiến nhiều con bị ung thư gan → liver cancer."
+  },
+  "19": {
+   "ev": [
+    "to cope with \"heat-related\" ailments, such as eye conditions and liver disease"
+   ],
+   "why": "Người Trung Quốc dùng mật gấu chữa các bệnh 'nhiệt' như bệnh về mắt và bệnh gan → eye conditions / liver disease."
+  },
+  "20": {
+   "ev": [
+    "she negotiated an agreement with the Chinese government to work towards the eradication of bear farming"
+   ],
+   "why": "Robinson thoả thuận với chính phủ Trung Quốc để xoá bỏ việc nuôi gấu lấy mật → bear farming."
+  },
+  "21": {
+   "ev": [
+    "The bear came to the Animals Asia Moon Bear Rescue Centre in Chengdu, China, from a bear farm in 2000."
+   ],
+   "why": "Jasper đến từ một trang trại nuôi gấu, bị nhốt trong lồng, không lớn lên ngoài tự nhiên → NO."
+  },
+  "22": {
+   "ev": [
+    "bear bile has been used in Chinese medicine for over 3,000 years"
+   ],
+   "why": "Mật gấu được dùng trong y học cổ truyền Trung Quốc hơn 3.000 năm → YES."
+  },
+  "23": {
+   "ev": [
+    "Bears are milked for bile twice a day."
+   ],
+   "why": "Gấu bị rút mật hai lần mỗi ngày → mỗi ngày đều bị rút → YES."
+  },
+  "24": {
+   "ev": [
+    "There is some evidence from western medicine that a synthetic version of the active ingredient in bear bile, ursodeoxycholic acid, is able to treat a range of disorders"
+   ],
+   "why": "Có bằng chứng hoạt chất trong mật gấu chữa được một số bệnh (như viêm gan C) → không phải 'không có tác dụng' → NO."
+  },
+  "25": {
+   "ev": [],
+   "why": "Bài nói Robinson lập Animals Asia năm 1998 và thoả thuận với chính phủ Trung Quốc; không nhắc đến Liên Hợp Quốc → NOT GIVEN."
+  },
+  "26": {
+   "ev": [
+    "Bear bile has been used in traditional Chinese medicine and fetches a high price."
+   ],
+   "why": "Mật gấu phổ biến vì là thuốc cổ truyền và bán được giá rất cao (4.000 tệ/kg) → D. B sai vì mật gấu không rẻ."
+  },
+  "27": {
+   "ev": [
+    "she negotiated an agreement with the Chinese government to work towards the eradication of bear farming"
+   ],
+   "why": "Robinson lập Animals Asia để cứu gấu và chấm dứt việc nuôi gấu tàn bạo → C."
+  },
+  "28": {
+   "ev": [
+    "In spite of the rescue programme, bear bile extraction remains a cause of wanton and remorseless abuse."
+   ],
+   "why": "Cả bài tập trung vào sự tàn ác của việc kinh doanh mật gấu → A. D quá hẹp."
+  }
+ }
+}

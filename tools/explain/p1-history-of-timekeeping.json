@@ -1,0 +1,83 @@
+{
+ "id": "p1-history-of-timekeeping",
+ "q": {
+  "1": {
+   "ev": [
+    "There are various theories about how the 24 hour day developed."
+   ],
+   "why": "Nguồn gốc chính xác của cách tính giờ vẫn chưa rõ, có nhiều giả thuyết → YES theo đáp án gốc."
+  },
+  "2": {
+   "ev": [
+    "Life oil lamps, candles were used to mark the passage of time from one event to another, rather than tell the time of day."
+   ],
+   "why": "Ngày xưa nến và đèn dầu dùng để đánh dấu khoảng thời gian làm việc → YES."
+  },
+  "3": {
+   "ev": [
+    "There is archaeological evidence of oil lamps about 4,000 BCE"
+   ],
+   "why": "Có bằng chứng đèn dầu từ 4.000 TCN, nhưng bài không nói lúc đó dùng cho tôn giáo → NOT GIVEN."
+  },
+  "4": {
+   "ev": [
+    "Although accurate, shadow clocks relied on the sun"
+   ],
+   "why": "Đồng hồ bóng nắng chính xác, chỉ vô dụng khi trời tối hoặc nhiều mây → NO. File đáp án gốc ghi 'FALSE'; web đổi thành NO cho đúng dạng câu hỏi."
+  },
+  "5": {
+   "ev": [
+    "Measurements could be marked on the container or on a receptacle for the water."
+   ],
+   "why": "Đồng hồ nước đánh dấu vạch trên bình chứa → B."
+  },
+  "6": {
+   "ev": [
+    "to measure specific periods of time, and to determine the duration of sermons, university lectures"
+   ],
+   "why": "Đồng hồ cát dùng để đo một khoảng thời gian cụ thể (bài giảng, buổi học) → C. File đáp án gốc ghi A; web đã sửa theo bài đọc."
+  },
+  "7": {
+   "ev": [
+    "Although accurate, shadow clocks relied on the sun, and so were useless at night and in cloudy weather."
+   ],
+   "why": "Đồng hồ bóng nắng phụ thuộc mặt trời, vô dụng khi trời tối hoặc nhiều mây → A. File đáp án gốc ghi D; web đã sửa theo bài đọc."
+  },
+  "8": {
+   "ev": [
+    "It was possible to devise a way of measuring the level in the oil reservoir to measure the passing of time."
+   ],
+   "why": "Đo mực dầu trong bình chứa của đèn dầu để biết thời gian trôi qua → D. File đáp án gốc ghi C; web đã sửa theo bài đọc."
+  },
+  "9": {
+   "ev": [
+    "The obelisk also indicated whether it was morning or afternoon, as well as the summer and winter solstices."
+   ],
+   "why": "Đồng hồ bóng nắng không chỉ báo giờ mà còn báo hạ chí, đông chí → A."
+  },
+  "10": {
+   "ev": [
+    "In comparison with the candle or the oil lamp, the clepsydra was more reliable"
+   ],
+   "why": "Đồng hồ nước đáng tin cậy hơn nến và đèn dầu → B."
+  },
+  "11": {
+   "ev": [
+    "a device which relied on the steady flow of water from or into a container"
+   ],
+   "why": "Đồng hồ nước hoạt động nhờ dòng nước chảy đều vào/ra bình chứa → hình C."
+  },
+  "12": {
+   "ev": [
+    "One type of shadow clock consisted of a long stem with five variable marks and an elevated crossbar which cast a shadow over those marks."
+   ],
+   "why": "Đồng hồ bóng gỗ có thân dài và thanh ngang đổ bóng, giống thước chữ T → hình A."
+  },
+  "13": {
+   "ev": [
+    "It was possible to devise a way of measuring the level in the oil reservoir to measure the passing of time."
+   ],
+   "why": "Đo mực chất lỏng trong bình để biết thời gian → hình D theo đáp án gốc."
+  }
+ }
+}

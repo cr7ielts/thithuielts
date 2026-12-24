@@ -1,0 +1,273 @@
+{
+ "id": "p2-surfs-up",
+ "kind": "reading",
+ "groups": [
+  {
+   "from": 14,
+   "to": 19,
+   "kind": "letter",
+   "instruction": "Choose the correct letter A, B, C or D.",
+   "questions": [
+    {
+     "n": 14,
+     "text": "Longboards and shortboards",
+     "options": [
+      {
+       "v": "A",
+       "t": "often weigh more than 100 pounds today."
+      },
+      {
+       "v": "B",
+       "t": "are usually made out of solid wood."
+      },
+      {
+       "v": "C",
+       "t": "require surfers to perform difficult walking manoeuvres."
+      },
+      {
+       "v": "D",
+       "t": "are lighter and more manoeuvrable today."
+      }
+     ]
+    },
+    {
+     "n": 15,
+     "text": "The sport of surfing",
+     "options": [
+      {
+       "v": "A",
+       "t": "was invented by a group of European explorers."
+      },
+      {
+       "v": "B",
+       "t": "was first observed by native Tahitians."
+      },
+      {
+       "v": "C",
+       "t": "is commonly performed naked by both men and women."
+      },
+      {
+       "v": "D",
+       "t": "was first practised in the South Pacific."
+      }
+     ]
+    },
+    {
+     "n": 16,
+     "text": "Surfing has become very popular",
+     "options": [
+      {
+       "v": "A",
+       "t": "in windy coastal areas."
+      },
+      {
+       "v": "B",
+       "t": "on the fashionable west coast of Ireland."
+      },
+      {
+       "v": "C",
+       "t": "in Tahiti in recent years."
+      },
+      {
+       "v": "D",
+       "t": "all around the world."
+      }
+     ]
+    },
+    {
+     "n": 17,
+     "text": "Before a novice surfer takes to the water, he should",
+     "options": [
+      {
+       "v": "A",
+       "t": "check the latest weather report."
+      },
+      {
+       "v": "B",
+       "t": "avoid big waves."
+      },
+      {
+       "v": "C",
+       "t": "have good buoyancy."
+      },
+      {
+       "v": "D",
+       "t": "be aware of the risks involved."
+      }
+     ]
+    },
+    {
+     "n": 18,
+     "text": "Although a surfboard can help you stay buoyant, it can also",
+     "options": [
+      {
+       "v": "A",
+       "t": "get in the way of your safety in some cases."
+      },
+      {
+       "v": "B",
+       "t": "help you escape from dangerous sea life."
+      },
+      {
+       "v": "C",
+       "t": "be a very dangerous weapon."
+      },
+      {
+       "v": "D",
+       "t": "prevent concussion or death."
+      }
+     ]
+    },
+    {
+     "n": 19,
+     "text": "Unless you are pulled from the water quickly, a bad collision can prove",
+     "options": [
+      {
+       "v": "A",
+       "t": "hard to escape."
+      },
+      {
+       "v": "B",
+       "t": "life-saving."
+      },
+      {
+       "v": "C",
+       "t": "fatal."
+      },
+      {
+       "v": "D",
+       "t": "rare."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "from": 20,
+   "to": 21,
+   "kind": "multi",
+   "instruction": "Choose TWO letters, A-E. Which TWO of the following are hazards that surfers face?",
+   "options": [
+    {
+     "v": "A",
+     "t": "being held underwater by reefs."
+    },
+    {
+     "v": "B",
+     "t": "the potential for shark attacks."
+    },
+    {
+     "v": "C",
+     "t": "frequent encounters with jellyfish."
+    },
+    {
+     "v": "D",
+     "t": "demanding water conditions."
+    },
+    {
+     "v": "E",
+     "t": "hazardous rescue attempts."
+    }
+   ]
+  },
+  {
+   "from": 22,
+   "to": 23,
+   "kind": "multi",
+   "instruction": "Choose TWO letters, A-E. Which TWO of the following are true about surfing?",
+   "options": [
+    {
+     "v": "A",
+     "t": "It can become a rewarding career."
+    },
+    {
+     "v": "B",
+     "t": "It can be very rewarding as you see yourself improve."
+    },
+    {
+     "v": "C",
+     "t": "It can be an adrenalin rush."
+    },
+    {
+     "v": "D",
+     "t": "It can be expensive to start."
+    },
+    {
+     "v": "E",
+     "t": "It can be dangerous for swimmers around you."
+    }
+   ]
+  },
+  {
+   "from": 24,
+   "to": 26,
+   "kind": "gap",
+   "instruction": "Complete the table below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer. surfing: Surfing originated The South if the board's difficult collision & attacks in: Pacific leash becomes water concussion by local entangled in a conditions sealife",
+   "notes": [
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "surfing:"
+    },
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "Surfing originated The South if the board's difficult collision & attacks in: Pacific leash becomes water concussion by local entangled in a conditions sealife Common dangers {{24}} reef, can be include: deadly {{25}}"
+    },
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "Starting cost of"
+    },
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "five-day courses: accommodation meals lessons equipment {{26}}"
+    },
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "Include:"
+    }
+   ],
+   "noteTitle": "Subdivisions of Longboarding Shortboarding"
+  }
+ ],
+ "passage": {
+  "title": "Surf's Up",
+  "paras": [
+   {
+    "mark": "",
+    "text": "There are two major subdivision of surfing: longboarding and shortboarding. Their respective names represent differences in the type of surfboard used. Longboards are, as the name suggests, much longer and require a different riding style to shortboards."
+   },
+   {
+    "mark": "",
+    "text": "Surfboards were originally made of solid wood, and were large and cumbersome, often weighing in excess of 100 pounds. Nowadays, they are more commonly constructed out of polyurethane foam making them much lighter, which means better manoeuvrability for the boarder. This is especially beneficial for longboarders, whose boards can measure up to 3 metres in length. Successful longboarders must learn to carry out difficult walking manoeuvres up and down the board so as to set themselves in the optimal position for catching and riding the wave. The lighter the board, the easier it becomes to execute such manoeuvres. Shortboarders, whose boards are usually between 1.8 and 2 metres long, also benefit from greater manoeuvrability though and are able to turn and adjust more quickly thanks to the lighter boards."
+   },
+   {
+    "mark": "",
+    "text": "It is claimed that surfing was first observed being enjoyed by native Tahitians in 1767 by European explorers. Later travellers also reported seeing naked locals, both men and women, amusing themselves in the surf off the coast of Hawaii. Perhaps this is one of the reasons why the sport is synonymous with the South Pacific and Hawaii in particular. Today, however, the popularity of surfing is such that surf clubs have popped up almost everywhere, from the windy West Coast of Ireland to the ultrachic Californian beaches. Indeed, it is in Northern California where perhaps the most famous and glamorous surfing takes place."
+   },
+   {
+    "mark": "",
+    "text": "The prospective surfer would be well-advised to consider the dangers associated with the sport before he takes to the waves. Like all water sports, surfing carries with it the inherent danger of drowning. Although the board itself offers buoyancy, it can also be a hindrance, and a deadly one at that if its leash becomes entangled in a reef, holding the surfer underwater. Ideal water conditions for surfing can be extremely demanding on the body, too, and require the surfer to be an extremely competent swimmer."
+   },
+   {
+    "mark": "",
+    "text": "Collisions with sandbanks, reefs, surfboards and other surfers can also be extremely hazardous and can lead to concussion - a death sentence if the surfer is not rescued from the water quickly. Although rarer, attacks by marine animals are not uncommon, with sharks, rays, seals and jellyfish posing the greatest threats. You certainly need to be a courageous soul to brave the waves in this sport."
+   },
+   {
+    "mark": "",
+    "text": "But for those who insist on giving it a go, the rewards can be very gratifying, and it isn't too expensive to get up and running either. Surf schools in popular destinations offer multi-day beginner and intermediate courses that focus on the basic fundamentals. Five-day courses start from as little as £100 and there are all-inclusive camps, too, which cover accommodation, meals, lessons and equipment. Longboards, given their superior paddling speed and stability, are usually preferred by coaches for use with beginners. Typically, the courses break down the technique into separate skills: the first one being how to get into position to catch a wave, the second one being how to ride the wave and not fall off. Balance, of course, plays a crucial role, so a lot of time is dedicated to balance training exercises as well."
+   },
+   {
+    "mark": "",
+    "text": "Difficult though it may be to master the art of surfing, it can also be extremely rewarding, and there are few feelings to compare with the exhilaration of riding out your first wave. So, for those of you daredevil adrenalin junkies who fancy having a go, details of a surf club near you can be found on the British Surfing Association's website, britsurf.co.uk."
+   },
+   {
+    "mark": "",
+    "text": "And try to remember as your feet are dangling over the side of the board, Jaws was just a film; it ALMOST certainly won't happen to you!"
+   }
+  ]
+ }
+}

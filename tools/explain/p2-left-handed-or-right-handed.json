@@ -1,0 +1,81 @@
+{
+ "id": "p2-left-handed-or-right-handed",
+ "q": {
+  "14": {
+   "ev": [
+    "Furthermore, specialization on either side of the body is common among animals."
+   ],
+   "why": "Đoạn C: động vật (mèo, ngựa, cua) cũng ưu tiên một bên cơ thể → C."
+  },
+  "15": {
+   "ev": [
+    "The probability that two right-handed people would have a left-handed child is only about 9.5 percent."
+   ],
+   "why": "Đoạn A đưa số liệu về tỉ lệ sinh con thuận tay trái → A."
+  },
+  "16": {
+   "ev": [
+    "children do not settle on either their right of left hand until they are two or three years old"
+   ],
+   "why": "Đoạn B: trẻ chỉ cố định tay thuận khi 2–3 tuổi → B."
+  },
+  "17": {
+   "ev": [
+    "Yet lefties are prevalent among artists, composers and the generally acknowledged great political thinkers."
+   ],
+   "why": "Đoạn F: người thuận tay trái phổ biến trong nghề nghệ sĩ, nhà soạn nhạc, nhà tư tưởng → F."
+  },
+  "18": {
+   "ev": [
+    "Interest in hemispheres dates back to at least 1836."
+   ],
+   "why": "Đoạn D: nghiên cứu về chức năng bán cầu não có từ năm 1836 → D."
+  },
+  "19": {
+   "ev": [
+    "think that the origin of human speech lies in gestures"
+   ],
+   "why": "Corballis: ngôn ngữ bắt nguồn từ cử chỉ nên ảnh hưởng tới tay thuận → D."
+  },
+  "20": {
+   "ev": [
+    "hypothesized that no single gene determines handedness"
+   ],
+   "why": "Marian Annett: không có gen duy nhất quyết định tay thuận; với một số người nó hoàn toàn ngẫu nhiên → B."
+  },
+  "21": {
+   "ev": [
+    "in 96 percent of right-handed people, language is processed much more intensely in the left hemisphere"
+   ],
+   "why": "Brenda Milner: ngôn ngữ chủ yếu được xử lý ở bán cầu trái → A."
+  },
+  "22": {
+   "ev": [
+    "Hepper speculates that fetuses tend to prefer whichever side of the body is developing quicker and that their movements, in turn, influence the brain's development"
+   ],
+   "why": "Peter Hepper: bên cơ thể phát triển nhanh hơn ảnh hưởng tới não của thai nhi → C."
+  },
+  "23": {
+   "ev": [
+    "One in five sets of identical twins involves one right-handed and one left-handed person, despite the fact that their genetic material is the same."
+   ],
+   "why": "Sinh đôi cùng gen nhưng tay thuận khác nhau → gen không phải yếu tố duy nhất → YES."
+  },
+  "24": {
+   "ev": [],
+   "why": "Bài không so sánh tỉ lệ thuận tay trái giữa nam và nữ → NOT GIVEN."
+  },
+  "25": {
+   "ev": [
+    "Other experts showed little interest in the Frenchman's ideas."
+   ],
+   "why": "Giới chuyên môn ít quan tâm đến ý tưởng của Dax → không được công nhận rộng rãi → NO."
+  },
+  "26": {
+   "ev": [
+    "Wada temporarily paralyzed one side of a healthy brain"
+   ],
+   "why": "Wada nghiên cứu trên não khoẻ mạnh, không phải người có vấn đề ngôn ngữ → NO. (File đáp án gốc ghi NOT GIVEN; web đã sửa.)"
+  }
+ }
+}

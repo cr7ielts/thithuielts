@@ -1,0 +1,81 @@
+{
+ "id": "p2-novice-and-expert",
+ "q": {
+  "14": {
+   "ev": [
+    "The novice needs to learn the guiding principles and rules of a given task in order to perform that task."
+   ],
+   "why": "Người mới cần học các nguyên tắc chỉ dẫn và quy tắc để làm được nhiệm vụ → guiding principles and rules."
+  },
+  "15": {
+   "ev": [
+    "Generally, a novice will find a mentor to guide her through the process."
+   ],
+   "why": "Người mới được người hướng dẫn chỉ dạy → mentor."
+  },
+  "16": {
+   "ev": [
+    "the journeyman finds patterns not only with cases but also between cases"
+   ],
+   "why": "Ở giai đoạn journeyman, người học nhận ra các mô thức trong và giữa các trường hợp → patterns (of behavior)."
+  },
+  "17": {
+   "ev": [
+    "With more practice and exposure to increasingly complex cases"
+   ],
+   "why": "Journeyman tiếp xúc với các trường hợp ngày càng phức tạp → complex."
+  },
+  "18": {
+   "ev": [
+    "Once she creatively generates knowledge, rather than simply matching superficial patterns, she becomes an expert."
+   ],
+   "why": "Chuyên gia đưa ra dự đoán và tạo ra kiến thức mới → knowledge."
+  },
+  "19": {
+   "ev": [
+    "A novice, for example, might group objects together by color or size, whereas an expert would group the same objects according to their function or utility."
+   ],
+   "why": "Người mới phân loại theo màu, kích thước; chuyên gia theo chức năng → không cùng hệ thống → FALSE."
+  },
+  "20": {
+   "ev": [],
+   "why": "Bài nói chuyên gia có trí nhớ chuyên môn tốt hơn, nhưng không nói việc đào tạo người mới tập trung vào kỹ năng ghi nhớ → NOT GIVEN."
+  },
+  "21": {
+   "ev": [
+    "experts perform tasks in their domains faster than novices and commit fewer errors while problem solving"
+   ],
+   "why": "Chuyên gia làm nhanh hơn, ít lỗi hơn trong lĩnh vực của mình → hiệu quả hơn → TRUE."
+  },
+  "22": {
+   "ev": [
+    "than do novice, who immediately seek to find a solution"
+   ],
+   "why": "Người mới lập tức tìm cách giải ngay → TRUE."
+  },
+  "23": {
+   "ev": [
+    "Experts are aware of the limits of their domain knowledge"
+   ],
+   "why": "Chuyên gia tự giám sát tốt hơn, nhận ra lỗi và giới hạn kiến thức của mình → TRUE."
+  },
+  "24": {
+   "ev": [
+    "Theorists and researchers differ when trying to explain why experts are less accurate forecasters than statistical models."
+   ],
+   "why": "Chuyên gia dự báo kém chính xác hơn mô hình thống kê → accurate."
+  },
+  "25": {
+   "ev": [
+    "A number of researchers point to human biases to explain unreliable expert predictions."
+   ],
+   "why": "Một số nhà nghiên cứu cho rằng nguyên nhân là thiên kiến của con người → human bias."
+  },
+  "26": {
+   "ev": [
+    "Despite such efforts, the literature shows little consensus regarding the causes or manifestation of human bias."
+   ],
+   "why": "Có rất ít sự đồng thuận về nguyên nhân và biểu hiện của thiên kiến → consensus."
+  }
+ }
+}

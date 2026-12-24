@@ -1,0 +1,81 @@
+{
+ "id": "p2-the-mysteries-of-water",
+ "q": {
+  "1": {
+   "ev": [
+    "So even during the ice ages, life kept going on to flourish on lake floors and in the deep ocean."
+   ],
+   "why": "Section B nói các đặc tính của nước giúp sự sống tồn tại qua kỷ băng hà, làm dịu biến đổi khí hậu → vai trò quan trọng với sinh vật → i."
+  },
+  "2": {
+   "ev": [
+    "The way its molecules are composed of two hydrogen atoms and one oxygen atom"
+   ],
+   "why": "Section C mô tả cấu tạo phân tử nước (2 H, 1 O) và điện tích → vi."
+  },
+  "3": {
+   "ev": [
+    "Hydrogen bonds are even weaker than the bonds that link the atoms within molecules together"
+   ],
+   "why": "Section D phân tích đặc điểm liên kết hydro và cách sắp xếp tứ diện → iii."
+  },
+  "4": {
+   "ev": [
+    "Some physicists had suggested that water placed under certain extreme conditions may separate into two different structures"
+   ],
+   "why": "Section E bàn về cấu trúc của nước (một hay hai cấu trúc) và phát hiện mới đặt lại câu hỏi → viii."
+  },
+  "5": {
+   "ev": [
+    "The characteristic that sparked their interest was a peak point in the absorption spectrum that is not anticipated by the traditional model of liquid water."
+   ],
+   "why": "Section F nói phổ hấp thụ/phát xạ tia X cho thấy cấu trúc của nước lỏng phải được nghĩ lại → v."
+  },
+  "6": {
+   "ev": [
+    "At the top, near the ice cube, you'll find it to be around 0 0C, but at the bottom, it should be about 4 0C."
+   ],
+   "why": "Trên 0°C, dưới 4°C → nhiệt độ trên và dưới khác nhau, trái với 'generally the same' → NO."
+  },
+  "7": {
+   "ev": [
+    "It freezes from the top down rather than the bottom up. So even during the ice ages, life kept going on to flourish on lake floors and in the deep ocean."
+   ],
+   "why": "Nước đóng băng từ trên xuống nên đáy vẫn ấm hơn, sự sống vẫn phát triển ở đáy đại dương → YES."
+  },
+  "8": {
+   "ev": [
+    "According to Wilhelm Roentgen, the man who discovered the X-ray"
+   ],
+   "why": "Bài chỉ nói Roentgen là người phát hiện tia X, không nói ông phát hiện tia X 'cho phân tử nước' → NOT GIVEN."
+  },
+  "9": {
+   "ev": [
+    "The oxygen atom has a slight negative charge whilst the hydrogen atoms share a compensating positive charge."
+   ],
+   "why": "Oxy mang điện âm, chỉ hydro mang điện dương → không phải cả hai cùng dương → NO."
+  },
+  "10": {
+   "ev": [
+    "each H20 molecule is surrounded by four neighbours organized in the shaping of a triangular pyramid better known as a tetrahedron"
+   ],
+   "why": "Cấu trúc là tứ diện (kim tự tháp tam giác), không phải hình năm cạnh → NO."
+  },
+  "11": {
+   "ev": [
+    "They were using X-ray absorption spectroscopy to research the amino acid glycine."
+   ],
+   "why": "'scrutinising' = 'research'; dùng X-ray absorption spectroscopy để nghiên cứu glycine → YES."
+  },
+  "12": {
+   "ev": [
+    "the water containing their glycine sample was producing a far more interesting spectrum than the amino acids did"
+   ],
+   "why": "Nước chứa mẫu glycine cho phổ 'far more interesting' hơn amino acid → 'superior spectrum' → YES."
+  },
+  "13": {
+   "ev": [],
+   "why": "Bài chỉ so sánh hai đỉnh bước sóng ngắn/dài và đỉnh ngắn mạnh hơn; không nói bước sóng ngắn 'phụ thuộc' vào bước sóng dài → NOT GIVEN."
+  }
+ }
+}

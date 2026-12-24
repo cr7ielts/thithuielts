@@ -113,58 +113,74 @@
 ]
 },
 "31": {
-"why": "Câu 31–35 xem phương án trên đề giấy. Đoạn nghe: báo chí hay đăng tin động vật biết đếm; thí nghiệm khỉ xếp nhóm đồ vật chỉ cho thấy chúng nhận biết kích thước, không chứng minh biết đếm như người.",
+"why": "Người nói không tin: nghiên cứu \"claiming to show that monkeys can count\" chỉ cho thấy khỉ nhận biết kích thước, \"does not prove that they can count like humans do, far from it\" → B.",
 "t": [
 57,
 142
 ]
 },
 "32": {
-"why": "Thí nghiệm vượn bấm phím viết câu: 96% \"câu\" là để đòi phần thưởng tức thì; gắn ký hiệu với phần thưởng không phải là ngôn ngữ.",
+"why": "Vượn bấm phím viết câu, nhưng gắn ký hiệu với phần thưởng \"does not add up to language production in any accepted sense\" → C.",
 "t": [
 142,
 182
 ]
 },
 "33": {
-"why": "Con người hay diễn giải hành vi động vật theo suy nghĩ của mình; chó sống trong thế giới mùi, chim bồ câu định hướng bằng từ trường.",
+"why": "\"We human beings… are visual animals, and it's because of this that we rate other animals with good eyesight as being intelligent\" → B.",
 "t": [
-182,
-209
+208,
+219
 ]
 },
 "34": {
-"why": "Chuột từng bị coi kém khỉ chỉ vì thua ở bài phân biệt ký hiệu nhìn; với bài phân biệt mùi thì chúng làm rất tốt.",
+"why": "Với bài \"distinguishing and remembering different smells\", chuột \"passed the tests with flying colors\" → A. Chúng kém ở bài ký hiệu nhìn.",
 "t": [
-209,
-245
+219,
+246
 ]
 },
 "35": {
-"why": "Mô hình nhận thức (cognitive model) từ thập niên 1960: cân bằng giữa điểm giống và khác, chấp nhận rằng động vật có tư duy.",
+"why": "Ngựa tìm đường về nhà \"by recognizing landmarks along a familiar trail\".",
 "t": [
-245,
-290
+298,
+307
 ]
 },
 "36": {
-"why": "Ngựa tìm đường về nhà \"by recognising landmarks along a familiar trail\"."
+"why": "\"Sheep can recognize large numbers of people by their faces\".",
+"t": [
+312,
+324
+]
 },
 "37": {
-"why": "\"Sheep can recognise large numbers of people by their faces\"."
+"why": "Người vừa chạy vừa đá bóng chính xác; \"animals can perform similar feats of coordination\", như chim bắt côn trùng giữa không trung.",
+"t": [
+345,
+364
+]
 },
 "38": {
-"why": "Con người thiên về thị giác nên \"we rate other animals with good eyesight as being intelligent\".",
+"why": "Ngôn ngữ người cho phép \"thoughts about thoughts, ideas about ideas\"; \"animals, believe me, cannot think in this way\".",
 "t": [
-209,
-220
+364,
+391
 ]
 },
 "39": {
-"why": "Có người cho rằng phủ nhận ngôn ngữ động vật \"reduces animals to the status of machines or robots\"."
+"why": "Có người cho rằng phủ nhận ngôn ngữ động vật \"reduces animals to the status of machines or robots\".",
+"t": [
+391,
+408
+]
 },
 "40": {
-"why": "\"The key to appreciating animals… is to study… what they do well\"."
+"why": "\"The key to appreciating animals… is to study them in their own terms. In other words, to study what they do well\".",
+"t": [
+407,
+422
+]
 },
 "11": {
 "why": "Pháo hoa khai mạc \"down by the lake\"."

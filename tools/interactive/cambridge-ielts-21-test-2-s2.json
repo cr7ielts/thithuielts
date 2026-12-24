@@ -1,0 +1,95 @@
+{
+ "id": "cambridge-ielts-21-test-2-s2",
+ "kind": "section",
+ "groups": [
+  {
+   "from": 11,
+   "to": 12,
+   "kind": "multi",
+   "instruction": "Which TWO pieces of advice are given about the Marsden Coastal Walk?",
+   "options": [
+    {
+     "v": "A",
+     "t": "Stop for lunch in an ancient town."
+    },
+    {
+     "v": "B",
+     "t": "Don't miss the ruins of a certain building."
+    },
+    {
+     "v": "C",
+     "t": "Catch a boat to the start of this walk."
+    },
+    {
+     "v": "D",
+     "t": "Be careful of the steep and rocky paths."
+    },
+    {
+     "v": "E",
+     "t": "Don't worry about getting lost."
+    }
+   ]
+  },
+  {
+   "from": 13,
+   "to": 14,
+   "kind": "multi",
+   "instruction": "Which TWO things are said about the Melby Heritage Walk?",
+   "options": [
+    {
+     "v": "A",
+     "t": "This walk is mostly downhill."
+    },
+    {
+     "v": "B",
+     "t": "The paths can get busy during the day."
+    },
+    {
+     "v": "C",
+     "t": "This is a circular walk."
+    },
+    {
+     "v": "D",
+     "t": "A tower stands on the site of an older structure."
+    },
+    {
+     "v": "E",
+     "t": "There are far-reaching views the whole way."
+    }
+   ]
+  },
+  {
+   "from": 15,
+   "to": 20,
+   "kind": "letter",
+   "instruction": "Label the map below. Write the correct letter, A-I, next to Questions 15-20.",
+   "questions": [
+    {
+     "n": 15,
+     "text": "Exhibition"
+    },
+    {
+     "n": 16,
+     "text": "Baths"
+    },
+    {
+     "n": 17,
+     "text": "Tools"
+    },
+    {
+     "n": 18,
+     "text": "Vehicles"
+    },
+    {
+     "n": 19,
+     "text": "Ponies"
+    },
+    {
+     "n": 20,
+     "text": "Education centre"
+    }
+   ]
+  }
+ ],
+ "paper": true
+}

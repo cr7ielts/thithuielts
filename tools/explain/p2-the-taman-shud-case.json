@@ -1,0 +1,89 @@
+{
+ "id": "p2-the-taman-shud-case",
+ "q": {
+  "15": {
+   "ev": [
+    "an unused 10:50 a.m. ticket from Adelaide Railway Station to Henley Beach for the 30th November"
+   ],
+   "why": "Vé tàu chưa dùng đi Henley Beach ngày 30/11 → người đàn ông lỡ chuyến tàu đến Henley Beach."
+  },
+  "16": {
+   "ev": [
+    "the autopsy revealed that his death had been unnatural, but determined no cause of death"
+   ],
+   "why": "Khám nghiệm tử thi không xác định được nguyên nhân tử vong → cause of death."
+  },
+  "17": {
+   "ev": [
+    "police discovered five lines of letters that appeared to be some sort of secret code"
+   ],
+   "why": "Cuốn sách có năm dòng chữ giống mật mã → (secret) code."
+  },
+  "18": {
+   "ev": [
+    "In the back cover, they also found a phone number which led them to a 27-year-old woman known as \"Jestyn\""
+   ],
+   "why": "Bìa sau có số điện thoại của Jestyn → (phone) number."
+  },
+  "19": {
+   "ev": [
+    "who lived on Moseley Street, a stone's throw from the crime scene"
+   ],
+   "why": "Jestyn sống trên phố Moseley → Moseley Street."
+  },
+  "20": {
+   "ev": [
+    "Jestyn denied any knowledge of the man and was generally guarded and non-committal throughout the police interview"
+   ],
+   "why": "Jestyn dè dặt, không nói rõ ràng khi bị thẩm vấn → guarded and non-committal."
+  },
+  "21": {
+   "ev": [
+    "As for the code? Despite years of research by cryptology experts and students, no one has managed to crack it to this day."
+   ],
+   "why": "Mật mã đến nay vẫn chưa được giải → F. B là bẫy vì chủ ngữ là mật mã, không phải người giải."
+  },
+  "22": {
+   "ev": [
+    "a journalist named Frank Kennedy discovered that the piece of paper with the printed words had been ripped from the last page of The Rubáiyát"
+   ],
+   "why": "Nhà báo Frank Kennedy phát hiện mẩu giấy xé từ cuốn Rubáiyát, vô tình giúp cảnh sát điều tra → D."
+  },
+  "23": {
+   "ev": [
+    "following an interview on the show 60 Minutes with Kate Thompson, the daughter of \"Jestyn\"-whose actual name was revealed to be Jo Thompson"
+   ],
+   "why": "Danh tính thật của Jestyn được con gái tiết lộ năm 2013 → C."
+  },
+  "24": {
+   "ev": [
+    "Also participating in the show were Roma and Rachel Egan, wife and daughter respectively of Kate Thompson's late brother Robin, whom many believe to have been the Somerton man's son."
+   ],
+   "why": "Roma Egan (chị dâu của Kate) tin con gái mình có quan hệ họ hàng với người đàn ông Somerton → A."
+  },
+  "25": {
+   "ev": [
+    "although he had clearly died of heart failure, his heart had been healthy"
+   ],
+   "why": "Tim của ông hoàn toàn khoẻ mạnh → D. A sai vì bài không nói tim ngừng đập 'không lý do'; B sai vì không có dấu hiệu đầu độc."
+  },
+  "26": {
+   "ev": [
+    "which he reported having found in the back seat of his car six months earlier, around the time the corpse had been discovered"
+   ],
+   "why": "Người đàn ông địa phương đã giữ cuốn sách sáu tháng sau vụ án → B."
+  },
+  "27": {
+   "ev": [
+    "many believing that he was American due to the predominantly US way the stripes slanted on his tie"
+   ],
+   "why": "Một lý do cho rằng ông là người Mỹ: sọc cà vạt kiểu Mỹ → C."
+  },
+  "28": {
+   "ev": [
+    "Also participating in the show were Roma and Rachel Egan"
+   ],
+   "why": "Roma và Rachel Egan cũng lên cùng chương trình với Kate Thompson → D. C sai vì yêu cầu năm 2011 là một yêu cầu khác trước đó."
+  }
+ }
+}

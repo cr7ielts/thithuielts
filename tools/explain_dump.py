@@ -5,10 +5,11 @@ import json, os, re, sys
 import extract_interactive as E
 
 T = E.T
+BANKS = [('bank-reading.js', 'READING_BANK'), ('bank-extra.js', 'EXTRA_READING')]
 
 
 def dump(iid):
-    item = next(x for x in E.js_items('bank-reading.js', 'READING_BANK') if x['id'] == iid)
+    item = next(x for f, c in BANKS for x in E.js_items(f, c) if x['id'] == iid)
     d = json.load(open(os.path.join(T, 'interactive', iid + '.json'), encoding='utf8'))
     print(f'### {iid} — {item["title"]}')
     for p in d['passage']['paras']:
@@ -26,7 +27,7 @@ if __name__ == '__main__':
     if sys.argv[1] == '--todo':
         part = int(sys.argv[3]) if len(sys.argv) > 3 else 0
         done = {f[:-5] for f in os.listdir(os.path.join(T, 'explain'))} if os.path.isdir(os.path.join(T, 'explain')) else set()
-        ids = [x['id'] for x in E.js_items('bank-reading.js', 'READING_BANK')
+        ids = [x['id'] for f, c in BANKS for x in E.js_items(f, c)
                if (not part or x['part'] == part) and os.path.exists(os.path.join(T, 'interactive', x['id'] + '.json')) and x['id'] not in done]
         print(len(ids), 'bài chưa có giải thích'); print('\n'.join(ids))
     else:

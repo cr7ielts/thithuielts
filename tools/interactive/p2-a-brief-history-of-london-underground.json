@@ -1,0 +1,194 @@
+{
+ "id": "p2-a-brief-history-of-london-underground",
+ "kind": "reading",
+ "groups": [
+  {
+   "from": 1,
+   "to": 6,
+   "kind": "tfng",
+   "instruction": "Do the following statements agree with the information given in Reading Passage 1? TRUE if the statement is true according to the passage FALSE if the statement is false according to the passage NOT GIVEN if the information is not given in the passage",
+   "questions": [
+    {
+     "n": 1,
+     "text": "More than a billion commuters use London Underground every day."
+    },
+    {
+     "n": 2,
+     "text": "London Underground would not be considered a unique concept were it to be build today."
+    },
+    {
+     "n": 3,
+     "text": "In the 19th century, railway companies were not allowed to build stations within central London."
+    },
+    {
+     "n": 4,
+     "text": "Charles Pearson's London Underground plan was a precursor of his Fleet Valley rail tunnel idea."
+    },
+    {
+     "n": 5,
+     "text": "The first section of the Metropolitan District Railway, opened in 1868, took five years to complete."
+    },
+    {
+     "n": 6,
+     "text": "The British government promised great financial returns to private investors to convince them to fund London Underground."
+    }
+   ]
+  },
+  {
+   "from": 7,
+   "to": 10,
+   "kind": "letter",
+   "instruction": "Choose the correct letter, A, B, C or D.",
+   "questions": [
+    {
+     "n": 7,
+     "text": "During the first year of its operation, the Metropolitan Railway",
+     "options": [
+      {
+       "v": "A",
+       "t": "encouraged passengers to grow beards to block the smell."
+      },
+      {
+       "v": "B",
+       "t": "was not particularly successful."
+      },
+      {
+       "v": "C",
+       "t": "had more than 11 million passengers."
+      },
+      {
+       "v": "D",
+       "t": "was as bad as it is nowadays during the summer months."
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "text": "At the end of the 19th century,",
+     "options": [
+      {
+       "v": "A",
+       "t": "London Underground stopped using shallow tunnels."
+      },
+      {
+       "v": "B",
+       "t": "a new London Underground line was completed."
+      },
+      {
+       "v": "C",
+       "t": "a new method of moving trains with electricity was invented."
+      },
+      {
+       "v": "D",
+       "t": "the City and South London Railway was established."
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "text": "The Victoria Line",
+     "options": [
+      {
+       "v": "A",
+       "t": "was originally named the Viking Line."
+      },
+      {
+       "v": "B",
+       "t": "was the first London Underground line to use electric traction."
+      },
+      {
+       "v": "C",
+       "t": "was the fourth London Underground line to be built."
+      },
+      {
+       "v": "D",
+       "t": "was built more than 70 years after its predecessor."
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "text": "The London Passenger Transport Board",
+     "options": [
+      {
+       "v": "A",
+       "t": "replaced the private companies that previously owned London Underground."
+      },
+      {
+       "v": "B",
+       "t": "released the first diagram of the Underground map in 1933."
+      },
+      {
+       "v": "C",
+       "t": "was established by private developers."
+      },
+      {
+       "v": "D",
+       "t": "controlled most of London's transport services."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "from": 11,
+   "to": 13,
+   "kind": "gap",
+   "instruction": "Complete the sentences below. Choose NO MORE THAN TWO WORDS from Reading Passage 2 for each answer.",
+   "notes": [
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "11 Since 2003, London commuters have been able to listen to {{11}} in and outside London Underground stations."
+    },
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "12 London Underground not only attracted a lot of business to London but also helped it to become a {{12}}"
+    },
+    {
+     "level": 0,
+     "bullet": "",
+     "text": "13 London Underground does have its {{13}} but it's still a unique and important cultural phenomenon."
+    }
+   ]
+  }
+ ],
+ "passage": {
+  "title": "A Brief History of London Underground",
+  "paras": [
+   {
+    "mark": "",
+    "text": "It is a staple of not just the capital of the UK, but of British culture in general. It is used by more than 1.3 billion people per year, and it is more than 400 kilometres long. It has survived fires, floods, terrorist attacks and two world wars, and it has been described as \"form of mild torture\", a \"twopenny tube\" and a system of \"padded cells\". It is the London Underground, and it has been around for more than 150 years. But how did it all start?"
+   },
+   {
+    "mark": "",
+    "text": "The idea of an intricate train network running underneath a vibrant and heavily populated city like London might not be such a novelty in contemporary society, but it certainly was one back in the early 19th century when it was first conceived. In fact, the only reason such a notion-at the time described by The Times as an \"insult to common sense\" - was even entertained in the first place was pure desperation: during the Victorian era, London roads were insufferably overcrowded, and a Royal Commission of 1846 meant that central London was out of bounds for railway companies, whose mainline railways all had to stop just outside the City and West End. A way to connect Paddington, Euston and King's Cross was, therefore, a necessity to relieve the congested streets, and Charles Pearson, the man who originally envisioned a Fleet Valley rail tunnel just fifteen years after the first steam passenger service was opened in 1830, couldn't have come up with his plan for what was to become London Underground at a better time."
+   },
+   {
+    "mark": "",
+    "text": "And so the story begins, in 1863, with the opening of the Metropolitan Railway, which ran between Paddington (called Bishop's Road at the time) and Farringdon, serving a total of eight stations. Five years later, in 1868, the first section of the Metropolitan District Railway (now incorporated into the District and Circle lines) followed, running from South Kensington to Westminster. Within the first fifty years, much of what is known as Zone 1 of the London Underground system today would be built, all funded by private developers. (Unfortunately for them, none would get the financial returns they had been promised.)"
+   },
+   {
+    "mark": "",
+    "text": "People nowadays might complain about the atmosphere in London Underground, particularly in the summer, but it is nothing compared to the conditions the Metropolitan Railway's passengers had to weather during the first years of its operation. So foul was the smell in the tunnels that spread under the city that drivers were allowed to grow beards, in hopes that this would protect them from inhaling the billowing smokes. (According to the account of a civil servant from that time, the stink in the underground was comparable to that of a 'crocodile's breath'.) Nevertheless, the line was a smashing success from the very beginning, with more than 11 million passengers in just the first year."
+   },
+   {
+    "mark": "",
+    "text": "The second spate of construction works arrived with the development of electric traction at the end of the 19th century, which meant that trains no longer had to run through shallow tunnels to allow room for the steam produced by the engines to escape. Instead, new tunnels could now be dug, cutting deeper into the belly of the city. The first deep-level electric railway was opened in December 1890 by the City and South London Railway, connecting King William Street to Stockwell. In the following fifty years, the existing tube lines would systematically be extended, branching into London's various suburbs. Surprisingly, it would take until 1968 for an entirely new line to open again: the Victoria Line (provisionally named the Viking Line), which was followed by the Jubilee Line eleven years later."
+   },
+   {
+    "mark": "",
+    "text": "As I mentioned above, London Underground's first lines were built by private developers, meaning that each line was owned by different companies. This changed in 1933 when all of those companies were nationalised and merged to form the London Passenger Transport Board, which controlled London's railway, tram, trolleybus, bus and coach services. (Coincidentally, 1933 was also the year the first diagram of the iconic Underground map was first presented by Harry Beck.) The London Passenger Transport Board itself was nationalised in 1948."
+   },
+   {
+    "mark": "",
+    "text": "The next wave of changes came at the turn of the 21st century, and has continued to unfold well into its second decade: in 2003, the famous Oyster card was introduced-a wireless travel card that can be charged up with the money to be used for single fares or weekly, monthly, and yearly travel tickets. Busking was also legalised the same year. In 2007, London Underground achieved its next important milestone, reaching 1 billion passengers per year, and in 2009 it was named the best Metro system in Europe. In early 2016, a new Crossrail line named after Queen Elizabeth II was announced, which is due to open in late 2018. This will be the first new line in nearly forty years. And the story goes on."
+   },
+   {
+    "mark": "",
+    "text": "So, there you have it. The underground system that every Londoner loves to hate, but without which London never would have become the sort of financial hub and melting pot it is today. A history spanning across three centuries, all of which contributed to the creation of not just a transport system, but a unique, daring brand, and a cultural phenomenon the likes of which the world had never seen before. Perhaps it is, as its critics contend, too busy, too hot, too pricey and too grimy. But it is also a remarkable achievement, for Londoners and non-Londoners alike, and it should be treasured regardless of its shortcomings."
+   }
+  ]
+ }
+}

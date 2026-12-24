@@ -1,0 +1,83 @@
+{
+ "id": "p1-food-for-thought-2",
+ "q": {
+  "1": {
+   "ev": [
+    "it might seem odd that one of the school's purpose-built classrooms has been emptied of pupils and turned into a storeroom for sacks of grain"
+   ],
+   "why": "Đoạn A: một phòng học bị dùng làm kho chứa lương thực, điều có vẻ lạ → iii."
+  },
+  "2": {
+   "ev": [
+    "No war lays waste Malawi, nor is the land unusually crowed or infertile, but Malawians still have trouble finding enough to eat."
+   ],
+   "why": "Đoạn B: Malawi không chiến tranh, không đông dân, đất không cằn, tức không có lý do thông thường nào, mà vẫn đói → x."
+  },
+  "3": {
+   "ev": [
+    "Donors such as the World Food Progamme (WFP) provide the food"
+   ],
+   "why": "Đoạn C mô tả cách chương trình vận hành: WFP cấp lương thực, tình nguyện viên nấu, trẻ xếp hàng nhận → viii."
+  },
+  "4": {
+   "ev": [
+    "When the school's feeding programme was introduced, enrolment at Msekeni doubled."
+   ],
+   "why": "Đoạn D: chương trình bữa ăn làm số học sinh đi học tăng gấp đôi → ix."
+  },
+  "5": {
+   "ev": [
+    "But they have not. Pass rates at Msekeni improved dramatically, from 30% to 85%."
+   ],
+   "why": "Đoạn E: tưởng chất lượng sẽ giảm nhưng tỉ lệ đỗ lại tăng mạnh → vi."
+  },
+  "6": {
+   "ev": [
+    "Better nutrition makes for brighter children. Most immediately, well-fed children find it easier to concentrate."
+   ],
+   "why": "Đoạn F giải thích vì sao ăn tốt giúp học tốt (tập trung, não phát triển) → i."
+  },
+  "7": {
+   "ev": [
+    "On a global scale, the good news is that people are eating better than ever before."
+   ],
+   "why": "Đoạn G nhìn ở quy mô toàn cầu → iv."
+  },
+  "8": {
+   "ev": [
+    "Girls, who are more likely than boys to be kept out of school, are given extra snacks to take home."
+   ],
+   "why": "Chỉ học sinh nữ được thêm đồ ăn mang về (extra snacks)."
+  },
+  "9": {
+   "ev": [
+    "sending children out to gather firewood or help in the fields"
+   ],
+   "why": "Trẻ nhà nghèo bị bắt đi nhặt củi (firewood) thay vì đi học."
+  },
+  "10": {
+   "ev": [
+    "Pass rates at Msekeni improved dramatically, from 30% to 85%."
+   ],
+   "why": "Tỉ lệ đỗ tăng lên 85%."
+  },
+  "11": {
+   "ev": [
+    "Homo sapiens has grown 50% bigger since the industrial revolution."
+   ],
+   "why": "Từ cách mạng công nghiệp, con người lớn thêm 50%."
+  },
+  "12": {
+   "ev": [
+    "so half the lessons take place in the shade of yellow-blossomed acacia trees"
+   ],
+   "why": "Một nửa số tiết học diễn ra ngoài trời dưới bóng cây keo → A."
+  },
+  "13": {
+   "ev": [
+    "When the influx of new pupils is not accompanied by any increase in the number of teachers, as was the case at Msekeni"
+   ],
+   "why": "Học sinh tăng nhưng không tuyển thêm giáo viên → C."
+  }
+ }
+}

@@ -375,7 +375,7 @@ def instruction(block, lo):
 
 # ---------------- bài đọc (Reading) ----------------
 def passage_of(text):
-    marks = list(re.finditer(r'(?m)^[^\S\n]*([A-J])\s{1,4}(?=[A-Z“"‘\'`])', text))
+    marks = list(re.finditer(r'(?m)^[^\S\n]*([A-L])\s{1,4}(?=[A-Z“"‘\'`])', text))
     # bài đọc kết thúc ở dòng "Questions N" (hoặc tiêu đề phần đề in lại: "READING PASSAGE 2 / You should spend…")
     qlines = [m.start() for m in re.finditer(r'(?im)^[^\S\n]*(?:Questions?\s+\d|reading passage\s*\d|you should spend about)', text)]
     q_between = lambda a, b: any(a < q < b for q in qlines)
@@ -557,7 +557,8 @@ def check(data, item):
         if g['kind'] == 'heading' and len(g.get('bank', [])) < (g['to'] - g['from'] + 1): bad.append(f"{g['from']}-{g['to']}: thiếu danh sách heading")
         if g['kind'] == 'multi' and len(g.get('options', [])) < 4: bad.append(f"{g['from']}-{g['to']}: thiếu phương án")
         if g['kind'] == 'letter' and not g.get('bank') and not all(q.get('options') for q in g.get('questions', [])) \
-           and not para_matching(g, item, marks):
+           and not para_matching(g, item, marks) \
+           and not re.search(r'(?i)label the (?:map|plan|diagram)', g.get('instruction', '')):   # bản đồ: chữ cái A–I nằm trên hình
             bad.append(f"{g['from']}-{g['to']}: thiếu phương án A/B/C")
         for q in g.get('questions', []):
             if not q['text']: bad.append(f"câu {q['n']}: trống")

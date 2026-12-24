@@ -1,0 +1,87 @@
+{
+ "id": "p1-the-cacao-a-sweet-history",
+ "q": {
+  "1": {
+   "ev": [
+    "The seeds inside the pods are harvested to make chocolate."
+   ],
+   "why": "Chương D (Chapter 4): hạt trong quả cacao được dùng làm sô-cô-la → D."
+  },
+  "2": {
+   "ev": [
+    "Each year, Americans eat an average of more than five kilograms of chocolate per person."
+   ],
+   "why": "Chương E: mỗi người Mỹ ăn trung bình hơn 5 kg sô-cô-la mỗi năm → E."
+  },
+  "3": {
+   "ev": [
+    "This means that economic conditions beyond their control can affect the amount of money they will earn."
+   ],
+   "why": "Chương D: rủi ro của nông dân trồng cacao (sâu bệnh, thị trường kỳ hạn) → D."
+  },
+  "4": {
+   "ev": [
+    "The wealthy people of Spain first enjoyed a sweetened version of chocolate drink."
+   ],
+   "why": "Chương C: đồ uống sô-cô-la có đường xuất hiện đầu tiên ở Tây Ban Nha → C."
+  },
+  "5": {
+   "ev": [
+    "So, they traded to get cacao."
+   ],
+   "why": "Chương B: người Maya tự trồng, người Aztec trao đổi để có cacao → B."
+  },
+  "6": {
+   "ev": [
+    "And, even poorer members of the society could enjoy the drink once in a while."
+   ],
+   "why": "Cả người nghèo đôi khi cũng được uống sô-cô-la, hạt cacao còn dùng trong lễ cưới → không chỉ hoàng tộc → FALSE."
+  },
+  "7": {
+   "ev": [],
+   "why": "Bài nói Cortes nhận ra sô-cô-la có thể là khoản đầu tư giá trị, nhưng không nói ông đã đầu tư → NOT GIVEN."
+  },
+  "8": {
+   "ev": [
+    "Most of the world's chocolate is made from the seed of the forastero tree."
+   ],
+   "why": "Phần lớn sô-cô-la làm từ cây forastero, nhưng bài không nói nó cho sô-cô-la ngon nhất → NOT GIVEN."
+  },
+  "9": {
+   "ev": [
+    "Then they break off the covering of the seeds so that only the inside fruit, or nibs, remain."
+   ],
+   "why": "Vỏ hạt bị loại bỏ trong quá trình sản xuất → TRUE."
+  },
+  "10": {
+   "ev": [
+    "Chocolate is especially popular in Europe and the United States."
+   ],
+   "why": "Sô-cô-la đặc biệt được ưa chuộng ở châu Âu và Mỹ → TRUE."
+  },
+  "11": {
+   "ev": [
+    "Then they break off the covering of the seeds"
+   ],
+   "why": "Bước đầu: loại bỏ lớp vỏ của hạt → covering."
+  },
+  "12": {
+   "ev": [
+    "Workers crush the nibs into a soft substance called chocolate liquor."
+   ],
+   "why": "Nghiền nhân hạt thành 'chocolate liquor' → chocolate liquor."
+  },
+  "13": {
+   "ev": [
+    "they combine chocolate liquor with exact amounts of sugar, milk and cocoa fat"
+   ],
+   "why": "Trộn với đường, sữa và chất béo cacao → cocoa fat."
+  },
+  "14": {
+   "ev": [
+    "The mixture then goes through two more processes before it is shaped into a mold form."
+   ],
+   "why": "Cuối cùng hỗn hợp được tạo hình trong khuôn → mold (form)."
+  }
+ }
+}

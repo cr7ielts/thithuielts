@@ -1,0 +1,210 @@
+[
+ {
+  "id": "dudoan-02",
+  "set": "Dự đoán 2023",
+  "title": "Test 2",
+  "files": [
+   {
+    "src": "file extra listening/DỰ ĐOÁN/IELTS LISTENING 2023.pdf",
+    "path": "bank/listening/dudoan-02/paper.pdf",
+    "type": "pdf",
+    "label": "PDF",
+    "pages": [
+     7,
+     11
+    ]
+   },
+   {
+    "src": "file extra listening/DỰ ĐOÁN/Audio/TEST 2/AudioTrack 01.mp3",
+    "path": "bank/listening/dudoan-02/audio-1.mp3",
+    "type": "audio",
+    "label": "Part 1"
+   },
+   {
+    "src": "file extra listening/DỰ ĐOÁN/Audio/TEST 2/AudioTrack 02.mp3",
+    "path": "bank/listening/dudoan-02/audio-2.mp3",
+    "type": "audio",
+    "label": "Part 2"
+   },
+   {
+    "src": "file extra listening/DỰ ĐOÁN/Audio/TEST 2/AudioTrack 03.mp3",
+    "path": "bank/listening/dudoan-02/audio-3.mp3",
+    "type": "audio",
+    "label": "Part 3"
+   },
+   {
+    "src": "file extra listening/DỰ ĐOÁN/Audio/TEST 2/AudioTrack 04.mp3",
+    "path": "bank/listening/dudoan-02/audio-4.mp3",
+    "type": "audio",
+    "label": "Part 4"
+   }
+  ],
+  "groups": [
+   {
+    "from": 1,
+    "to": 10,
+    "kind": "gap"
+   },
+   {
+    "from": 11,
+    "to": 20,
+    "kind": "gap"
+   },
+   {
+    "from": 21,
+    "to": 26,
+    "kind": "letter",
+    "letters": "AC"
+   },
+   {
+    "from": 27,
+    "to": 28,
+    "kind": "multi",
+    "letters": "AE"
+   },
+   {
+    "from": 29,
+    "to": 30,
+    "kind": "multi",
+    "letters": "AE"
+   },
+   {
+    "from": 31,
+    "to": 36,
+    "kind": "gap"
+   },
+   {
+    "from": 37,
+    "to": 40,
+    "kind": "letter",
+    "letters": "AF"
+   }
+  ],
+  "key": {
+   "1": [
+    "614381997"
+   ],
+   "2": [
+    "post",
+    "post.com"
+   ],
+   "3": [
+    "chemist"
+   ],
+   "4": [
+    "garden"
+   ],
+   "5": [
+    "balcony"
+   ],
+   "6": [
+    "fridge"
+   ],
+   "7": [
+    "400"
+   ],
+   "8": [
+    "beach"
+   ],
+   "9": [
+    "parking"
+   ],
+   "10": [
+    "electricity"
+   ],
+   "11": [
+    "3 months",
+    "three months"
+   ],
+   "12": [
+    "cooperative",
+    "co-operative"
+   ],
+   "13": [
+    "training"
+   ],
+   "14": [
+    "mixed"
+   ],
+   "15": [
+    "reading"
+   ],
+   "16": [
+    "visits"
+   ],
+   "17": [
+    "government"
+   ],
+   "18": [
+    "job"
+   ],
+   "19": [
+    "meeting"
+   ],
+   "20": [
+    "confidence"
+   ],
+   "21": [
+    "A"
+   ],
+   "22": [
+    "B"
+   ],
+   "23": [
+    "B"
+   ],
+   "24": [
+    "C"
+   ],
+   "25": [
+    "A"
+   ],
+   "26": [
+    "A"
+   ],
+   "27": [
+    "A,C"
+   ],
+   "28": [
+    "A,C"
+   ],
+   "29": [
+    "B,D"
+   ],
+   "30": [
+    "B,D"
+   ],
+   "31": [
+    "traffic flow"
+   ],
+   "32": [
+    "rush"
+   ],
+   "33": [
+    "random"
+   ],
+   "34": [
+    "time"
+   ],
+   "35": [
+    "cost-effective",
+    "cost effective"
+   ],
+   "36": [
+    "smaller areas"
+   ],
+   "37": [
+    "E"
+   ],
+   "38": [
+    "F"
+   ],
+   "39": [
+    "A"
+   ],
+   "40": [
+    "B"
+   ]
+  }
+ }
+]

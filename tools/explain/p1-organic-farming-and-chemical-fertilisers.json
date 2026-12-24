@@ -1,0 +1,81 @@
+{
+ "id": "p1-organic-farming-and-chemical-fertilisers",
+ "q": {
+  "1": {
+   "ev": [
+    "Eventually, farmers may incorporate long-term weather forecasts into their planning as well, so that they can cut back on fertiliser use when the weather is likely to make harvests poor anyway, says Ron Olson"
+   ],
+   "why": "Ron Olson: kết hợp dự báo thời tiết để dùng phân bón tối ưu → D."
+  },
+  "2": {
+   "ev": [
+    "found that the organic fields averaged between 94 and 100 per cent of the yields of nearby conventional crops"
+   ],
+   "why": "Bill Liebhardt: ruộng hữu cơ đạt 94–100% năng suất ruộng thường → gần bằng → B."
+  },
+  "3": {
+   "ev": [
+    "\"Agriculture must become the solution to environmental problems in 50 years."
+   ],
+   "why": "Kenneth Cassman: nông nghiệp phải trở thành lời giải cho các vấn đề môi trường → C."
+  },
+  "4": {
+   "ev": [
+    "estimates that if farmers worldwide gave up the 80 million tonnes of synthetic fertiliser they now use each year, total grain production would fall by at least half"
+   ],
+   "why": "Vaclav Smil: bỏ phân bón tổng hợp thì sản lượng ngũ cốc giảm ít nhất một nửa → A."
+  },
+  "5": {
+   "ev": [
+    "Finding food for all those people will tax farmers' - and researches' - ingenuity to the limit."
+   ],
+   "why": "Dân số tăng, tầng nước ngầm cạn, đất bị xói mòn đẩy nông nghiệp tới giới hạn → YES."
+  },
+  "6": {
+   "ev": [
+    "If you take off the ideological blinkers and simply ask how the world can produce the food it needs with the least environmental cost, a new middle way opens."
+   ],
+   "why": "Có con đường thứ ba (middle way), không chỉ có hai lựa chọn → NO."
+  },
+  "7": {
+   "ev": [],
+   "why": "Bài không so sánh giá phân hoá học với phân tự nhiên → NOT GIVEN."
+  },
+  "8": {
+   "ev": [
+    "They need to alternate with soil-building crops such as pasture grasses and legumes such as alfalfa."
+   ],
+   "why": "Muốn giữ dinh dưỡng đất mà không dùng phân tổng hợp thì phải luân canh với cây cải tạo đất → YES."
+  },
+  "9": {
+   "ev": [
+    "But strict \"organic agriculture\", which prohibits certain technologies and allows others, isn't always better for the environment."
+   ],
+   "why": "Canh tác hữu cơ chỉ cấm một số công nghệ và cho phép một số khác, không cấm hết mọi công nghệ hại môi trường → NO."
+  },
+  "10": {
+   "ev": [
+    "Feeding 9 billion people will take more than the same old farming practices"
+   ],
+   "why": "Muốn nuôi đủ 9 tỉ người cần nhiều cách canh tác (farming) mới."
+  },
+  "11": {
+   "ev": [
+    "That view was echoed in January by the Curry report, a government panel that surveyed the future of farming and food in Britain."
+   ],
+   "why": "Báo cáo Curry nhắc lại quan điểm của Cassman khi khảo sát nông nghiệp Anh."
+  },
+  "12": {
+   "ev": [
+    "Perhaps these easy assumptions explain why sales of organic food across Europe are increasing by at least 50 per cent per year."
+   ],
+   "why": "Doanh số thực phẩm hữu cơ (organic) ở châu Âu tăng ít nhất 50% mỗi năm."
+  },
+  "13": {
+   "ev": [
+    "But more fundamentally, the organic versus- chemical debate focuses on the wrong question."
+   ],
+   "why": "Tranh luận hữu cơ và hoá học (chemical) đang đặt sai câu hỏi."
+  }
+ }
+}

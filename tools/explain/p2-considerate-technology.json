@@ -1,0 +1,81 @@
+{
+ "id": "p2-considerate-technology",
+ "q": {
+  "14": {
+   "ev": [
+    "Although we could simply turn off the phones or close the email program when it is time for a meeting or a stretch of concentrated work, we usually don't. We just endure the consequences."
+   ],
+   "why": "Dù có thể tắt điện thoại, đóng email, ta thường không làm mà chịu đựng hậu quả → TRUE."
+  },
+  "15": {
+   "ev": [
+    "Surprisingly, surveys show that most people aren't really as busy as they think they are"
+   ],
+   "why": "Khảo sát cho thấy đa số không bận như họ nghĩ → người ta thường đánh giá sai mức độ bận rộn của mình → TRUE."
+  },
+  "16": {
+   "ev": [
+    "(Hudson and Horvitz acknowledge, however, that it is not yet clear how well these figures generalize to other jobs.)"
+   ],
+   "why": "Hudson và Horvitz thừa nhận chưa rõ kết quả có áp dụng cho các nghề khác không → không chắc chắn → FALSE."
+  },
+  "17": {
+   "ev": [
+    "When Fogarty's group enhanced the software to detect not only conversations but also mouse movement, keyboard activity and the applications running on machines, the system's accuracy rates were even higher."
+   ],
+   "why": "Khi theo dõi thêm chuột, bàn phím, ứng dụng đang chạy, độ chính xác còn cao hơn → TRUE."
+  },
+  "18": {
+   "ev": [],
+   "why": "Bài chỉ nói Microsoft thử nghiệm từ giữa 2003 và đến 2004 có 3.800 người dùng; không nói ban đầu có sự miễn cưỡng → NOT GIVEN."
+  },
+  "19": {
+   "ev": [
+    "so tapping into those `sensors' should be straightforward to set up"
+   ],
+   "why": "Các công ty lớn đã có hệ thống điện thoại, lịch nên việc kết nối sẽ đơn giản, không phức tạp → FALSE."
+  },
+  "20": {
+   "ev": [
+    "Triangulating these sources, it tries to deduce their relationship with the person they are calling."
+   ],
+   "why": "Hệ thống đối chiếu các nguồn để suy ra mối quan hệ giữa người gọi và người nhận → (their) relationship."
+  },
+  "21": {
+   "ev": [
+    "Family members, supervisors and people Horvitz called earlier in the day ring through."
+   ],
+   "why": "Người thân, cấp trên và người vừa được gọi gần đây được nối máy → supervisors."
+  },
+  "22": {
+   "ev": [
+    "Others see a message on their computer that he is busy and won't be available until a certain time."
+   ],
+   "why": "Những người khác thấy một tin nhắn báo ông đang bận và khi nào rảnh → (a) message."
+  },
+  "23": {
+   "ev": [
+    "The system scans Horvitz's and the caller's calendars"
+   ],
+   "why": "Hệ thống quét lịch làm việc của cả hai bên → calendars."
+  },
+  "24": {
+   "ev": [
+    "and offers to reschedule the call at a time that is open for both"
+   ],
+   "why": "…để đề nghị dời cuộc gọi sang lúc cả hai rảnh → reschedule (the) call."
+  },
+  "25": {
+   "ev": [
+    "Bestcom automatically offers to forward selected callers to his cell phone"
+   ],
+   "why": "Khi vắng mặt, một số người gọi được chuyển sang điện thoại di động → cell phone."
+  },
+  "26": {
+   "ev": [
+    "unless his calendar and other evidence suggest that he is in a meeting"
+   ],
+   "why": "…trừ khi lịch cho thấy ông đang họp → meeting."
+  }
+ }
+}

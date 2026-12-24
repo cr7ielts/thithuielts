@@ -1,0 +1,83 @@
+{
+ "id": "p2-brand-loyalty-runs-deep",
+ "q": {
+  "14": {
+   "ev": [
+    "At almost any supermarket in Sydney, Australia, food from all over the world fills the shelves."
+   ],
+   "why": "Bài nói về thực phẩm bán ở siêu thị – tức bán lẻ → D."
+  },
+  "15": {
+   "ev": [
+    "Alongside local Foster's beer, Chinese Tsingtao and Indonesian Bintang are both to be found."
+   ],
+   "why": "Bia Tsingtao (Trung Quốc) và Bintang (Indonesia) có bán ở Sydney → A."
+  },
+  "16": {
+   "ev": [
+    "All of this variety is a result of population movement and changes in global trade, and, to a lesser extent, reduced production and transportation costs."
+   ],
+   "why": "Nguyên nhân chính là di cư và thay đổi thương mại toàn cầu; chi phí sản xuất/vận chuyển chỉ là yếu tố phụ → B."
+  },
+  "17": {
+   "ev": [
+    "recent studies suggest that supermarkets should do more to increase their number to match more closely the proportion of shoppers from those countries or regions"
+   ],
+   "why": "Khuyến nghị dành cho siêu thị nói chung, kèm ví dụ ở nhiều nơi → worldwide → D."
+  },
+  "18": {
+   "ev": [
+    "Admittedly, there are already specialist shops that cater to minority groups, but minorities do frequent supermarkets."
+   ],
+   "why": "Dù đã có cửa hàng chuyên biệt phục vụ nhóm thiểu số, người thiểu số vẫn đi siêu thị nên siêu thị nên cạnh tranh → D."
+  },
+  "19": {
+   "ev": [
+    "Thus, if 10% of a supermarket's customers originate in Vietnam, there ought to be 10% Vietnamese products in store."
+   ],
+   "why": "Nghiên cứu đề xuất tỉ lệ hàng hoá phải tương ứng với tỉ lệ khách hàng theo nguồn gốc → biểu đồ B. (Đề gốc là câu chọn biểu đồ; web không có hình nên chỉ chấm theo đáp án B.)"
+  },
+  "20": {
+   "ev": [
+    "brand loyalty (choosing Maharaja's Choice over Patak's, or Cadbury's over Nestl"
+   ],
+   "why": "Cả hai nghiên cứu của Bronnenberg và Atkin đều cho thấy lòng trung thành với thương hiệu bắt nguồn từ quá khứ của người tiêu dùng → C."
+  },
+  "21": {
+   "ev": [
+    "One explanation for this is that 16% of people surveyed came from interstate, and these people preferred products from their home states."
+   ],
+   "why": "Chi tiết thương hiệu nhỏ phổ biến vì người khảo sát đến từ bang khác nằm trong nghiên cứu ở Mỹ của Bronnenberg → B. (File đáp án gốc ghi C; web đã sửa.)"
+  },
+  "22": {
+   "ev": [
+    "Even people who had moved interstate 50 years previously maintained a preference for home-state brands."
+   ],
+   "why": "Sống ở bang mới 50 năm vẫn chuộng thương hiệu quê nhà – nghiên cứu của Bronnenberg → B."
+  },
+  "23": {
+   "ev": [
+    "the cost of all consumables rose considerably in India. As a result, families reduced their spending on food, and their calorific intake fell accordingly"
+   ],
+   "why": "Giá tăng, gia đình ăn ít đi nhưng vẫn mua thương hiệu quen – nghiên cứu của Atkin ở Ấn Độ → A."
+  },
+  "24": {
+   "ev": [
+    "states impose tariffs or taxes on products from other Indian states, ensuring that locally-produced goods remain cheaper"
+   ],
+   "why": "Thuế giữa các bang ở Ấn Độ làm hàng từ bang khác đắt hơn nhưng người di cư vẫn mua – nghiên cứu của Atkin → A."
+  },
+  "25": {
+   "ev": [
+    "Therefore, according to both researchers, more advertising may now be directed at minors"
+   ],
+   "why": "'according to both researchers' → trẻ em có thể là đối tượng quảng cáo nhiều hơn → C."
+  },
+  "26": {
+   "ev": [
+    "advertising and price are not the sole motivating factors for purchase as was previously thought"
+   ],
+   "why": "Dựa trên nghiên cứu của cả Atkin và Bronnenberg, quảng cáo và giá không còn được xem là lý do duy nhất → C."
+  }
+ }
+}

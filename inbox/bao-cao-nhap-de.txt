@@ -1,0 +1,2 @@
+Cam 21 (4 Reading + 4 Listening): Claude đã nhập xong từ cloud ngày 01/12/2026.
+Lần chạy cap-nhat-de sau: các thư mục Cam 21 trong DE MOI sẽ được dời sang _DA NHAP; Listening Test 2 tự chép file đề PDF (bản đồ câu 15-20) lên web.

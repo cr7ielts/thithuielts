@@ -1,0 +1,83 @@
+{
+ "id": "p2-activities-for-children",
+ "q": {
+  "14": {
+   "ev": [
+    "Today they are usually driven to school by parents anxious about safety and spend hours glued to television screens or computer games."
+   ],
+   "why": "Đoạn A mô tả lối sống và sức khoẻ của trẻ em (đi xe, xem TV, ít vận động) → A."
+  },
+  "15": {
+   "ev": [
+    "The survey, which monitored 700 11-16- year-olds"
+   ],
+   "why": "Đoạn B: nghiên cứu theo dõi mức độ vận động và sức khoẻ của 700 trẻ → B."
+  },
+  "16": {
+   "ev": [
+    "The survey shows that the UK ranks 13th out of the 25 countries, with Ireland bottom, averaging under an hour a week for PE."
+   ],
+   "why": "Đoạn C so sánh thời lượng thể dục giữa Anh và các nước châu Âu → C."
+  },
+  "17": {
+   "ev": [
+    "Professor Armstrong believes that there is far too great an emphasis on team games at school."
+   ],
+   "why": "Đoạn D: trường học quá chú trọng môn đồng đội → cách tiếp cận sai → D."
+  },
+  "18": {
+   "ev": [
+    "found that 48 per cent of girls and 41 per cent of boys already exceeded safe cholesterol levels set for children by the American Heart Foundation"
+   ],
+   "why": "American Heart Foundation chỉ đặt ngưỡng an toàn; bài không so sánh mức cholesterol của nam và nữ theo tổ chức này → NOT GIVEN."
+  },
+  "19": {
+   "ev": [
+    "most schools devote little more than 100 minutes a week to it in curriculum time, which is less than many other European countries"
+   ],
+   "why": "Thời gian thể dục ở Anh ít hơn nhiều nước châu Âu → TRUE."
+  },
+  "20": {
+   "ev": [
+    "It can be anything that gets your heart rate up: such as walking the dog, swimming, running, skipping, hiking."
+   ],
+   "why": "Nhảy dây chỉ được nêu làm ví dụ bài tập; không nói nó ngày càng phổ biến ở trường học Anh → NOT GIVEN."
+  },
+  "21": {
+   "ev": [
+    "\"Set a good example and get your nutritional house in order first.\""
+   ],
+   "why": "Việc đầu tiên là cha mẹ phải làm gương, chỉnh chế độ ăn của chính mình, không phải khuyến khích con giữ cân nặng → FALSE."
+  },
+  "22": {
+   "ev": [
+    "If children continue to be this inactive, they'll be storing up big problems for the future."
+   ],
+   "why": "Armstrong lo trẻ ít vận động sẽ gặp vấn đề sức khoẻ trong tương lai → C."
+  },
+  "23": {
+   "ev": [
+    "Armstrong adds, \"heart is a muscle and need exercise, or it loses its strength.\""
+   ],
+   "why": "Tim là cơ bắp cần được tập luyện → cần vận động nhiều hơn để rèn tim → B."
+  },
+  "24": {
+   "ev": [
+    "Fit Kids trains parents to run fitness classes for children."
+   ],
+   "why": "Fit Kids hướng dẫn phụ huynh tổ chức lớp thể dục → C."
+  },
+  "25": {
+   "ev": [
+    "incorporate more movement in your family's life"
+   ],
+   "why": "Lifshitz khuyên tạo thêm cơ hội vận động (đỗ xe xa, đi cầu thang, đi bộ) → A. D sai vì quá tuyệt đối ('never drive')."
+  },
+  "26": {
+   "ev": [
+    "Physical education is under pressure in the UK"
+   ],
+   "why": "Cả bài nói trẻ em Anh thiếu vận động và cần các hoạt động thể chất phù hợp → B."
+  }
+ }
+}

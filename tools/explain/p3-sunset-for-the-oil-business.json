@@ -1,0 +1,87 @@
+{
+ "id": "p3-sunset-for-the-oil-business",
+ "q": {
+  "27": {
+   "ev": [
+    "M. King Hubbert, a Shell geologist of legendary status among depletion experts"
+   ],
+   "why": "Hubbert có địa vị huyền thoại trong giới chuyên gia về cạn kiệt dầu (như ODAC) → YES."
+  },
+  "28": {
+   "ev": [],
+   "why": "Bài không so sánh dầu với các nguồn năng lượng khác về độ bền lâu → NOT GIVEN."
+  },
+  "29": {
+   "ev": [
+    "That sharply contradicts mainstream thinking."
+   ],
+   "why": "Quan điểm chính thống cho rằng đỉnh sản lượng còn vài thập kỷ nữa → NO."
+  },
+  "30": {
+   "ev": [
+    "Average recovery rates (how much of the known oil in a reservoir can actually be brought to the surface) are still only around 30-35%."
+   ],
+   "why": "Tỷ lệ khai thác chỉ 30–35%, không phải trên 50% → NO."
+  },
+  "31": {
+   "ev": [
+    "undermining Dr Hubbert's assumption that cheap reserves are developed first"
+   ],
+   "why": "Thực tế đã làm lung lay giả định của Hubbert → YES."
+  },
+  "32": {
+   "ev": [
+    "At the time, his forecast was controversial, and many rubbished it."
+   ],
+   "why": "Dự báo của Hubbert lúc đầu gây tranh cãi → controversial."
+  },
+  "33": {
+   "ev": [
+    "oil production in a new area typically rises quickly at first, as the easiest and cheapest reserves are tapped"
+   ],
+   "why": "Khi mỏ mới được khai thác, sản lượng tăng nhanh → tapped."
+  },
+  "34": {
+   "ev": [
+    "Over time, reservoirs age and go into decline, and so lifting oil becomes more expensive."
+   ],
+   "why": "Mỏ già thì khai thác tốn kém hơn → expensive."
+  },
+  "35": {
+   "ev": [
+    "Oil from that area then becomes less competitive in relation to other fuels, or to oil from other areas."
+   ],
+   "why": "Dầu kém cạnh tranh hơn → competitive."
+  },
+  "36": {
+   "ev": [
+    "He finds evidence of both bias and recurring errors, which suggests that methodological mistakes (rather than just poor data) were the problem."
+   ],
+   "why": "Lynch chỉ ra lỗi phương pháp → E."
+  },
+  "37": {
+   "ev": [
+    "he insists that the world will be awash in oil for another 70 years"
+   ],
+   "why": "Dahan dự báo dài nhất: 70 năm → D."
+  },
+  "38": {
+   "ev": [
+    "His successful prediction has emboldened a new generation of geologists to apply his methodology on a global scale."
+   ],
+   "why": "Hubbert thuyết phục người khác theo mô hình đường cong hình chuông → B."
+  },
+  "39": {
+   "ev": [
+    "Dr Campbell even decried the amazing display of ignorance, denial and obfuscation by government, industry and academics on this topic."
+   ],
+   "why": "Campbell chỉ trích giới học giả phủ nhận sự thật → A."
+  },
+  "40": {
+   "ev": [
+    "He argues that because the industry has already spent billions on technology development, it makes it difficult to ask today for new technology"
+   ],
+   "why": "Deffeyes nghi ngờ khả năng có công nghệ khai thác mới → C."
+  }
+ }
+}

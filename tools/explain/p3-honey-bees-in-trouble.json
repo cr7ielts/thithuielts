@@ -1,0 +1,87 @@
+{
+ "id": "p3-honey-bees-in-trouble",
+ "q": {
+  "27": {
+   "ev": [
+    "The total number of hives involved in the U.S. pollination industry has been somewhere between 2.5 million and 3 million in recent years."
+   ],
+   "why": "Những năm gần đây Mỹ dùng 2,5–3 triệu tổ ong cho thụ phấn → quy mô lớn → TRUE."
+  },
+  "28": {
+   "ev": [],
+   "why": "Bài nói 'clean farming' giết ong bản địa và làm môi trường khắc nghiệt với chúng, không nói hại sức khoẻ nông dân → NOT GIVEN."
+  },
+  "29": {
+   "ev": [
+    "native bees can be much more efficient pollinators of certain crops than honeybees"
+   ],
+   "why": "Ong bản địa chỉ hiệu quả hơn với một số cây trồng nhất định (ví dụ táo, hạnh nhân), không phải với mọi loại cây → FALSE."
+  },
+  "30": {
+   "ev": [
+    "but also serve as a key element in the over all conservation strategy for wild pollinators, and often aid other wild species as well"
+   ],
+   "why": "Cách canh tác thân thiện với ong còn giúp bảo tồn các loài hoang dã khác → TRUE."
+  },
+  "31": {
+   "ev": [
+    "Rachel Carson warned of a `Fruitless Fall' that could result from the disappearance of insect pollinators"
+   ],
+   "why": "'Mùa thu không trái' minh hoạ hậu quả của việc mất côn trùng thụ phấn → B."
+  },
+  "32": {
+   "ev": [
+    "For example, honeybee hives can be closed up and moved out of the way when pesticides are applied to a field."
+   ],
+   "why": "Ong mật hợp với nông nghiệp hiện đại vì tổ có thể đóng lại và di chuyển tránh thuốc trừ sâu → C. A sai vì ong mật không phải loài thụ phấn hiệu quả nhất cho mọi cây."
+  },
+  "33": {
+   "ev": [
+    "also leaches out some of the resilience characteristic of natural ecosystems"
+   ],
+   "why": "Biến cánh đồng thành 'nhà máy' và thụ phấn thành 'dây chuyền lắp ráp' làm mất khả năng phục hồi tự nhiên – một nhược điểm của nông nghiệp công nghiệp → A."
+  },
+  "34": {
+   "ev": [
+    "wild bees were responsible for 62 percent of flower visits in the study"
+   ],
+   "why": "Nghiên cứu của Winfree cho thấy trong một số trường hợp ong hoang dã thụ phấn hiệu quả hơn ong mật (90% so với 78% trang trại) → D."
+  },
+  "35": {
+   "ev": [
+    "For some small-scale farms, native bees may indeed be all that's needed. For larger operations, a suite of managed bee"
+   ],
+   "why": "Đoạn cuối đề xuất dùng các loại ong khác nhau cho các quy mô trang trại khác nhau → B."
+  },
+  "36": {
+   "ev": [
+    "Without honeybees, the story goes, fields will be sterile, economies will collapse, and food will be scarce."
+   ],
+   "why": "Các tiêu đề báo về CCD nói mất ong sẽ gây hậu quả nghiêm trọng cho kinh tế và nông nghiệp → B."
+  },
+  "37": {
+   "ev": [
+    "by developing an agricultural system that is heavily reliant on a single pollinator species, we humans have become riskily overspecialized"
+   ],
+   "why": "Freitas cho rằng hệ thống nông nghiệp dựa vào một loài thụ phấn duy nhất rất mong manh → F."
+  },
+  "38": {
+   "ev": [
+    "about 750 blue orchard bees (Osmia lignaria) can pollinate a hectare of apples or almonds, a task that would require roughly 50,000 to 150,000 honeybees"
+   ],
+   "why": "Ví dụ ong blue orchard cho thấy cần rất nhiều ong mật (50.000–150.000 con) để thụ phấn cùng diện tích → E."
+  },
+  "39": {
+   "ev": [
+    "can survive in commercial cashew orchards if growers provide a source of floral oils"
+   ],
+   "why": "Centris tarsata sống được trong vườn điều nếu được cung cấp nguồn dầu hoa (trồng xen anh đào Caribbean) → A."
+  },
+  "40": {
+   "ev": [
+    "The landscape is a bee-friendly patchwork that provides a variety of nesting habitat and floral resources"
+   ],
+   "why": "Ở thung lũng Delaware, cảnh quan nông nghiệp thuận lợi cho ong hoang dã → D."
+  }
+ }
+}

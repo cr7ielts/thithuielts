@@ -1,0 +1,89 @@
+{
+ "id": "p2-mission-to-collect-materials-on-the-moon",
+ "q": {
+  "14": {
+   "ev": [
+    "The rocks were known at the time as a scientific treasure and they did not disappoint."
+   ],
+   "why": "Đoạn B: đá Mặt Trăng là kho báu khoa học, buộc phải viết lại lý thuyết về hành tinh → i The scientific value of the rocks."
+  },
+  "15": {
+   "ev": [
+    "A big surprise was the evidence that the early moon was covered by a lot of molten rock."
+   ],
+   "why": "Đoạn C: bằng chứng bất ngờ rằng Mặt Trăng thuở đầu bị bao phủ bởi đá nóng chảy → v."
+  },
+  "16": {
+   "ev": [
+    "The \"giant impact\" scenario led to a radical re-evaluation of the history of the early solar system."
+   ],
+   "why": "Đoạn E: đánh giá lại lịch sử Hệ Mặt Trời sơ khai → vi."
+  },
+  "17": {
+   "ev": [
+    "the rocks from the moon's largest impact craters indicate that all craters are roughly the same age"
+   ],
+   "why": "Đoạn F nói về các hố va chạm trên Mặt Trăng có cùng độ tuổi → ii The craters of the moon."
+  },
+  "18": {
+   "ev": [
+    "These key discoveries about our planet's history may never have been made without the samples taken from the moon"
+   ],
+   "why": "Đoạn G: tác động của các mẫu đá – những phát hiện then chốt nhờ chúng mà có → iv The impact of the rocks discovered."
+  },
+  "19": {
+   "ev": [
+    "These techniques have stimulated a rethink of some key dates in lunar history in the past two years."
+   ],
+   "why": "Đoạn H: kỹ thuật mới giúp xem xét lại các mốc lịch sử Mặt Trăng → ix Study of lunar history."
+  },
+  "20": {
+   "ev": [
+    "The Apollo rock samples are not finished answering some of the bigger picture questions."
+   ],
+   "why": "Đoạn I: những câu hỏi lớn chưa có lời đáp cho các sứ mệnh tương lai → vii. viii là bẫy vì NASA chỉ được nhắc qua tên chức danh."
+  },
+  "21": {
+   "ev": [
+    "The \"giant impact\" scenario led to a radical re-evaluation of the history of the early solar system."
+   ],
+   "why": "Kịch bản 'va chạm khổng lồ' chủ yếu liên quan đến việc hiểu lịch sử Hệ Mặt Trời sơ khai → A."
+  },
+  "22": {
+   "ev": [
+    "These key discoveries about our planet's history may never have been made without the samples taken from the moon"
+   ],
+   "why": "Mẫu đá giúp các nhà khoa học có những phát hiện then chốt về lịch sử Trái Đất → C."
+  },
+  "23": {
+   "ev": [
+    "It's not just about the moon but about the solar system's history."
+   ],
+   "why": "Gary Lofgren nhấn mạnh việc nghiên cứu Mặt Trăng gắn với lịch sử Hệ Mặt Trời → D theo đáp án gốc (sự phát triển của Trái Đất là cột mốc trong lịch sử Hệ Mặt Trời). C sai vì ông nói không thiếu mục tiêu chứ không nói sẽ thu thập thêm."
+  },
+  "24": {
+   "ev": [],
+   "why": "Bài không nhắc đến phi hành gia Nga hay so sánh giá trị mẫu đá → NOT GIVEN."
+  },
+  "25": {
+   "ev": [
+    "These key discoveries about our planet's history may never have been made without the samples taken from the moon for chemical analysis and isotopic dating."
+   ],
+   "why": "Nếu không có mẫu đá Mặt Trăng, nhiều phát hiện then chốt về lịch sử đã không có → TRUE."
+  },
+  "26": {
+   "ev": [
+    "all craters are roughly the same age, between 3.8 and 4 billion years old"
+   ],
+   "why": "Các hố có tuổi tương tự, từ 3,8 đến 4 tỉ năm, không phải tới 5 tỉ năm → FALSE."
+  },
+  "27": {
+   "ev": [],
+   "why": "Bài không nói gì về động đất → NOT GIVEN."
+  },
+  "28": {
+   "ev": [],
+   "why": "Bài chỉ đặt câu hỏi sẽ tìm thấy gì ở mặt khuất của Mặt Trăng, không khẳng định nó liên quan đến lịch sử Hệ Mặt Trời → NOT GIVEN."
+  }
+ }
+}
