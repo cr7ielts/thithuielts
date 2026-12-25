@@ -1,2 +1,10 @@
-Cam 21 (4 Reading + 4 Listening): Claude đã nhập xong từ cloud ngày 01/12/2026.
-Lần chạy cap-nhat-de sau: các thư mục Cam 21 trong DE MOI sẽ được dời sang _DA NHAP; Listening Test 2 tự chép file đề PDF (bản đồ câu 15-20) lên web.
+READING  Cam 21 Test 1: nhập 0 passage · LỖI: passage 1 "The Davies Sisters": trùng bài đã có (p1-the-davies-sisters) | passage 2 "Why we need silence": trùng bài đã có (p2-why-we-need-silence) | passage 3 "Book review: The World of Sugar by Ulbe Bosma": trùng bài đã có (p3-book-review-the-world-of-sugar-by-ulbe-bosma)
+READING  Cam 21 Test 2: nhập 0 passage · LỖI: passage 1 "Do animals dream?": trùng bài đã có (p1-do-animals-dream) | passage 2 "Mapungubwe": trùng bài đã có (p2-mapungubwe) | passage 3 "Artificial Intelligence": trùng bài đã có (p3-artificial-intelligence)
+READING  Cam 21 Test 3: nhập 0 passage · LỖI: passage 1 "Saving the saiga": trùng bài đã có (p1-saving-the-saiga) | passage 2 "The problems of getting around the city of Dar es Salaam": trùng bài đã có (p2-the-problems-of-getting-around-the-city-of-dar-es-salaam) | passage 3 "Rethinking the Past": trùng bài đã có (p3-rethinking-the-past)
+READING  Cam 21 Test 4: nhập 0 passage · LỖI: passage 1 "The problems and benefits created by the spread of the water hyacinth in Kenya": trùng bài đã có (p1-the-problems-and-benefits-created-by-the-spread-of-the-water) | passage 2 "How could multilingualism benefit India's poorest schoolchildren?": trùng bài đã có (p2-how-could-multilingualism-benefit-indias-poorest-schoolchild) | passage 3 "The Globemakers: The Curious Story of an Ancient Craft": trùng bài đã có (p3-the-globemakers-the-curious-story-of-an-ancient-craft)
+LISTENING Cam 21 Test 1: đã có trên web, bỏ qua
+LISTENING Cam 21 Test 2: đã có trên web, bỏ qua
+LISTENING Cam 21 Test 3: đã có trên web, bỏ qua
+LISTENING Cam 21 Test 4: đã có trên web, bỏ qua
+
+Không có bài mới nào nhập được.
